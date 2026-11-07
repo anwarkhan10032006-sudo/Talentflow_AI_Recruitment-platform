@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "6aea1d68e5f37c4831c1e465",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "job": "6aea065c7da2bc09caea32c5",
+    "savedAt": "2026-11-03T17:44:08.770Z",
+    "createdAt": "2026-11-03T17:44:08.771Z",
+    "updatedAt": "2026-11-03T17:44:08.771Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aea1d68e5f37c4831c1e46a",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "job": "6aea065c7da2bc09caea32c7",
+    "savedAt": "2026-11-03T17:44:08.794Z",
+    "createdAt": "2026-11-03T17:44:08.795Z",
+    "updatedAt": "2026-11-03T17:44:08.795Z",
+    "__v": 0
+  }
+]

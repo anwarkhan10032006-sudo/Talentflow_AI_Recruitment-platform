@@ -1,0 +1,1725 @@
+[
+  {
+    "_id": "6aea0544ec6a4f9a616c8aba",
+    "user": "6aea0543ec6a4f9a616c8ab5",
+    "version": 1,
+    "isActiveVersion": true,
+    "originalFileName": "persist_test_resume.txt",
+    "fileUrl": "/uploads/resume-6aea0543ec6a4f9a616c8ab5-1793721668489.txt",
+    "fileSize": 147,
+    "mimeType": "text/plain",
+    "rawText": "Candidate: Persist Test Candidate\nSkills: React, Node.js, Express, MongoDB\nExperience: 3 years building web apps\nEducation: B.Tech Computer Science",
+    "extractedData": {
+      "name": "Persist Test Candidate",
+      "email": "candidate@talentflow.ai",
+      "phone": "+91 98765 43210",
+      "education": [
+        {
+          "institution": "National Institute of Technology / University",
+          "degree": "Bachelor of Technology (B.Tech)",
+          "branch": "Computer Science and Engineering",
+          "cgpa": 8.4,
+          "year": "2024",
+          "_id": "6aea0544ec6a4f9a616c8abb"
+        }
+      ],
+      "skills": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "projects": [
+        {
+          "title": "Full-Stack Web Application",
+          "description": "Architected scalable web application featuring responsive dashboard, authentication, and REST APIs.",
+          "technologies": [
+            "React",
+            "Node.js",
+            "Express"
+          ],
+          "_id": "6aea0544ec6a4f9a616c8abc"
+        },
+        {
+          "title": "Cloud Infrastructure & API Service",
+          "description": "Implemented automated CI/CD pipeline and deployed microservices with database persistence.",
+          "technologies": [
+            "Express",
+            "MongoDB"
+          ],
+          "_id": "6aea0544ec6a4f9a616c8abd"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Software Development Associate",
+          "company": "Talentflow Partner Labs",
+          "duration": "6 Months",
+          "highlights": [
+            "Engineered REST APIs reducing server response latency by 28%",
+            "Collaborated with senior engineers on front-end component state management"
+          ],
+          "_id": "6aea0544ec6a4f9a616c8abe"
+        }
+      ],
+      "internships": [
+        {
+          "role": "Full Stack Engineering Intern",
+          "company": "Innovatech Systems",
+          "duration": "3 Months",
+          "description": "Designed client workflows and optimized database query execution.",
+          "_id": "6aea0544ec6a4f9a616c8abf"
+        }
+      ],
+      "certifications": [
+        {
+          "name": "Certified Full-Stack Developer",
+          "issuer": "Talentflow Academy",
+          "year": "2024",
+          "_id": "6aea0544ec6a4f9a616c8ac0"
+        },
+        {
+          "name": "Cloud & System Design Fundamentals",
+          "issuer": "TechCred",
+          "year": "2023",
+          "_id": "6aea0544ec6a4f9a616c8ac1"
+        }
+      ],
+      "achievements": [
+        "Finalist in National Hackathon 2024",
+        "Solved 250+ algorithmic challenges on competitive coding platforms"
+      ]
+    },
+    "analysis": {
+      "summary": "Persist Test Candidate demonstrates a well-rounded technical foundation with validated competency in React, Node.js, Express, MongoDB. Shows practical project development experience and strong problem-solving potential.",
+      "technicalSkills": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "projectsSummary": "Projects illustrate proficiency in building end-to-end applications, incorporating client state management, database schema design, and API integrations.",
+      "educationSummary": "Solid academic background in Computer Science with a strong CGPA and zero active backlogs.",
+      "experienceSummary": "Demonstrated internship and project experience delivering functional software components within modern team workflows.",
+      "strengths": [
+        "Strong practical fluency in modern JavaScript, React, and Node.js ecosystems",
+        "Proven ability to build and deploy full-stack database-backed applications",
+        "Clear documentation of engineering achievements and competitive coding problem solving"
+      ],
+      "improvementSuggestions": [
+        "Add quantitative business impact metrics to project descriptions (e.g. latency reduced, user scale handled)",
+        "Expand hands-on experience with cloud deployment tools like AWS or Docker containerization",
+        "Include links to active live deployments or GitHub pull requests for technical credibility"
+      ],
+      "careerReadinessScore": 82
+    },
+    "createdAt": "2026-11-03T16:01:08.521Z",
+    "updatedAt": "2026-11-03T16:01:08.521Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aea065dc91de55115af44f0",
+    "user": "6aea065cc91de55115af44eb",
+    "version": 1,
+    "isActiveVersion": true,
+    "originalFileName": "persist_test_resume.txt",
+    "fileUrl": "/uploads/resume-6aea065cc91de55115af44eb-1793721949781.txt",
+    "fileSize": 147,
+    "mimeType": "text/plain",
+    "rawText": "Candidate: Persist Test Candidate\nSkills: React, Node.js, Express, MongoDB\nExperience: 3 years building web apps\nEducation: B.Tech Computer Science",
+    "extractedData": {
+      "name": "Persist Test Candidate",
+      "email": "candidate@talentflow.ai",
+      "phone": "+91 98765 43210",
+      "education": [
+        {
+          "institution": "National Institute of Technology / University",
+          "degree": "Bachelor of Technology (B.Tech)",
+          "branch": "Computer Science and Engineering",
+          "cgpa": 8.4,
+          "year": "2024",
+          "_id": "6aea065dc91de55115af44f1"
+        }
+      ],
+      "skills": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "projects": [
+        {
+          "title": "Full-Stack Web Application",
+          "description": "Architected scalable web application featuring responsive dashboard, authentication, and REST APIs.",
+          "technologies": [
+            "React",
+            "Node.js",
+            "Express"
+          ],
+          "_id": "6aea065dc91de55115af44f2"
+        },
+        {
+          "title": "Cloud Infrastructure & API Service",
+          "description": "Implemented automated CI/CD pipeline and deployed microservices with database persistence.",
+          "technologies": [
+            "Express",
+            "MongoDB"
+          ],
+          "_id": "6aea065dc91de55115af44f3"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Software Development Associate",
+          "company": "Talentflow Partner Labs",
+          "duration": "6 Months",
+          "highlights": [
+            "Engineered REST APIs reducing server response latency by 28%",
+            "Collaborated with senior engineers on front-end component state management"
+          ],
+          "_id": "6aea065dc91de55115af44f4"
+        }
+      ],
+      "internships": [
+        {
+          "role": "Full Stack Engineering Intern",
+          "company": "Innovatech Systems",
+          "duration": "3 Months",
+          "description": "Designed client workflows and optimized database query execution.",
+          "_id": "6aea065dc91de55115af44f5"
+        }
+      ],
+      "certifications": [
+        {
+          "name": "Certified Full-Stack Developer",
+          "issuer": "Talentflow Academy",
+          "year": "2024",
+          "_id": "6aea065dc91de55115af44f6"
+        },
+        {
+          "name": "Cloud & System Design Fundamentals",
+          "issuer": "TechCred",
+          "year": "2023",
+          "_id": "6aea065dc91de55115af44f7"
+        }
+      ],
+      "achievements": [
+        "Finalist in National Hackathon 2024",
+        "Solved 250+ algorithmic challenges on competitive coding platforms"
+      ]
+    },
+    "analysis": {
+      "summary": "Persist Test Candidate demonstrates a well-rounded technical foundation with validated competency in React, Node.js, Express, MongoDB. Shows practical project development experience and strong problem-solving potential.",
+      "technicalSkills": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "projectsSummary": "Projects illustrate proficiency in building end-to-end applications, incorporating client state management, database schema design, and API integrations.",
+      "educationSummary": "Solid academic background in Computer Science with a strong CGPA and zero active backlogs.",
+      "experienceSummary": "Demonstrated internship and project experience delivering functional software components within modern team workflows.",
+      "strengths": [
+        "Strong practical fluency in modern JavaScript, React, and Node.js ecosystems",
+        "Proven ability to build and deploy full-stack database-backed applications",
+        "Clear documentation of engineering achievements and competitive coding problem solving"
+      ],
+      "improvementSuggestions": [
+        "Add quantitative business impact metrics to project descriptions (e.g. latency reduced, user scale handled)",
+        "Expand hands-on experience with cloud deployment tools like AWS or Docker containerization",
+        "Include links to active live deployments or GitHub pull requests for technical credibility"
+      ],
+      "careerReadinessScore": 82
+    },
+    "createdAt": "2026-11-03T16:05:49.816Z",
+    "updatedAt": "2026-11-03T16:05:49.816Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeb5c098a5e2af665b685b3",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "version": 13,
+    "isActiveVersion": false,
+    "isDeleted": true,
+    "deletedAt": "2026-11-04T16:47:25.051Z",
+    "originalFileName": "Aarav_Mehta_Resume.pdf",
+    "fileUrl": "/uploads/resume-6aea0a6ecc28aa2d61981fde-1793809394681.pdf",
+    "fileSize": 29183,
+    "mimeType": "application/pdf",
+    "rawText": "FICTIONAL TEST RESUME\nAARAV MEHTA\nBengaluru, Karnataka, India  |  +91 00000 00000  |  aarav.mehta@example.com  |  linkedin.com/in/aarav-mehta-demo  |\ngithub.com/aarav-mehta-demo\nPROFESSIONAL SUMMARY\nMotivated Computer Science undergraduate with hands-on experience building web applications using Python, Flask,\nJavaScript, and SQL. Comfortable developing REST APIs, working with databases, debugging application issues, and\ncollaborating in small project teams. Seeking an entry-level Software Developer or Web Developer role to contribute to\npractical product development.\nTECHNICAL SKILLS\nLanguages:  Python, JavaScript, Java, SQL, HTML5, CSS3\nFrameworks & Tools:  Flask, React (basic), Bootstrap, Git, GitHub, VS Code, Postman\nDatabases:  MySQL, SQLite\nCore Concepts:  Data Structures, OOP, REST APIs, DBMS, Responsive Design, Debugging\nEDUCATION\nBachelor of Technology in Computer Science and Engineering   —  Example Institute of Technology, Bengaluru\nExpected Graduation: 2027  |  CGPA: 8.2/10 (through 5th semester)\nPROJECTS\nJobMatch  —  Student Job Recommendation Platform  | Python, Flask, JavaScript, MySQL\n• Built a prototype that lets students create profiles, upload resumes, and explore entry-level job listings.\n• Implemented resume text extraction and a basic skill-keyword matching score to compare candidate profiles with job requirements.\n• Created REST endpoints for profile management and job search; stored user and listing data in MySQL.\nCampus Event Portal  | HTML, CSS, JavaScript, Flask, SQLite\n• Developed a responsive portal for publishing campus events and collecting student registrations.\n• Added form validation, event filtering, and an admin view for managing registrations.\n• Improved usability by testing layouts across desktop and mobile screen sizes.\nPersonal Expense Tracker  | Python, Flask, SQLite, Chart.js\n• Created an expense-tracking web app with category-wise records and monthly summaries.\n• Used Chart.js to display spending trends and added CSV export for transaction records.\nINTERNSHIP EXPERIENCE\nWeb Development Intern  —  BrightPath Labs (Fictional)  | May 2026  –  July 2026\n• Assisted with implementing and testing responsive pages for an internal project dashboard.\n• Fixed minor UI defects, connected frontend forms to Flask API endpoints, and documented test cases.\n• Used Git branches and pull requests to collaborate with two other interns.\nCERTIFICATIONS & ACTIVITIES\n• Python for Everybody  —  Example Online Academy (2025)\n• SQL Fundamentals  —  Example Learning Platform (2025)\n• Participated in a 24-hour college hackathon; collaborated on a sustainability-focused web prototype.\nADDITIONAL INFORMATION\nAvailability:  Open to internships and entry-level roles  |  Work preference:  Bengaluru / Hybrid / Remote\nAll candidate details and organizations in this resume are fictional and intended only for software testing.",
+    "extractedData": {
+      "name": "AARAV MEHTA",
+      "email": "aarav.mehta@example.com",
+      "phone": "+91 00000 00000",
+      "location": "",
+      "contactInfo": {
+        "linkedin": "linkedin.com/in/aarav-mehta-demo",
+        "github": "github.com/aarav-mehta-demo",
+        "portfolio": ""
+      },
+      "education": [
+        {
+          "institution": "Institute of Technology",
+          "degree": "Bachelor of Technology in Computer Science and Engineering   —  Example Institute of Technology",
+          "branch": "Computer Science and Engineering   —  Example Institute of Technology",
+          "cgpa": 8.2,
+          "year": "2027",
+          "honors": "",
+          "academicDetails": "",
+          "sourceEvidence": "",
+          "_id": "6aeb5c098a5e2af665b685b4"
+        }
+      ],
+      "skills": [
+        "JavaScript",
+        "React",
+        "Python",
+        "Java",
+        "Flask",
+        "MySQL",
+        "SQLite",
+        "SQL",
+        "Git",
+        "GitHub",
+        "HTML",
+        "HTML5",
+        "CSS",
+        "CSS3",
+        "Bootstrap",
+        "Data Structures",
+        "OOP",
+        "Postman",
+        "Chart.js",
+        "DBMS",
+        "Responsive Design",
+        "Debugging"
+      ],
+      "projects": [
+        {
+          "title": "JobMatch",
+          "description": "Built a prototype that lets students create profiles, upload resumes, and explore entry-level job listings. Implemented resume text extraction and a basic skill-keyword matching score to compare candidate profiles with job requirements. Created REST endpoints for profile management and job search; stored user and listing data in MySQL.",
+          "problemSolved": "",
+          "technologies": [
+            "JavaScript",
+            "Python",
+            "Flask",
+            "MySQL"
+          ],
+          "sourceEvidence": "",
+          "_id": "6aeb5c098a5e2af665b685b5"
+        },
+        {
+          "title": "Campus Event Portal",
+          "description": "Developed a responsive portal for publishing campus events and collecting student registrations. Added form validation, event filtering, and an admin view for managing registrations. Improved usability by testing layouts across desktop and mobile screen sizes.",
+          "problemSolved": "",
+          "technologies": [
+            "JavaScript",
+            "Flask",
+            "SQLite",
+            "HTML",
+            "CSS"
+          ],
+          "sourceEvidence": "",
+          "_id": "6aeb5c098a5e2af665b685b6"
+        },
+        {
+          "title": "Personal Expense Tracker",
+          "description": "Created an expense-tracking web app with category-wise records and monthly summaries. Used Chart.js to display spending trends and added CSV export for transaction records.",
+          "problemSolved": "",
+          "technologies": [
+            "Python",
+            "Flask",
+            "SQLite",
+            "Chart.js"
+          ],
+          "sourceEvidence": "",
+          "_id": "6aeb5c098a5e2af665b685b7"
+        }
+      ],
+      "experience": [],
+      "internships": [
+        {
+          "role": "Web Development Intern",
+          "company": "BrightPath Labs (Fictional)",
+          "employmentType": "Internship",
+          "startDate": "",
+          "endDate": "",
+          "duration": "May 2026  –  July 2026",
+          "responsibilities": [
+            "Assisted with implementing and testing responsive pages for an internal project dashboard.",
+            "Fixed minor UI defects, connected frontend forms to Flask API endpoints, and documented test cases.",
+            "Used Git branches and pull requests to collaborate with two other interns."
+          ],
+          "technologies": [
+            "Flask",
+            "Git"
+          ],
+          "contributions": [
+            "Assisted with implementing and testing responsive pages for an internal project dashboard.",
+            "Fixed minor UI defects, connected frontend forms to Flask API endpoints, and documented test cases."
+          ],
+          "description": "Assisted with implementing and testing responsive pages for an internal project dashboard. Fixed minor UI defects, connected frontend forms to Flask API endpoints, and documented test cases. Used Git branches and pull requests to collaborate with two other interns.",
+          "summary": "Assisted with implementing and testing responsive pages for an internal project dashboard. Fixed minor UI defects, connected frontend forms to Flask API endpoints, and documented test cases. Used Git branches and pull requests to collaborate with two other interns.",
+          "sourceEvidence": "",
+          "_id": "6aeb5c098a5e2af665b685b8"
+        }
+      ],
+      "certifications": [
+        {
+          "name": "Python for Everybody",
+          "issuer": "Example Online Academy",
+          "status": "",
+          "qualificationType": "Certification",
+          "licenseNumber": "",
+          "year": "2025",
+          "completionDate": "",
+          "expiryDate": "",
+          "details": "Python for Everybody  —  Example Online Academy (2025)",
+          "sourceEvidence": "",
+          "_id": "6aeb5c098a5e2af665b685b9"
+        },
+        {
+          "name": "SQL Fundamentals",
+          "issuer": "Example Learning Platform",
+          "status": "",
+          "qualificationType": "Certification",
+          "licenseNumber": "",
+          "year": "2025",
+          "completionDate": "",
+          "expiryDate": "",
+          "details": "SQL Fundamentals  —  Example Learning Platform (2025)",
+          "sourceEvidence": "",
+          "_id": "6aeb5c098a5e2af665b685ba"
+        }
+      ],
+      "achievements": [
+        {
+          "title": "Participated in a 24-hour college hackathon; collaborated on a sustainability-focused web prototype.",
+          "recognition": "Participated in a 24-hour college hackathon; collaborated on a sustainability-focused web prototype.",
+          "organization": "College",
+          "date": "",
+          "description": "Participated in a 24-hour college hackathon; collaborated on a sustainability-focused web prototype."
+        }
+      ],
+      "additionalInfo": {
+        "languages": [],
+        "interests": [],
+        "availability": "Open to internships and entry-level roles",
+        "workPreference": "Bengaluru / Hybrid / Remote All candidate details and organizations in this resume are fictional and intended only for software testing",
+        "other": "Availability:  Open to internships and entry-level roles  |  Work preference:  Bengaluru / Hybrid / Remote All candidate details and organizations in this resume are fictional and intended only for so"
+      }
+    },
+    "extractionDiagnostics": {
+      "originalFileName": "Aarav_Mehta_Resume.pdf",
+      "fileFormat": "pdf",
+      "fileSize": 29183,
+      "pageCount": 1,
+      "extractionMethod": "pdf-parse-structural",
+      "characterCount": 2883,
+      "wordCount": 393,
+      "isScannedOrImageBased": false,
+      "ocrApplied": false,
+      "validationPassed": true,
+      "geminiModelUsed": "none",
+      "geminiStatus": "FALLBACK_TRIGGERED",
+      "extractedAt": "2026-11-04T16:23:37.006Z"
+    },
+    "analysis": {
+      "summary": "AARAV MEHTA is a developer with demonstrated skills in JavaScript, React, Python, Java, Flask. Portfolio highlights 3 key projects.",
+      "technicalSkills": [
+        "JavaScript",
+        "React",
+        "Python",
+        "Java",
+        "Flask",
+        "MySQL",
+        "SQLite",
+        "SQL",
+        "Git",
+        "GitHub",
+        "HTML",
+        "HTML5",
+        "CSS",
+        "CSS3",
+        "Bootstrap",
+        "Data Structures",
+        "OOP",
+        "Postman",
+        "Chart.js",
+        "DBMS",
+        "Responsive Design",
+        "Debugging"
+      ],
+      "projectsSummary": "3 project(s) documented.",
+      "educationSummary": "Bachelor of Technology in Computer Science and Engineering   —  Example Institute of Technology in Computer Science and Engineering   —  Example Institute of Technology from Institute of Technology.",
+      "experienceSummary": "Experience documented.",
+      "strengths": [
+        "Competency demonstrated across 22 technical skills",
+        "Hands-on capability demonstrated via 3 documented projects",
+        "Strong academic standing with CGPA of 8.2",
+        "Practical industry internship/work experience evidenced",
+        "Verified credentials and course completions validate fundamentals"
+      ],
+      "improvementSuggestions": [],
+      "careerReadinessScore": 95
+    },
+    "analysisSource": "fallback",
+    "analysisModel": "gemini-3.5-flash-lite",
+    "skillGapAnalysis": {
+      "targetJobId": null,
+      "targetJobTitle": "",
+      "generatedAt": "2026-11-04T16:23:54.482Z",
+      "analysisSource": "verified_catalog",
+      "analysisModel": "gemini-3.5-flash-lite",
+      "matchingSkills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Git",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "Python",
+        "Data Structures",
+        "SQL",
+        "Machine Learning",
+        "SOX Compliance",
+        "Financial Reporting",
+        "Continuous Auditing",
+        "Data Analytics"
+      ],
+      "missingSkills": [
+        "Express",
+        "MongoDB",
+        "REST API",
+        "Linux",
+        "Algorithms",
+        "AI",
+        "NLP",
+        "Internal Auditing",
+        "Risk Assessment"
+      ],
+      "recommendedLearningTopics": [
+        {
+          "skill": "Express",
+          "category": "essential",
+          "priorityBadge": "Essential",
+          "shortExplanation": "Master Express to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in Express.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685ca"
+        },
+        {
+          "skill": "MongoDB",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master MongoDB to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in MongoDB.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685cb"
+        },
+        {
+          "skill": "REST API",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master REST API to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in REST API.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685cc"
+        },
+        {
+          "skill": "Linux",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master Linux to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in Linux.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685cd"
+        },
+        {
+          "skill": "Algorithms",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master Algorithms to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in Algorithms.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685ce"
+        },
+        {
+          "skill": "AI",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master AI to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in AI.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685cf"
+        },
+        {
+          "skill": "NLP",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master NLP to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in NLP.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d0"
+        },
+        {
+          "skill": "Internal Auditing",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master Internal Auditing to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in Internal Auditing.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d1"
+        },
+        {
+          "skill": "Risk Assessment",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master Risk Assessment to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in Risk Assessment.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d2"
+        }
+      ],
+      "suggestedProjects": [],
+      "learningResources": [
+        {
+          "skill": "Express",
+          "title": "Express.js Routing, Middleware & API Guide",
+          "provider": "Express.js",
+          "url": "https://expressjs.com/",
+          "shortOutcome": "Master official Express standards and operational workflows.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Essential technical proficiency required across active market roles.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d3"
+        },
+        {
+          "skill": "MongoDB",
+          "title": "MongoDB Manual & Aggregation Framework",
+          "provider": "MongoDB Inc.",
+          "url": "https://www.mongodb.com/docs/",
+          "shortOutcome": "Master official MongoDB standards and operational workflows.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Essential technical proficiency required across active market roles.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d4"
+        },
+        {
+          "skill": "REST API",
+          "title": "MDN Web Docs — RESTful API Architecture Guide",
+          "provider": "Mozilla Developer Network",
+          "url": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+          "shortOutcome": "Master official REST API standards and operational workflows.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Essential technical proficiency required across active market roles.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d5"
+        },
+        {
+          "skill": "Linux",
+          "title": "Linux Journey & System Administration",
+          "provider": "Linux Journey",
+          "url": "https://linuxjourney.com/",
+          "shortOutcome": "Master official Linux standards and operational workflows.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Essential technical proficiency required across active market roles.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d6"
+        },
+        {
+          "skill": "Algorithms",
+          "title": "Algorithms Official Guide & Documentation",
+          "provider": "Official Documentation & Standards",
+          "url": "https://developer.mozilla.org/en-US/search?q=Algorithms",
+          "shortOutcome": "Master core principles, APIs, and implementation standards for Algorithms.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "High-value technical requirement for career advancement.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d7"
+        },
+        {
+          "skill": "AI",
+          "title": "AI Official Guide & Documentation",
+          "provider": "Official Documentation & Standards",
+          "url": "https://developer.mozilla.org/en-US/search?q=AI",
+          "shortOutcome": "Master core principles, APIs, and implementation standards for AI.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "High-value technical requirement for career advancement.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d8"
+        },
+        {
+          "skill": "NLP",
+          "title": "NLP Official Guide & Documentation",
+          "provider": "Official Documentation & Standards",
+          "url": "https://developer.mozilla.org/en-US/search?q=NLP",
+          "shortOutcome": "Master core principles, APIs, and implementation standards for NLP.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "High-value technical requirement for career advancement.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685d9"
+        },
+        {
+          "skill": "Internal Auditing",
+          "title": "IIA Global Internal Audit Standards & Professional Practices",
+          "provider": "Institute of Internal Auditors (IIA)",
+          "url": "https://www.theiia.org/",
+          "shortOutcome": "Master official Internal Auditing standards and operational workflows.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Essential technical proficiency required across active market roles.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685da"
+        },
+        {
+          "skill": "Risk Assessment",
+          "title": "COSO Enterprise Risk Management (ERM) Framework",
+          "provider": "Committee of Sponsoring Organizations (COSO)",
+          "url": "https://www.coso.org/",
+          "shortOutcome": "Master official Risk Assessment standards and operational workflows.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Essential technical proficiency required across active market roles.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aeb5c1a8a5e2af665b685db"
+        }
+      ]
+    },
+    "createdAt": "2026-11-04T16:23:37.560Z",
+    "updatedAt": "2026-11-05T11:04:37.810Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeb85b9e69150ca4df3a130",
+    "user": "6aeb16658cbcf37318623f8f",
+    "version": 7,
+    "isActiveVersion": true,
+    "isDeleted": false,
+    "deletedAt": null,
+    "originalFileName": "Candidate2_Resume.pdf",
+    "fileUrl": "/uploads/resume-6aeb16658cbcf37318623f8f-1793820067767.pdf",
+    "fileSize": 25167,
+    "mimeType": "application/pdf",
+    "rawText": "David Keller, CPA, CIA\nChicago, IL | +1 (312) 555-0193 | david.keller.audit@example.com\nLinkedIn: https://linkedin.com/in/david-keller-audit | Portfolio: https://davidkeller.cpa\nPROFESSIONAL SUMMARY\nSenior Internal Auditor and Risk Specialist with over 6 years of experience leading Sarbanes-Oxley (SOX)\ncompliance audits, financial statement evaluations, enterprise risk assessments, and forensic investigations.\nProven track record of designing data-driven audit testing procedures and presenting audit findings to Executive Committees.\nCERTIFICATIONS & EDUCATION\n Certified Public Accountant (CPA)\n State Board of Accountancy | Active License\n Certified Internal Auditor (CIA)\n Institute of Internal Auditors (IIA)\n Bachelor of Science in Accounting & Finance\n University of Illinois | Graduated May 2021\n Honors: Magna Cum Laude | GPA: 3.85/4.0\nPROFESSIONAL EXPERIENCE\nSenior Internal Auditor  Grant Thornton LLP (2021 - Present)\n Directed financial and operational audits across 12 mid-cap client organizations, testing over 250 internal control matrices.\n Conducted fraud risk assessments and operational audits covering revenue recognition, treasury, and inventory management.\n Automated audit testing scripts using Python and SQL, reducing sample testing cycle time by 35%.\nInternal Audit Associate  Baker Tilly US (2019 - 2021)\n Evaluated SOX 404 compliance controls for publicly traded manufacturing and technology entities.\n Documented business process narratives, flowcharts, and risk control matrices (RCMs).\nCORE SKILLS & COMPETENCIES\n Audit & Compliance: Internal Audit, SOX Compliance, GAAP, US GAAS, Risk Assessment, COSO Framework\n Financial Analysis: Financial Reporting, Variance Analysis, Forensic Accounting, Internal Controls\n Technical & Data Tools: Python, SQL, Advanced Excel (VBA), Power BI, Alteryx\nACHIEVEMENTS\n Grant Thornton Audit Innovation Award 2023 for Python-based automated sampling model.\n Keynote Speaker at IIA Chicago Chapter Conference on Continuous Auditing 2024.\nADDITIONAL INFORMATION\n Availability: 30 days notice | Work Preference: Hybrid (Chicago) | Languages: English",
+    "extractedData": {
+      "name": "David Keller CPA CIA",
+      "email": "david.keller.audit@example.com",
+      "phone": "+1 (312) 555-0193",
+      "location": "David Keller, CP",
+      "contactInfo": {
+        "linkedin": "linkedin.com/in/david-keller-audit",
+        "github": "",
+        "portfolio": "https://linkedin.com"
+      },
+      "education": [
+        {
+          "institution": "University of Illinois",
+          "degree": "Bachelor of Science in Accounting & Finance",
+          "branch": "Accounting & Finance",
+          "cgpa": 3.85,
+          "year": "May 2021",
+          "honors": "Magna Cum Laude",
+          "academicDetails": "Honors: Magna Cum Laude | GPA: 3.85/4.0",
+          "sourceEvidence": "Bachelor of Science in Accounting & Finance | University of Illinois | Graduated May 2021 | Honors: Magna Cum Laude | GPA: 3.85/4.0",
+          "_id": "6aeb85b9e69150ca4df3a131"
+        }
+      ],
+      "skills": [
+        "Python",
+        "SQL"
+      ],
+      "projects": [],
+      "experience": [
+        {
+          "role": "Senior Internal Auditor  Grant Thornton LLP (2021 - Present)",
+          "company": "",
+          "employmentType": "Full-time",
+          "startDate": "",
+          "endDate": "",
+          "duration": "2021 - Present",
+          "responsibilities": [
+            "Directed financial and operational audits across 12 mid-cap client organizations, testing over 250 internal control matrices.",
+            "Conducted fraud risk assessments and operational audits covering revenue recognition, treasury, and inventory management.",
+            "Automated audit testing scripts using Python and SQL, reducing sample testing cycle time by 35%."
+          ],
+          "technologies": [],
+          "contributions": [],
+          "highlights": [],
+          "summary": "Directed financial and operational audits across 12 mid-cap client organizations, testing over 250 internal control matrices. Conducted fraud risk assessments and operational audits covering revenue recognition, treasury, and inventory management. Automated audit testing scripts using Python and SQL, reducing sample testing cycle time by 35%.",
+          "sourceEvidence": "Senior Internal Auditor  Grant Thornton LLP (2021 - Present)",
+          "_id": "6aeb85b9e69150ca4df3a132"
+        },
+        {
+          "role": "Internal Audit Associate  Baker Tilly US (2019 - 2021)",
+          "company": "",
+          "employmentType": "Full-time",
+          "startDate": "",
+          "endDate": "",
+          "duration": "2019 - 2021",
+          "responsibilities": [
+            "Evaluated SOX 404 compliance controls for publicly traded manufacturing and technology entities."
+          ],
+          "technologies": [],
+          "contributions": [],
+          "highlights": [],
+          "summary": "Evaluated SOX 404 compliance controls for publicly traded manufacturing and technology entities.",
+          "sourceEvidence": "Internal Audit Associate  Baker Tilly US (2019 - 2021)",
+          "_id": "6aeb85b9e69150ca4df3a133"
+        },
+        {
+          "role": "Documented business process narratives, flowcharts, and risk control matrices (RCMs).",
+          "company": "",
+          "employmentType": "Full-time",
+          "startDate": "",
+          "endDate": "",
+          "duration": "",
+          "responsibilities": [],
+          "technologies": [],
+          "contributions": [],
+          "highlights": [],
+          "summary": "",
+          "sourceEvidence": "Documented business process narratives, flowcharts, and risk control matrices (RCMs).",
+          "_id": "6aeb85b9e69150ca4df3a134"
+        }
+      ],
+      "internships": [],
+      "certifications": [
+        {
+          "name": "Certified Public Accountant (CPA)",
+          "issuer": "State Board of Accountancy",
+          "status": "Active License",
+          "qualificationType": "Professional Qualification",
+          "licenseNumber": "",
+          "year": "",
+          "completionDate": "",
+          "expiryDate": "",
+          "details": "Certified Public Accountant (CPA) | State Board of Accountancy | Active License",
+          "sourceEvidence": "Certified Public Accountant (CPA) | State Board of Accountancy | Active License",
+          "_id": "6aeb85b9e69150ca4df3a135"
+        },
+        {
+          "name": "Certified Internal Auditor (CIA)",
+          "issuer": "Institute of Internal Auditors (IIA)",
+          "status": "Active License",
+          "qualificationType": "Professional Certification",
+          "licenseNumber": "",
+          "year": "",
+          "completionDate": "",
+          "expiryDate": "",
+          "details": "Certified Internal Auditor (CIA) | Institute of Internal Auditors (IIA)",
+          "sourceEvidence": "Certified Internal Auditor (CIA) | Institute of Internal Auditors (IIA)",
+          "_id": "6aeb85b9e69150ca4df3a136"
+        }
+      ],
+      "achievements": [
+        {
+          "title": "Grant Thornton Audit Innovation Award 2023 for Python-based automated sampling model.",
+          "recognition": "Grant Thornton Audit Innovation Award 2023 for Python-based automated sampling model.",
+          "organization": "Competition / Organization",
+          "date": "2023",
+          "description": "Grant Thornton Audit Innovation Award 2023 for Python-based automated sampling model.",
+          "sourceEvidence": "Grant Thornton Audit Innovation Award 2023 for Python-based automated sampling model."
+        },
+        {
+          "title": "Keynote Speaker at IIA Chicago Chapter Conference on Continuous Auditing 2024.",
+          "recognition": "Keynote Speaker at IIA Chicago Chapter Conference on Continuous Auditing 2024.",
+          "organization": "Competition / Organization",
+          "date": "2024",
+          "description": "Keynote Speaker at IIA Chicago Chapter Conference on Continuous Auditing 2024.",
+          "sourceEvidence": "Keynote Speaker at IIA Chicago Chapter Conference on Continuous Auditing 2024."
+        }
+      ],
+      "additionalInfo": {
+        "languages": [
+          "English"
+        ],
+        "interests": [],
+        "availability": "30 days notice",
+        "workPreference": "Hybrid (Chicago)",
+        "other": "Availability: 30 days notice | Work Preference: Hybrid (Chicago) | Languages: English"
+      }
+    },
+    "extractionDiagnostics": {
+      "originalFileName": "Candidate2_Resume.pdf",
+      "fileFormat": "pdf",
+      "fileSize": 25167,
+      "pageCount": 1,
+      "extractionMethod": "pdf-parse-structural",
+      "characterCount": 2116,
+      "wordCount": 269,
+      "isScannedOrImageBased": false,
+      "ocrApplied": false,
+      "validationPassed": true,
+      "geminiModelUsed": "none",
+      "geminiStatus": "FALLBACK_TRIGGERED",
+      "extractedAt": "2026-11-04T19:21:29.018Z"
+    },
+    "analysis": {
+      "summary": "David Keller CPA CIA is a qualified professional with demonstrated skills in Python, SQL. ",
+      "technicalSkills": [
+        "Python",
+        "SQL"
+      ],
+      "projectsSummary": "Not mentioned in uploaded resume.",
+      "educationSummary": "Bachelor of Science in Accounting & Finance from University of Illinois.",
+      "experienceSummary": "Experience documented.",
+      "strengths": [
+        "Practical industry internship/work experience evidenced",
+        "Verified credentials and course completions validate fundamentals"
+      ],
+      "improvementSuggestions": [
+        "Build production-grade full-stack applications with persistent databases"
+      ],
+      "careerReadinessScore": 70
+    },
+    "analysisSource": "fallback",
+    "analysisModel": "gemini-3.5-flash-lite",
+    "skillGapAnalysis": {
+      "targetJobTitle": "",
+      "analysisSource": "",
+      "analysisModel": "",
+      "matchingSkills": [],
+      "missingSkills": [],
+      "recommendedLearningTopics": [],
+      "suggestedProjects": [],
+      "learningResources": []
+    },
+    "createdAt": "2026-11-04T19:21:29.102Z",
+    "updatedAt": "2026-11-04T19:21:29.102Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec62c552bad2837675243a",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "version": 1,
+    "isActiveVersion": false,
+    "isDeleted": true,
+    "deletedAt": "2026-11-05T14:08:13.582Z",
+    "originalFileName": "Anwar_Khan_Software_Developer.pdf",
+    "fileUrl": "/uploads/resume-6aea0a6ecc28aa2d61981fde-1793809394681.pdf",
+    "fileSize": 29183,
+    "mimeType": "application/pdf",
+    "rawText": "Anwar Khan Software Developer Bengaluru India Skills: React, Node.js, Express, JavaScript, TypeScript, Python, Flask, MongoDB, MySQL, Git, Postman, REST APIs, HTML5, CSS3",
+    "extractedData": {
+      "name": "Anwar Khan",
+      "email": "anwarkhan1003206@gmail.com",
+      "phone": "+91 98765 43210",
+      "location": "Bengaluru, India",
+      "education": [
+        {
+          "institution": "Apex Institute of Technology",
+          "degree": "B.Tech in Computer Science & Engineering",
+          "branch": "",
+          "cgpa": 8.8,
+          "year": "2024",
+          "honors": "",
+          "academicDetails": "",
+          "sourceEvidence": "",
+          "_id": "6aec62c552bad2837675243b"
+        }
+      ],
+      "skills": [
+        "React",
+        "Node.js",
+        "Express",
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Flask",
+        "MongoDB",
+        "MySQL",
+        "Git",
+        "Postman",
+        "REST APIs",
+        "HTML5",
+        "CSS3"
+      ],
+      "projects": [
+        {
+          "title": "Talentflow AI Recruitment Platform",
+          "description": "Multi-role recruitment system with Gemini resume intelligence, weighted ATS match scoring, and interactive candidate dossier.",
+          "problemSolved": "",
+          "technologies": [],
+          "sourceEvidence": "",
+          "_id": "6aec62c552bad2837675243c"
+        },
+        {
+          "title": "Cloud Service Telemetry Monitor",
+          "description": "Distributed system metrics monitor with automated threshold alerts.",
+          "problemSolved": "",
+          "technologies": [],
+          "sourceEvidence": "",
+          "_id": "6aec62c552bad2837675243d"
+        }
+      ],
+      "experience": [
+        {
+          "role": "",
+          "company": "TechFlow Solutions",
+          "employmentType": "Full-time",
+          "startDate": "",
+          "endDate": "",
+          "duration": "6 Months",
+          "responsibilities": [
+            "Built responsive React frontend dashboards with real-time Socket.IO communication.",
+            "Engineered RESTful backend microservices in Node.js, Express, and MongoDB.",
+            "Optimized database queries and API response latencies."
+          ],
+          "technologies": [],
+          "contributions": [],
+          "highlights": [],
+          "summary": "",
+          "sourceEvidence": "",
+          "_id": "6aec62c552bad2837675243e"
+        }
+      ],
+      "certifications": [
+        {
+          "name": "Meta Certified Front-End Developer",
+          "issuer": "Meta / Coursera",
+          "status": "",
+          "qualificationType": "Certification",
+          "licenseNumber": "",
+          "year": "2023",
+          "completionDate": "",
+          "expiryDate": "",
+          "details": "",
+          "sourceEvidence": "",
+          "_id": "6aec62c552bad2837675243f"
+        }
+      ],
+      "contactInfo": {
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "internships": [],
+      "achievements": [],
+      "additionalInfo": {
+        "languages": [],
+        "interests": [],
+        "availability": "",
+        "workPreference": "",
+        "other": ""
+      }
+    },
+    "extractionDiagnostics": {
+      "originalFileName": "",
+      "fileFormat": "",
+      "fileSize": 0,
+      "pageCount": 1,
+      "extractionMethod": "",
+      "characterCount": 0,
+      "wordCount": 0,
+      "isScannedOrImageBased": false,
+      "ocrApplied": false,
+      "validationPassed": true,
+      "geminiModelUsed": "",
+      "geminiStatus": "",
+      "extractedAt": "2026-11-05T11:04:37.848Z"
+    },
+    "analysis": {
+      "summary": "Proficient full stack developer with practical experience in React, Node.js, Express, MongoDB, and Python.",
+      "technicalSkills": [
+        "React",
+        "Node.js",
+        "Express",
+        "JavaScript",
+        "MongoDB",
+        "Python",
+        "Flask"
+      ],
+      "strengths": [
+        "Modern full-stack web architectures",
+        "REST API design",
+        "Database modeling and optimization"
+      ],
+      "projectsSummary": "",
+      "educationSummary": "",
+      "experienceSummary": "",
+      "improvementSuggestions": [],
+      "careerReadinessScore": 75
+    },
+    "analysisSource": "fallback",
+    "analysisModel": "",
+    "skillGapAnalysis": {
+      "targetJobId": null,
+      "targetJobTitle": "",
+      "generatedAt": "2026-11-05T14:07:17.951Z",
+      "analysisSource": "verified_catalog",
+      "analysisModel": "gemini-3.5-flash-lite",
+      "matchingSkills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "REST API",
+        "Git",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "Python",
+        "Data Structures",
+        "SQL",
+        "Machine Learning"
+      ],
+      "missingSkills": [
+        "Linux",
+        "Algorithms",
+        "AI",
+        "NLP"
+      ],
+      "recommendedLearningTopics": [
+        {
+          "skill": "Linux",
+          "category": "essential",
+          "priorityBadge": "Essential",
+          "shortExplanation": "Master Linux to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in Linux.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45db3"
+        },
+        {
+          "skill": "Algorithms",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master Algorithms to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in Algorithms.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45db4"
+        },
+        {
+          "skill": "AI",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master AI to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in AI.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45db5"
+        },
+        {
+          "skill": "NLP",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master NLP to qualify for target roles.",
+          "targetJobRoles": [
+            "Full Stack Developer"
+          ],
+          "whyRecommended": "",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated foundation from verified resume.",
+          "whatKnowledgeIsMissing": "Target knowledge gap in NLP.",
+          "whatToLearn": "",
+          "impactOnEligibility": "",
+          "impactOnReadiness": "Bridges mandatory requirement for target roles.",
+          "learningSequence": "",
+          "suggestedSequence": "Step 1: Core Fundamentals -> Step 2: Implementation -> Step 3: Production Hardening",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45db6"
+        }
+      ],
+      "suggestedProjects": [
+        {
+          "title": "Linux Application Service",
+          "shortDescription": "A hands-on system to implement Linux in a production-like workflow.",
+          "description": "",
+          "problemSolved": "Automates workflow and data integration requiring Linux.",
+          "mainFeatures": [
+            "Core Linux engine",
+            "REST endpoints",
+            "Data validation and persistence"
+          ],
+          "implementationApproach": "Build modular services implementing Linux best practices.",
+          "technologiesRequired": [
+            "Linux",
+            "Node.js",
+            "Express"
+          ],
+          "skillsDemonstrated": [
+            "Linux",
+            "Backend Architecture"
+          ],
+          "skillsDeveloped": "Hands-on proficiency with Linux",
+          "relevance": "Directly bridges verified gap in Linux.",
+          "additionalSkillsDeveloped": "",
+          "difficulty": "Intermediate",
+          "expectedPortfolioOutcome": "",
+          "_id": "6aec8d958c1da51935d45db7"
+        },
+        {
+          "title": "Algorithms Application Service",
+          "shortDescription": "A hands-on system to implement Algorithms in a production-like workflow.",
+          "description": "",
+          "problemSolved": "Automates workflow and data integration requiring Algorithms.",
+          "mainFeatures": [
+            "Core Algorithms engine",
+            "REST endpoints",
+            "Data validation and persistence"
+          ],
+          "implementationApproach": "Build modular services implementing Algorithms best practices.",
+          "technologiesRequired": [
+            "Algorithms",
+            "Node.js",
+            "Express"
+          ],
+          "skillsDemonstrated": [
+            "Algorithms",
+            "Backend Architecture"
+          ],
+          "skillsDeveloped": "Hands-on proficiency with Algorithms",
+          "relevance": "Directly bridges verified gap in Algorithms.",
+          "additionalSkillsDeveloped": "",
+          "difficulty": "Beginner",
+          "expectedPortfolioOutcome": "",
+          "_id": "6aec8d958c1da51935d45db8"
+        }
+      ],
+      "learningResources": [
+        {
+          "skill": "Linux",
+          "title": "Linux Journey & System Administration",
+          "provider": "Linux Journey",
+          "url": "https://linuxjourney.com/",
+          "shortOutcome": "Master official Linux standards and operational workflows.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Essential technical proficiency required across active market roles.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45db9"
+        },
+        {
+          "skill": "Algorithms",
+          "title": "Algorithms Official Guide & Documentation",
+          "provider": "Official Documentation & Standards",
+          "url": "https://developer.mozilla.org/en-US/search?q=Algorithms",
+          "shortOutcome": "Master core principles, APIs, and implementation standards for Algorithms.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "High-value technical requirement for career advancement.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45dba"
+        },
+        {
+          "skill": "AI",
+          "title": "AI Official Guide & Documentation",
+          "provider": "Official Documentation & Standards",
+          "url": "https://developer.mozilla.org/en-US/search?q=AI",
+          "shortOutcome": "Master core principles, APIs, and implementation standards for AI.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "High-value technical requirement for career advancement.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45dbb"
+        },
+        {
+          "skill": "NLP",
+          "title": "NLP Official Guide & Documentation",
+          "provider": "Official Documentation & Standards",
+          "url": "https://developer.mozilla.org/en-US/search?q=NLP",
+          "shortOutcome": "Master core principles, APIs, and implementation standards for NLP.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "High-value technical requirement for career advancement.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aec8d958c1da51935d45dbc"
+        }
+      ]
+    },
+    "createdAt": "2026-11-05T11:04:37.865Z",
+    "updatedAt": "2026-11-05T14:08:13.589Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec8f108c1da51935d46059",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "version": 3,
+    "isActiveVersion": true,
+    "isDeleted": false,
+    "deletedAt": null,
+    "originalFileName": "Front-End Developer Resume.pdf",
+    "fileUrl": "/uploads/resume-6aea0a6ecc28aa2d61981fde-1793887988866.pdf",
+    "fileSize": 98743,
+    "mimeType": "application/pdf",
+    "rawText": "Alex Chen\nSenior Front-End Developer\nSan Francisco, CA •  (555) 123-4567 •  alex.chen@example.com\ngithub.com/alexchen •  linkedin.com/in/alexchen •  alexchen.dev\nPROFESSIONAL SUMMARY\nResults-driven Front-End Developer with 6+ years of experience building accessible, responsive, and\nhigh-performance web applications. Expertise in the React ecosystem, modern JavaScript, and state\nmanagement. Passionate about translating complex UI/UX designs into pixel-perfect, scalable code\nwhile optimizing core web vitals and ensuring seamless cross-browser compatibility.\nTECHNICAL SKILLS\nLanguages: JavaScript (ES6+), TypeScript, HTML5, CSS3, GraphQL\nFrameworks &\nLibraries:\nReact.js, Next.js, Redux Toolkit, Vue.js, Tailwind CSS, Material UI, SASS\nTools & Testing: Git, Webpack, Vite, Jest, React Testing Library, Cypress, Figma, Docker\nPROFESSIONAL EXPERIENCE\nSenior Front-End Engineer Oct 2021  –   Present\nTechFlow Solutions, San Francisco, CA\nSpearheaded the migration of a legacy monolithic SPA to a Next.js framework, improving page load\nspeeds by 40% and boosting SEO rankings.\nArchitected a reusable UI component library using React, TypeScript, and Storybook, adopted by 3\ndistinct product teams to ensure design consistency.\nIntegrated complex RESTful and GraphQL APIs to handle real-time data visualization for an analytics\ndashboard serving 50k+ daily active users.\nMentored 3 junior developers through pair programming, code reviews, and leading bi-weekly technical\nworkshops.\nFront-End Developer Jun 2018  –   Sep 2021\nPixelWeb Agency, Austin, TX\nDeveloped and deployed 15+ responsive e-commerce websites using React and Redux, directly\ncontributing to a 25% increase in average client conversion rates.\nCollaborated closely with UX/UI designers via Figma to implement complex, interactive animations\nusing Framer Motion and standard CSS transitions.\nAuthored comprehensive unit and integration tests using Jest and Cypress, increasing overall code\ncoverage from 45% to 85%.\nOptimized web applications for accessibility (WCAG 2.1 AA), ensuring broad usability for users with\ndisabilities.\nAlex Chen  —   Resume Page 1 of 2\n\nJunior Web Developer Jan 2017  –   May 2018\nStartUp Inc., Remote\nAssisted in building marketing landing pages using HTML, CSS, and Vanilla JavaScript.\nImplemented dynamic form validations and integrated third-party payment gateways via Stripe API.\nEDUCATION\nBachelor of Science in Computer Science Sep 2013  –   Dec 2016\nUniversity of Texas at Austin\nRelevant Coursework: Web Development, Data Structures, Algorithms, Human-Computer Interaction\nAlex Chen  —   Resume Page 2 of 2",
+    "extractedData": {
+      "name": "Alex Chen",
+      "email": "alex.chen@example.com",
+      "phone": "(555) 123-4567",
+      "location": "San Francisco, CA",
+      "contactInfo": {
+        "linkedin": "linkedin.com/in/alexchen",
+        "github": "github.com/alexchen",
+        "portfolio": "alexchen.dev"
+      },
+      "education": [
+        {
+          "institution": "University of Texas at Austin",
+          "degree": "Bachelor of Science in Computer Science",
+          "branch": "Computer Science",
+          "cgpa": 0,
+          "year": "Sep 2013 – Dec 2016",
+          "honors": "",
+          "academicDetails": "Relevant Coursework: Web Development, Data Structures, Algorithms, Human-Computer Interaction",
+          "sourceEvidence": "Bachelor of Science in Computer Science Sep 2013 – Dec 2016\nUniversity of Texas at Austin\nRelevant Coursework: Web Development, Data Structures, Algorithms, Human-Computer Interaction",
+          "_id": "6aec8f108c1da51935d4605a"
+        }
+      ],
+      "skills": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "GraphQL",
+        "React.js",
+        "Next.js",
+        "Redux Toolkit",
+        "Vue.js",
+        "Tailwind CSS",
+        "Material UI",
+        "SASS",
+        "Git",
+        "Webpack",
+        "Vite",
+        "Jest",
+        "React Testing Library",
+        "Cypress",
+        "Figma",
+        "Docker"
+      ],
+      "projects": [],
+      "experience": [
+        {
+          "role": "Senior Front-End Engineer",
+          "company": "TechFlow Solutions",
+          "employmentType": "Full-time",
+          "startDate": "Oct 2021",
+          "endDate": "Present",
+          "duration": "Oct 2021 – Present",
+          "responsibilities": [
+            "Spearheaded the migration of a legacy monolithic SPA to a Next.js framework, improving page load speeds by 40% and boosting SEO rankings.",
+            "Architected a reusable UI component library using React, TypeScript, and Storybook, adopted by 3 distinct product teams to ensure design consistency.",
+            "Integrated complex RESTful and GraphQL APIs to handle real-time data visualization for an analytics dashboard serving 50k+ daily active users.",
+            "Mentored 3 junior developers through pair programming, code reviews, and leading bi-weekly technical workshops."
+          ],
+          "technologies": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Storybook",
+            "RESTful APIs",
+            "GraphQL"
+          ],
+          "contributions": [
+            "Improved page load speeds by 40% and boosted SEO rankings.",
+            "Created UI component library adopted by 3 distinct product teams.",
+            "Engineered real-time data visualization dashboard serving 50k+ daily active users."
+          ],
+          "highlights": [],
+          "summary": "Spearheaded Next.js migrations, architected UI component libraries, integrated RESTful/GraphQL APIs, and mentored junior developers.",
+          "sourceEvidence": "Senior Front-End Engineer Oct 2021 – Present\nTechFlow Solutions, San Francisco, CA\nSpearheaded the migration of a legacy monolithic SPA to a Next.js framework, improving page load speeds by 40% and boosting SEO rankings.\nArchitected a reusable UI component library using React, TypeScript, and Storybook, adopted by 3 distinct product teams to ensure design consistency.\nIntegrated complex RESTful and GraphQL APIs to handle real-time data visualization for an analytics dashboard serving 50k+ daily active users.\nMentored 3 junior developers through pair programming, code reviews, and leading bi-weekly technical workshops.",
+          "_id": "6aec8f108c1da51935d4605b"
+        },
+        {
+          "role": "Front-End Developer",
+          "company": "PixelWeb Agency",
+          "employmentType": "Full-time",
+          "startDate": "Jun 2018",
+          "endDate": "Sep 2021",
+          "duration": "Jun 2018 – Sep 2021",
+          "responsibilities": [
+            "Developed and deployed 15+ responsive e-commerce websites using React and Redux, directly contributing to a 25% increase in average client conversion rates.",
+            "Collaborated closely with UX/UI designers via Figma to implement complex, interactive animations using Framer Motion and standard CSS transitions.",
+            "Authored comprehensive unit and integration tests using Jest and Cypress, increasing overall code coverage from 45% to 85%.",
+            "Optimized web applications for accessibility (WCAG 2.1 AA), ensuring broad usability for users with disabilities."
+          ],
+          "technologies": [
+            "React",
+            "Redux",
+            "Figma",
+            "Framer Motion",
+            "CSS",
+            "Jest",
+            "Cypress"
+          ],
+          "contributions": [
+            "Contributed to a 25% increase in average client conversion rates.",
+            "Increased overall code coverage from 45% to 85%.",
+            "Ensured WCAG 2.1 AA web accessibility compliance."
+          ],
+          "highlights": [],
+          "summary": "Developed e-commerce websites, created animations with Framer Motion, wrote unit/integration tests, and optimized web apps for accessibility.",
+          "sourceEvidence": "Front-End Developer Jun 2018 – Sep 2021\nPixelWeb Agency, Austin, TX\nDeveloped and deployed 15+ responsive e-commerce websites using React and Redux, directly contributing to a 25% increase in average client conversion rates.\nCollaborated closely with UX/UI designers via Figma to implement complex, interactive animations using Framer Motion and standard CSS transitions.\nAuthored comprehensive unit and integration tests using Jest and Cypress, increasing overall code coverage from 45% to 85%.\nOptimized web applications for accessibility (WCAG 2.1 AA), ensuring broad usability for users with disabilities.",
+          "_id": "6aec8f108c1da51935d4605c"
+        },
+        {
+          "role": "Junior Web Developer",
+          "company": "StartUp Inc.",
+          "employmentType": "Full-time",
+          "startDate": "Jan 2017",
+          "endDate": "May 2018",
+          "duration": "Jan 2017 – May 2018",
+          "responsibilities": [
+            "Assisted in building marketing landing pages using HTML, CSS, and Vanilla JavaScript.",
+            "Implemented dynamic form validations and integrated third-party payment gateways via Stripe API."
+          ],
+          "technologies": [
+            "HTML",
+            "CSS",
+            "Vanilla JavaScript",
+            "Stripe API"
+          ],
+          "contributions": [
+            "Implemented dynamic form validations and Stripe API payment integrations."
+          ],
+          "highlights": [],
+          "summary": "Assisted in building marketing landing pages and integrated third-party payment gateways.",
+          "sourceEvidence": "Junior Web Developer Jan 2017 – May 2018\nStartUp Inc., Remote\nAssisted in building marketing landing pages using HTML, CSS, and Vanilla JavaScript.\nImplemented dynamic form validations and integrated third-party payment gateways via Stripe API.",
+          "_id": "6aec8f108c1da51935d4605d"
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "achievements": [],
+      "additionalInfo": {
+        "languages": [],
+        "interests": [],
+        "availability": "",
+        "workPreference": "",
+        "other": ""
+      }
+    },
+    "extractionDiagnostics": {
+      "originalFileName": "Front-End Developer Resume.pdf",
+      "fileFormat": "pdf",
+      "fileSize": 98743,
+      "pageCount": 2,
+      "extractionMethod": "gemini-multimodal-pdf",
+      "characterCount": 2608,
+      "wordCount": 353,
+      "isScannedOrImageBased": false,
+      "ocrApplied": false,
+      "validationPassed": true,
+      "geminiModelUsed": "gemini-3.5-flash",
+      "geminiStatus": "SUCCESS_HTTP_200",
+      "extractedAt": "2026-11-05T14:13:36.053Z"
+    },
+    "analysis": {
+      "summary": "Alex Chen is an accomplished Senior Front-End Developer with over 6 years of experience specializing in React, Next.js, TypeScript, and modern state management. He holds a Bachelor of Science in Computer Science from the University of Texas at Austin and has demonstrated strong capability in technical leadership, web performance optimization, UI design systems, and web accessibility.",
+      "technicalSkills": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "GraphQL",
+        "React.js",
+        "Next.js",
+        "Redux Toolkit",
+        "Vue.js",
+        "Tailwind CSS",
+        "Material UI",
+        "SASS",
+        "Git",
+        "Webpack",
+        "Vite",
+        "Jest",
+        "React Testing Library",
+        "Cypress",
+        "Figma",
+        "Docker"
+      ],
+      "projectsSummary": "Not mentioned in uploaded resume.",
+      "educationSummary": "Bachelor of Science in Computer Science from the University of Texas at Austin (Sep 2013 – Dec 2016), covering core coursework in Web Development, Data Structures, Algorithms, and Human-Computer Interaction.",
+      "experienceSummary": "Over 6 years of full-time front-end development experience across TechFlow Solutions (Senior Front-End Engineer), PixelWeb Agency (Front-End Developer), and StartUp Inc. (Junior Web Developer), leading projects in component libraries, SPA migrations, unit/integration testing, and performance enhancements.",
+      "strengths": [
+        "Proven leadership in migrating SPAs to Next.js and improving page load speeds by 40%",
+        "Solid testing background with Jest and Cypress, elevating test coverage up to 85%",
+        "Strong commitment to accessibility compliance (WCAG 2.1 AA)",
+        "Clear mentorship skills guiding junior engineers through workshops and pair programming"
+      ],
+      "improvementSuggestions": [
+        "Consider adding a dedicated projects section showcasing personal or open-source repositories.",
+        "Include relevant professional certifications (e.g., AWS Certified Cloud Developer or Meta Front-End Developer certification) to further boost credentials."
+      ],
+      "careerReadinessScore": 92
+    },
+    "analysisSource": "gemini",
+    "analysisModel": "gemini-3.5-flash",
+    "skillGapAnalysis": {
+      "targetJobId": "6aec8d5f8c1da51935d45d38",
+      "targetJobTitle": "Frontend dev (Microsoft)",
+      "generatedAt": "2026-11-06T15:54:50.318Z",
+      "analysisSource": "gemini",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "matchingSkills": [
+        "JavaScript",
+        "React",
+        "Git"
+      ],
+      "missingSkills": [
+        "Node.js"
+      ],
+      "recommendedLearningTopics": [
+        {
+          "skill": "Node.js",
+          "category": "essential",
+          "priorityBadge": "Essential",
+          "shortExplanation": "Learn to execute JavaScript on the server side to build scalable network applications and API gateways.",
+          "targetJobRoles": [
+            "Frontend dev"
+          ],
+          "whyRecommended": "Learn to execute JavaScript on the server side to build scalable network applications and API gateways.",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Solid experience with modern JavaScript (ES6+), TypeScript, and consuming RESTful/GraphQL APIs.",
+          "whatKnowledgeIsMissing": "Server-side environment configuration, event-loop management, and file system operations.",
+          "whatToLearn": "",
+          "impactOnEligibility": "Bridging this gap transforms the candidate into a full-stack capable frontend engineer, satisfying requirements for top-tier tech roles.",
+          "impactOnReadiness": "Bridging this gap transforms the candidate into a full-stack capable frontend engineer, satisfying requirements for top-tier tech roles.",
+          "learningSequence": "Step 1: Understand event-driven architecture -> Step 2: Build Express.js APIs -> Step 3: Integrate with databases and Docker containerization.",
+          "suggestedSequence": "Step 1: Understand event-driven architecture -> Step 2: Build Express.js APIs -> Step 3: Integrate with databases and Docker containerization.",
+          "expectedOutcome": "",
+          "_id": "6aedf84a05c1b9fa30fe9b30"
+        },
+        {
+          "skill": "MongoDB",
+          "category": "high_value",
+          "priorityBadge": "Recommended",
+          "shortExplanation": "Master a NoSQL database system to handle document-based data storage and retrieval in modern web applications.",
+          "targetJobRoles": [
+            "Frontend dev"
+          ],
+          "whyRecommended": "Master a NoSQL database system to handle document-based data storage and retrieval in modern web applications.",
+          "requiredOrPreferred": "",
+          "whatCandidateKnows": "Demonstrated data-driven development using GraphQL and RESTful APIs on the frontend.",
+          "whatKnowledgeIsMissing": "Database schema design, CRUD operations, and Mongoose modeling.",
+          "whatToLearn": "",
+          "impactOnEligibility": "Adds a complete database layer to the candidate's portfolio, aligning perfectly with the preferred skills of targeted enterprise roles.",
+          "impactOnReadiness": "Adds a complete database layer to the candidate's portfolio, aligning perfectly with the preferred skills of targeted enterprise roles.",
+          "learningSequence": "Step 1: Database normalization principles -> Step 2: MongoDB Atlas setup -> Step 3: Connecting with Node.js via Mongoose.",
+          "suggestedSequence": "Step 1: Database normalization principles -> Step 2: MongoDB Atlas setup -> Step 3: Connecting with Node.js via Mongoose.",
+          "expectedOutcome": "",
+          "_id": "6aedf84a05c1b9fa30fe9b31"
+        }
+      ],
+      "suggestedProjects": [
+        {
+          "title": "Full-Stack Task Management API",
+          "shortDescription": "A robust backend service using Node.js and MongoDB to manage task lifecycles with secure authentication.",
+          "description": "A robust backend service using Node.js and MongoDB to manage task lifecycles with secure authentication.",
+          "problemSolved": "Provides a clean interface for data persistence and user-specific task management.",
+          "mainFeatures": [
+            "User registration/login with JWT",
+            "CRUD operations for task items",
+            "Filtering and sorting logic",
+            "API documentation via Swagger"
+          ],
+          "implementationApproach": "Initialize Express server with middleware for security, define Mongoose schemas, implement controller logic for CRUD, and connect to a MongoDB cluster.",
+          "technologiesRequired": [
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Mongoose",
+            "JWT"
+          ],
+          "skillsDemonstrated": [
+            "API Design",
+            "Database Management",
+            "Authentication",
+            "Server-side logic"
+          ],
+          "skillsDeveloped": "Hands-on experience with server-side request/response cycles, data modeling, and secure database interactions.",
+          "relevance": "Directly fills the Node.js and MongoDB gaps requested by the Microsoft frontend job requisition.",
+          "additionalSkillsDeveloped": "",
+          "difficulty": "Intermediate",
+          "expectedPortfolioOutcome": "",
+          "_id": "6aedf84a05c1b9fa30fe9b32"
+        }
+      ],
+      "learningResources": [
+        {
+          "skill": "Node.js",
+          "title": "Node.js Introduction to Node.js",
+          "provider": "OpenJS Foundation",
+          "url": "https://nodejs.org/docs/latest/api/",
+          "shortOutcome": "Comprehensive understanding of the Node.js runtime and environment.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Provides the foundational knowledge required to bridge the backend skill gap identified in the job requirements.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aedf84a05c1b9fa30fe9b33"
+        },
+        {
+          "skill": "MongoDB",
+          "title": "MongoDB Manual",
+          "provider": "MongoDB Inc.",
+          "url": "https://www.mongodb.com/docs/",
+          "shortOutcome": "Ability to architect, query, and manage document-based database systems.",
+          "whatCandidateWillLearn": "",
+          "whyRecommended": "",
+          "whyAddressesGap": "Addresses the candidate's lack of database expertise listed in the preferred skills section.",
+          "gapAddressed": "",
+          "expectedOutcome": "",
+          "_id": "6aedf84a05c1b9fa30fe9b34"
+        }
+      ]
+    },
+    "createdAt": "2026-11-05T14:13:36.088Z",
+    "updatedAt": "2026-11-06T15:54:50.344Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    @apply bg-[#F8FAFF] dark:bg-[#0B0F19] text-[#111827] dark:text-[#F8FAFC] antialiased min-h-screen selection:bg-[#7047F5] selection:text-white transition-colors duration-200;
+  }
+
+  /* Prevent tiny or compressed text globally */
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight font-bold text-[#111827] dark:text-[#F8FAFC];
+  }
+}
+
+/* Dotted grid pattern for hero, auth, and promotional sections */
+.bg-dotted-pattern {
+  background-image: radial-gradient(rgba(112, 71, 245, 0.12) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-dotted-pattern {
+  background-image: radial-gradient(rgba(139, 108, 246, 0.16) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+/* Subtle linear grid pattern */
+.bg-grid-subtle {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(229, 234, 242, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 234, 242, 0.4) 1px, transparent 1px);
+}
+
+.dark .bg-grid-subtle {
+  background-image: 
+    linear-gradient(to right, rgba(37, 47, 71, 0.3) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 47, 71, 0.3) 1px, transparent 1px);
+}
+
+/* Icy-blue to soft lavender glow for hero backgrounds */
+.bg-hero-atmosphere {
+  background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(220, 233, 255, 0.6) 0%, rgba(238, 233, 255, 0.35) 45%, rgba(248, 250, 255, 0) 100%);
+}
+
+.dark .bg-hero-atmosphere {
+  background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(112, 71, 245, 0.18) 0%, rgba(22, 27, 46, 0.3) 50%, rgba(11, 15, 25, 0) 100%);
+}
+
+/* Soft glassmorphism panel */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(229, 234, 242, 0.8);
+}
+
+.dark .glass-panel {
+  background: rgba(22, 27, 46, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(37, 47, 71, 0.7);
+}
+
+/* Gradient text utility */
+.gradient-text-purple {
+  background: linear-gradient(135deg, #7047F5 0%, #8B6CF6 50%, #5935D5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8CCFF;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #252F47;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8B6CF6;
+}

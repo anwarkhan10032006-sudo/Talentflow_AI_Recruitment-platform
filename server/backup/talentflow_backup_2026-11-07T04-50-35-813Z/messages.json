@@ -1,0 +1,787 @@
+[
+  {
+    "_id": "6aea065dc91de55115af450b",
+    "application": "6aea065dc91de55115af4506",
+    "sender": "6aea065cc91de55115af44eb",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "Hello recruiter, confirming persistence test interview availability.",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-03T16:05:49.898Z",
+    "updatedAt": "2026-11-03T16:05:49.898Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec62c552bad2837675244d",
+    "application": "6aec62c552bad28376752448",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Hi Anwar, we are thrilled with your profile and have scheduled Technical Round 1 for you. Please let us know if you need any adjustments.",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-04T15:04:37.932Z",
+    "updatedAt": "2026-11-04T15:04:37.932Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec62c552bad2837675244f",
+    "application": "6aec62c552bad28376752448",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "Thank you Sarah! I have confirmed attendance and look forward to meeting David Chen.",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-04T20:04:37.936Z",
+    "updatedAt": "2026-11-04T20:04:37.936Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec634a46df2f4c5dcd4a2b",
+    "application": "6aec62c552bad28376752448",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Audit test message at 1793876810380",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T11:06:50.416Z",
+    "updatedAt": "2026-11-05T11:06:50.509Z",
+    "__v": 0,
+    "readAt": "2026-11-05T11:06:50.509Z"
+  },
+  {
+    "_id": "6aec636946df2f4c5dcd4a86",
+    "application": "6aec62c552bad28376752448",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Audit test message at 1793876841199",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T11:07:21.220Z",
+    "updatedAt": "2026-11-05T11:07:21.297Z",
+    "__v": 0,
+    "readAt": "2026-11-05T11:07:21.297Z"
+  },
+  {
+    "_id": "6aec6392e2445f8cd007c5f2",
+    "application": "6aec62c552bad28376752448",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Audit test message at 1793876882252",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T11:08:02.321Z",
+    "updatedAt": "2026-11-05T11:08:02.441Z",
+    "__v": 0,
+    "readAt": "2026-11-05T11:08:02.440Z"
+  },
+  {
+    "_id": "6aec64068c1da51935d45c27",
+    "application": "6aec62c552bad28376752448",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Audit test message at 1793876998927",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T11:09:58.999Z",
+    "updatedAt": "2026-11-05T11:09:59.121Z",
+    "__v": 0,
+    "readAt": "2026-11-05T11:09:59.120Z"
+  },
+  {
+    "_id": "6aec91b98c1da51935d46586",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Hii",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:24:57.756Z",
+    "updatedAt": "2026-11-05T14:25:58.371Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:25:58.370Z"
+  },
+  {
+    "_id": "6aec91bd8c1da51935d4658b",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Hello! We reviewed your application and would like to confirm your availability for an interview round this week.",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:25:01.723Z",
+    "updatedAt": "2026-11-05T14:25:58.371Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:25:58.370Z"
+  },
+  {
+    "_id": "6aec91d68c1da51935d46599",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "I am going to shortlist u congratulations",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:25:26.223Z",
+    "updatedAt": "2026-11-05T14:25:58.371Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:25:58.370Z"
+  },
+  {
+    "_id": "6aec92038c1da51935d4665a",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aeb8794e69150ca4df3a5bb",
+    "senderRole": "candidate",
+    "content": "Thank u sir",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:26:11.761Z",
+    "updatedAt": "2026-11-05T14:26:55.971Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:26:55.971Z"
+  },
+  {
+    "_id": "6aec920b8c1da51935d4665f",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aeb8794e69150ca4df3a5bb",
+    "senderRole": "candidate",
+    "content": "when is the next round",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:26:19.379Z",
+    "updatedAt": "2026-11-05T14:26:55.971Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:26:55.971Z"
+  },
+  {
+    "_id": "6aec92448c1da51935d46709",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "patience beta patience, it takes time,",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:27:16.954Z",
+    "updatedAt": "2026-11-05T14:30:04.458Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:30:04.457Z"
+  },
+  {
+    "_id": "6aec928e8c1da51935d46778",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Hello! We reviewed your application and would like to confirm your availability for an interview round this week.",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:28:30.240Z",
+    "updatedAt": "2026-11-05T14:30:04.458Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:30:04.457Z"
+  },
+  {
+    "_id": "6aec928f8c1da51935d4677d",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Hello! We reviewed your application and would like to confirm your availability for an interview round this week.",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:28:31.924Z",
+    "updatedAt": "2026-11-05T14:30:04.458Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:30:04.457Z"
+  },
+  {
+    "_id": "6aec92928c1da51935d46782",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Hello! We reviewed your application and would like to confirm your availability for an interview round this week.",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:28:34.010Z",
+    "updatedAt": "2026-11-05T14:30:04.458Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:30:04.457Z"
+  },
+  {
+    "_id": "6aec929e8c1da51935d46789",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "for screening round",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T14:28:46.620Z",
+    "updatedAt": "2026-11-05T14:30:04.458Z",
+    "__v": 0,
+    "readAt": "2026-11-05T14:30:04.457Z"
+  },
+  {
+    "_id": "6aecc32d331ada077a33072c",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "Could you please share your updated GitHub portfolio or recent code repository samples for our engineering leads?",
+    "type": "text",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T17:55:57.141Z",
+    "updatedAt": "2026-11-05T19:33:18.618Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:33:18.616Z"
+  },
+  {
+    "_id": "6aeccd44c30b34d31ca59623",
+    "application": "6aecbb59e167f0fdc9639b18",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📬 **Application Status Update — Decision**:\nThank you for your interest in the **AI / ML Engineer (Python & NLP)** position at **Intelligence Vector Labs**.\n\nAfter careful review of your application and qualifications, we have decided to move forward with other candidates whose experience more closely matches our immediate requirements.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:39:00.160Z",
+    "updatedAt": "2026-11-05T18:39:00.160Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeccd44c30b34d31ca59631",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: NovaTech Solutions updated your formal offer for **Associate Software Engineer (Campus Graduate)** with compensation of **750000** and anticipated start date of 1 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:39:00.239Z",
+    "updatedAt": "2026-11-05T19:46:23.047Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:46:23.046Z"
+  },
+  {
+    "_id": "6aeccdd876cbd88518f1c183",
+    "application": "6aecbb59e167f0fdc9639b18",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📬 **Application Status Update — Decision**:\nThank you for your interest in the **AI / ML Engineer (Python & NLP)** position at **Intelligence Vector Labs**.\n\nAfter careful review of your application and qualifications, we have decided to move forward with other candidates whose experience more closely matches our immediate requirements.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:41:28.507Z",
+    "updatedAt": "2026-11-05T18:41:28.507Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeccdd876cbd88518f1c1af",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: NovaTech Solutions updated your formal offer for **Associate Software Engineer (Campus Graduate)** with compensation of **750000** and anticipated start date of 1 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:41:28.631Z",
+    "updatedAt": "2026-11-05T19:46:23.047Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:46:23.046Z"
+  },
+  {
+    "_id": "6aeccdd876cbd88518f1c1b6",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "💬 **Offer Negotiation Requested**: The candidate proposed adjustments: Target Compensation: **850000** . Review and submit revised terms from the Candidate Dossier.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-05T18:41:28.664Z",
+    "updatedAt": "2026-11-05T18:41:28.664Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeccdd876cbd88518f1c1c4",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: NovaTech Solutions updated your formal offer for **Associate Software Engineer (Campus Graduate)** with compensation of **820000** and anticipated start date of 10 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:41:28.730Z",
+    "updatedAt": "2026-11-05T19:46:23.047Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:46:23.046Z"
+  },
+  {
+    "_id": "6aeccdd876cbd88518f1c1cb",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "🎉 **Offer Accepted**: The candidate has accepted the formal employment offer for **Associate Software Engineer (Campus Graduate)**!",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-05T18:41:28.762Z",
+    "updatedAt": "2026-11-05T18:41:28.762Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aecce4e76cbd88518f1c23a",
+    "application": "6aecbb59e167f0fdc9639b18",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📬 **Application Status Update — Decision**:\nThank you for your interest in the **AI / ML Engineer (Python & NLP)** position at **Intelligence Vector Labs**.\n\nAfter careful review of your application and qualifications, we have decided to move forward with other candidates whose experience more closely matches our immediate requirements.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:43:26.128Z",
+    "updatedAt": "2026-11-05T18:43:26.128Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aecce4e76cbd88518f1c266",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: NovaTech Solutions updated your formal offer for **Associate Software Engineer (Campus Graduate)** with compensation of **750000** and anticipated start date of 1 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:43:26.256Z",
+    "updatedAt": "2026-11-05T19:46:23.047Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:46:23.046Z"
+  },
+  {
+    "_id": "6aecce4e76cbd88518f1c26d",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "💬 **Offer Negotiation Requested**: The candidate proposed adjustments: Target Compensation: **850000** . Review and submit revised terms from the Candidate Dossier.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-05T18:43:26.287Z",
+    "updatedAt": "2026-11-05T18:43:26.287Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aecce4e76cbd88518f1c27b",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: NovaTech Solutions updated your formal offer for **Associate Software Engineer (Campus Graduate)** with compensation of **820000** and anticipated start date of 10 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:43:26.350Z",
+    "updatedAt": "2026-11-05T19:46:23.047Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:46:23.046Z"
+  },
+  {
+    "_id": "6aecce4e76cbd88518f1c282",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "🎉 **Offer Accepted**: The candidate has accepted the formal employment offer for **Associate Software Engineer (Campus Graduate)**!",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-05T18:43:26.379Z",
+    "updatedAt": "2026-11-05T18:43:26.379Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeccea607259f1ac2ee2689",
+    "application": "6aecbb59e167f0fdc9639b18",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📬 **Application Status Update — Decision**:\nThank you for your interest in the **AI / ML Engineer (Python & NLP)** position at **Intelligence Vector Labs**.\n\nThank you for your interest in the AI/ML Engineer role. While your frontend engineering background is strong, we require deep hands-on Python and NLP transformer experience. We have curated official learning resources below to help you prepare for future openings.\n\n\n**Recommended Learning Resources to Bridge Missing Competencies:**\n* [Python Official Documentation & Tutorial](https://docs.python.org/3/) (Python Software Foundation) — Master the core syntax, data structures, and standard library features essential for professional software development.\n* [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html) (Official Docs) — Gain hands-on proficiency in implementing supervised and unsupervised learning algorithms using the industry-standard Python library.\n* [Deep Learning Specialization (Coursera/DeepLearning.AI)](https://www.deeplearning.ai/courses/) (DeepLearning.AI) — Understand the foundational theory and practical application of neural networks and modern AI architectures.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:44:54.602Z",
+    "updatedAt": "2026-11-05T18:44:54.602Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeccea607259f1ac2ee26b8",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: NovaTech Solutions updated your formal offer for **Associate Software Engineer (Campus Graduate)** with compensation of **750000** and anticipated start date of 1 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:44:54.740Z",
+    "updatedAt": "2026-11-05T19:46:23.047Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:46:23.046Z"
+  },
+  {
+    "_id": "6aeccea607259f1ac2ee26bf",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "💬 **Offer Negotiation Requested**: The candidate proposed adjustments: Target Compensation: **850000** . Review and submit revised terms from the Candidate Dossier.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-05T18:44:54.778Z",
+    "updatedAt": "2026-11-05T18:44:54.778Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeccea607259f1ac2ee26cd",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0047521e443062c4a0f5",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: NovaTech Solutions updated your formal offer for **Associate Software Engineer (Campus Graduate)** with compensation of **820000** and anticipated start date of 10 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T18:44:54.851Z",
+    "updatedAt": "2026-11-05T19:46:23.047Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:46:23.046Z"
+  },
+  {
+    "_id": "6aeccea607259f1ac2ee26d4",
+    "application": "6aec62c552bad28376752453",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aea0047521e443062c4a0f5",
+    "senderRole": "candidate",
+    "content": "🎉 **Offer Accepted**: The candidate has accepted the formal employment offer for **Associate Software Engineer (Campus Graduate)**!",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-05T18:44:54.886Z",
+    "updatedAt": "2026-11-05T18:44:54.886Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aecda8307259f1ac2ee2da5",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "🎉 **Formal Offer Extended**: Microsoft extended an official job offer for **Frontend dev** with compensation of **14 LPA**! Review details and respond under your Applications dashboard.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-05T19:35:31.487Z",
+    "updatedAt": "2026-11-05T19:37:06.360Z",
+    "__v": 0,
+    "readAt": "2026-11-05T19:37:06.359Z"
+  },
+  {
+    "_id": "6aed36c363fb770fbdc48523",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aeb8794e69150ca4df3a5bb",
+    "senderRole": "candidate",
+    "content": "💬 **Offer Negotiation Requested**: The candidate proposed adjustments: Target Compensation: **15 LPA** \n*Candidate Note*: \"Plz\n\". Review and submit revised terms from the Candidate Dossier.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-06T02:09:07.322Z",
+    "updatedAt": "2026-11-06T02:10:17.578Z",
+    "__v": 0,
+    "readAt": "2026-11-06T02:10:17.576Z"
+  },
+  {
+    "_id": "6aed36f263fb770fbdc485ce",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📋 **Revised Offer Extended**: Microsoft updated your formal offer for **Frontend dev** with compensation of **15 LPA** and anticipated start date of 1 Dec 2026.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": false,
+    "createdAt": "2026-11-06T02:09:54.414Z",
+    "updatedAt": "2026-11-06T02:09:54.414Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed371d63fb770fbdc48690",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "recipient": "6aeb8794e69150ca4df3a5bb",
+    "senderRole": "candidate",
+    "content": "🎉 **Offer Accepted**: The candidate has accepted the formal employment offer for **Frontend dev**!",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-06T02:10:37.737Z",
+    "updatedAt": "2026-11-06T02:11:19.319Z",
+    "__v": 0,
+    "readAt": "2026-11-06T02:11:19.319Z"
+  },
+  {
+    "_id": "6aed377863fb770fbdc487b4",
+    "application": "6aec91858c1da51935d46434",
+    "sender": "6aeb8794e69150ca4df3a5bb",
+    "recipient": "6aea0a6ecc28aa2d61981fde",
+    "senderRole": "recruiter",
+    "content": "📬 **Application Status Update — Decision**:\nThank you for your interest in the **Frontend dev** position at **Microsoft**.\n\nDear Anwar Khan,\n\nThank you for taking the time to apply for the Frontend dev role at Microsoft. After careful consideration, we have decided to move forward with other candidates whose experience more closely matches our immediate requirements.\n\nTo support your continuous growth, we have curated the following official learning resources based on the core competencies for this position. We wish you the very best in your search.\n\n\n**Recommended Learning Resources to Bridge Missing Competencies:**\n* [Node.js Official API Reference & Documentation](https://nodejs.org/docs/latest/api/) (OpenJS Foundation) — This official guide provides a comprehensive foundation in Node.js architecture, the event loop, and how to build scalable network applications.\n* [Node.js Official API Reference & Documentation](https://nodejs.org/docs/latest/api/) (OpenJS Foundation) — This curriculum offers hands-on practice in building functional web servers and managing data with Node.js and Express.",
+    "type": "system",
+    "documentRequest": {
+      "documentType": "",
+      "instructions": "",
+      "status": "Pending",
+      "submittedFileUrl": ""
+    },
+    "isRead": true,
+    "createdAt": "2026-11-06T02:12:08.085Z",
+    "updatedAt": "2026-11-06T02:12:08.085Z",
+    "__v": 0
+  }
+]

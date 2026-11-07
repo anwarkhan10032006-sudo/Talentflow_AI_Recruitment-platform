@@ -1,0 +1,235 @@
+[
+  {
+    "_id": "6aeb9ee0f7076080b415747b",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Core Platform Pod 8097",
+    "department": "Engineering",
+    "description": "Microservices and data ingestion architecture",
+    "leader": "6aea0047521e443062c4a0f5",
+    "members": [],
+    "projects": [
+      {
+        "name": "ATS Matching Engine",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeb9ee0f7076080b415747c"
+      },
+      {
+        "name": "Candidate Intelligence V2",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeb9ee0f7076080b415747d"
+      }
+    ],
+    "responsibilities": [],
+    "createdAt": "2026-11-04T21:08:48.109Z",
+    "updatedAt": "2026-11-04T21:08:48.109Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeb9ffd9ff269a942b66fdf",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Core Platform Pod 3025",
+    "department": "Engineering",
+    "description": "Microservices and data ingestion architecture",
+    "leader": "6aea0047521e443062c4a0f5",
+    "members": [],
+    "projects": [
+      {
+        "name": "ATS Matching Engine",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeb9ffd9ff269a942b66fe0"
+      },
+      {
+        "name": "Candidate Intelligence V2",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeb9ffd9ff269a942b66fe1"
+      }
+    ],
+    "responsibilities": [],
+    "createdAt": "2026-11-04T21:13:33.036Z",
+    "updatedAt": "2026-11-04T21:13:33.036Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeba0159ff269a942b670c8",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Core Platform Pod 7378",
+    "department": "Engineering",
+    "description": "Microservices and data ingestion architecture",
+    "leader": "6aea0047521e443062c4a0f5",
+    "members": [],
+    "projects": [
+      {
+        "name": "ATS Matching Engine",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeba0159ff269a942b670c9"
+      },
+      {
+        "name": "Candidate Intelligence V2",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeba0159ff269a942b670ca"
+      }
+    ],
+    "responsibilities": [],
+    "createdAt": "2026-11-04T21:13:57.388Z",
+    "updatedAt": "2026-11-04T21:13:57.388Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeba08e329c51ea1326c6e6",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Core Platform Pod 8788",
+    "department": "Engineering",
+    "description": "Microservices and data ingestion architecture",
+    "leader": "6aea0047521e443062c4a0f5",
+    "members": [],
+    "projects": [
+      {
+        "name": "ATS Matching Engine",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeba08e329c51ea1326c6e7"
+      },
+      {
+        "name": "Candidate Intelligence V2",
+        "status": "Active",
+        "description": "",
+        "_id": "6aeba08e329c51ea1326c6e8"
+      }
+    ],
+    "responsibilities": [],
+    "createdAt": "2026-11-04T21:15:58.802Z",
+    "updatedAt": "2026-11-04T21:15:58.802Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec0615177f29f7a76ee47d",
+    "organization": "6aeb9b320bdce5cd27674786",
+    "name": "Apex Quant Modeling Pod",
+    "department": "Risk Management",
+    "description": "Quantitative modeling and backtesting",
+    "leader": "6aeb9b310bdce5cd27674784",
+    "members": [],
+    "responsibilities": [],
+    "projects": [],
+    "createdAt": "2026-11-05T04:29:09.709Z",
+    "updatedAt": "2026-11-05T04:29:09.709Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec063bd94f423b82f12d1d",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Core Platform Pod 7372",
+    "department": "Engineering",
+    "description": "Microservices and data ingestion architecture",
+    "leader": "6aea0047521e443062c4a0f5",
+    "members": [],
+    "projects": [
+      {
+        "name": "ATS Matching Engine",
+        "status": "Active",
+        "description": "",
+        "_id": "6aec063bd94f423b82f12d1e"
+      },
+      {
+        "name": "Candidate Intelligence V2",
+        "status": "Active",
+        "description": "",
+        "_id": "6aec063bd94f423b82f12d1f"
+      }
+    ],
+    "responsibilities": [],
+    "createdAt": "2026-11-05T04:29:47.384Z",
+    "updatedAt": "2026-11-05T04:29:47.384Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec19d48b99a0a77b95e02f",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Core Platform Pod 4029",
+    "department": "Engineering",
+    "description": "Microservices and data ingestion architecture",
+    "leader": "6aea0047521e443062c4a0f5",
+    "members": [],
+    "projects": [
+      {
+        "name": "ATS Matching Engine",
+        "status": "Active",
+        "description": "",
+        "_id": "6aec19d48b99a0a77b95e030"
+      },
+      {
+        "name": "Candidate Intelligence V2",
+        "status": "Active",
+        "description": "",
+        "_id": "6aec19d48b99a0a77b95e031"
+      }
+    ],
+    "responsibilities": [],
+    "createdAt": "2026-11-05T05:53:24.042Z",
+    "updatedAt": "2026-11-05T05:53:24.042Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed4425c0b83c0ca1f0ada8",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Core Systems Guild 3049",
+    "department": "Engineering",
+    "description": "Cross-functional engineering guild for high-scale features",
+    "purpose": "Distributed systems, streaming architecture, and AI integrations",
+    "avatar": "",
+    "tags": [],
+    "leader": "6aea0a6ecc28aa2d61981fde",
+    "members": [
+      "6aea0a6ecc28aa2d61981fde"
+    ],
+    "responsibilities": [],
+    "projects": [],
+    "createdAt": "2026-11-06T03:06:13.057Z",
+    "updatedAt": "2026-11-06T03:06:13.057Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed4465c0b83c0ca1f0ae62",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "name": "Core Systems Guild 7984",
+    "department": "Engineering",
+    "description": "Cross-functional engineering guild for high-scale features",
+    "purpose": "Distributed systems, streaming architecture, and AI integrations",
+    "avatar": "",
+    "tags": [],
+    "leader": "6aea0a6ecc28aa2d61981fde",
+    "members": [
+      "6aea0a6ecc28aa2d61981fde"
+    ],
+    "responsibilities": [],
+    "projects": [],
+    "createdAt": "2026-11-06T03:07:17.991Z",
+    "updatedAt": "2026-11-06T03:07:17.991Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed44909674e78841e960c1",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "name": "Core Systems Guild 0452",
+    "department": "Engineering",
+    "description": "Cross-functional engineering guild for high-scale features",
+    "purpose": "Distributed systems, streaming architecture, and AI integrations",
+    "avatar": "",
+    "tags": [],
+    "leader": "6aea0a6ecc28aa2d61981fde",
+    "members": [
+      "6aea0a6ecc28aa2d61981fde"
+    ],
+    "responsibilities": [],
+    "projects": [],
+    "createdAt": "2026-11-06T03:08:00.466Z",
+    "updatedAt": "2026-11-06T03:08:00.466Z",
+    "__v": 0
+  }
+]

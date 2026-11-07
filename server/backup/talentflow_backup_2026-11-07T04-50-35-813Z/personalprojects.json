@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "6aed4424c0b83c0ca1f0ad82",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "name": "Real-Time WebSocket Stream Engine",
+    "description": "Zero-latency collaborative canvas using Node.js & WebSockets",
+    "techStack": [
+      "Node.js",
+      "WebSocket",
+      "React",
+      "Tailwind"
+    ],
+    "objectives": [
+      "Achieve < 50ms latency",
+      "Support 1,000 concurrent rooms"
+    ],
+    "skillsTargeted": [],
+    "tasks": [],
+    "progress": 0,
+    "status": "In Progress",
+    "repositoryUrl": "",
+    "liveUrl": "",
+    "createdAt": "2026-11-06T03:06:12.979Z",
+    "updatedAt": "2026-11-06T03:06:12.979Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed4465c0b83c0ca1f0ae44",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "name": "Real-Time WebSocket Stream Engine",
+    "description": "Zero-latency collaborative canvas using Node.js & WebSockets",
+    "techStack": [
+      "Node.js",
+      "WebSocket",
+      "React",
+      "Tailwind"
+    ],
+    "objectives": [
+      "Achieve < 50ms latency",
+      "Support 1,000 concurrent rooms"
+    ],
+    "skillsTargeted": [],
+    "tasks": [],
+    "progress": 0,
+    "status": "In Progress",
+    "repositoryUrl": "",
+    "liveUrl": "",
+    "createdAt": "2026-11-06T03:07:17.910Z",
+    "updatedAt": "2026-11-06T03:07:17.910Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed44909674e78841e960a3",
+    "user": "6aea0a6ecc28aa2d61981fde",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "name": "Real-Time WebSocket Stream Engine",
+    "description": "Zero-latency collaborative canvas using Node.js & WebSockets",
+    "techStack": [
+      "Node.js",
+      "WebSocket",
+      "React",
+      "Tailwind"
+    ],
+    "objectives": [
+      "Achieve < 50ms latency",
+      "Support 1,000 concurrent rooms"
+    ],
+    "skillsTargeted": [],
+    "tasks": [],
+    "progress": 0,
+    "status": "In Progress",
+    "repositoryUrl": "",
+    "liveUrl": "",
+    "createdAt": "2026-11-06T03:08:00.369Z",
+    "updatedAt": "2026-11-06T03:08:00.369Z",
+    "__v": 0
+  }
+]

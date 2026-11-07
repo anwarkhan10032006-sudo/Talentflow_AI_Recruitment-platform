@@ -1,0 +1,424 @@
+[
+  {
+    "_id": "6aec62c552bad2837675244b",
+    "application": "6aec62c552bad28376752448",
+    "job": "6aea0048521e443062c4a0fa",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aea0047521e443062c4a0f5",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "round": "Technical Round 1: System & Coding",
+    "interviewType": "Technical",
+    "date": "2026-11-07T11:04:37.928Z",
+    "startTime": "11:00 AM",
+    "endTime": "12:00 PM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "David Chen",
+      "email": "david.chen@techflow.ai"
+    },
+    "meetingLink": "https://meet.talentflow.ai/tf-room-eng",
+    "instructions": "Live architectural coding challenge and Node.js optimization assessment.",
+    "confirmationStatus": "Confirmed",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Scheduled",
+    "rescheduleHistory": [],
+    "createdAt": "2026-11-05T11:04:37.930Z",
+    "updatedAt": "2026-11-05T11:04:37.930Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec925c8c1da51935d4672a",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Technical Round 1",
+    "interviewType": "Technical",
+    "date": "2026-11-07T00:00:00.000Z",
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.talentflow.ai/tf-room",
+    "instructions": "Please be ready 5 minutes early with your camera and IDE active.",
+    "confirmationStatus": "Cancelled",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Cancelled",
+    "rescheduleHistory": [
+      {
+        "requestedAt": "2026-11-05T14:34:23.630Z",
+        "requestedBy": "recruiter",
+        "reason": "Interview cancelled by hiring team.",
+        "status": "Declined",
+        "recruiterResponse": "Interview cancelled by hiring team.",
+        "respondedAt": "2026-11-05T14:34:23.630Z",
+        "_id": "6aec93ef8c1da51935d469ca"
+      }
+    ],
+    "createdAt": "2026-11-05T14:27:40.041Z",
+    "updatedAt": "2026-11-05T14:34:23.635Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aec93d38c1da51935d46972",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Technical Round 1",
+    "interviewType": "Technical",
+    "date": "2026-11-06T00:00:00.000Z",
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.talentflow.ai/tf-room",
+    "instructions": "Please be ready 5 minutes early with your camera and IDE active.",
+    "confirmationStatus": "Cancelled",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Cancelled",
+    "rescheduleHistory": [
+      {
+        "requestedAt": "2026-11-05T19:25:50.442Z",
+        "requestedBy": "recruiter",
+        "reason": "Interview cancelled by hiring team.",
+        "status": "Declined",
+        "recruiterResponse": "Interview cancelled by hiring team.",
+        "respondedAt": "2026-11-05T19:25:50.442Z",
+        "_id": "6aecd83e07259f1ac2ee2994"
+      }
+    ],
+    "createdAt": "2026-11-05T14:33:55.077Z",
+    "updatedAt": "2026-11-05T19:25:50.445Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aeccd3ec30b34d31ca59603",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Initial Technical & Cultural Screen",
+    "interviewType": "Screening",
+    "date": "2026-11-10T00:00:00.000Z",
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.google.com/xyz-screening-call",
+    "instructions": "Please join 5 minutes early with your video on.",
+    "confirmationStatus": "Cancelled",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Cancelled",
+    "rescheduleHistory": [
+      {
+        "requestedAt": "2026-11-05T19:25:37.018Z",
+        "requestedBy": "recruiter",
+        "reason": "Interview cancelled by hiring team.",
+        "status": "Declined",
+        "recruiterResponse": "Interview cancelled by hiring team.",
+        "respondedAt": "2026-11-05T19:25:37.018Z",
+        "_id": "6aecd83107259f1ac2ee2926"
+      }
+    ],
+    "createdAt": "2026-11-05T18:38:54.367Z",
+    "updatedAt": "2026-11-05T19:25:37.024Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aeccdd276cbd88518f1c163",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Initial Technical & Cultural Screen",
+    "interviewType": "Screening",
+    "date": "2026-11-15T00:00:00.000Z",
+    "startTime": "03:30 PM",
+    "endTime": "11:00 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.google.com/xyz-screening-call",
+    "instructions": "Please join 5 minutes early with your video on.",
+    "confirmationStatus": "Cancelled",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Cancelled",
+    "rescheduleHistory": [
+      {
+        "requestedAt": "2026-11-05T19:25:39.941Z",
+        "requestedBy": "recruiter",
+        "reason": "Interview cancelled by hiring team.",
+        "status": "Declined",
+        "recruiterResponse": "Interview cancelled by hiring team.",
+        "respondedAt": "2026-11-05T19:25:39.941Z",
+        "_id": "6aecd83307259f1ac2ee2941"
+      }
+    ],
+    "createdAt": "2026-11-05T18:41:22.426Z",
+    "updatedAt": "2026-11-05T19:25:39.944Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aecce4976cbd88518f1c218",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Initial Technical & Cultural Screen",
+    "interviewType": "Screening",
+    "date": "2026-11-25T00:00:00.000Z",
+    "startTime": "02:46 PM",
+    "endTime": "11:00 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.google.com/xyz-screening-call",
+    "instructions": "Please join 5 minutes early with your video on.",
+    "confirmationStatus": "Cancelled",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Cancelled",
+    "rescheduleHistory": [
+      {
+        "requestedAt": "2026-11-05T19:25:46.044Z",
+        "requestedBy": "recruiter",
+        "reason": "Interview cancelled by hiring team.",
+        "status": "Declined",
+        "recruiterResponse": "Interview cancelled by hiring team.",
+        "respondedAt": "2026-11-05T19:25:46.044Z",
+        "_id": "6aecd83a07259f1ac2ee2977"
+      }
+    ],
+    "createdAt": "2026-11-05T18:43:21.546Z",
+    "updatedAt": "2026-11-05T19:25:46.046Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aecce9b07259f1ac2ee2664",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Initial Technical & Cultural Screen",
+    "interviewType": "Screening",
+    "date": "2026-11-22T00:00:00.000Z",
+    "startTime": "03:29 PM",
+    "endTime": "11:00 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.google.com/xyz-screening-call",
+    "instructions": "Please join 5 minutes early with your video on.",
+    "confirmationStatus": "Cancelled",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Cancelled",
+    "rescheduleHistory": [
+      {
+        "requestedAt": "2026-11-05T19:25:42.564Z",
+        "requestedBy": "recruiter",
+        "reason": "Interview cancelled by hiring team.",
+        "status": "Declined",
+        "recruiterResponse": "Interview cancelled by hiring team.",
+        "respondedAt": "2026-11-05T19:25:42.564Z",
+        "_id": "6aecd83607259f1ac2ee295c"
+      }
+    ],
+    "createdAt": "2026-11-05T18:44:43.987Z",
+    "updatedAt": "2026-11-05T19:25:42.567Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aecd7d407259f1ac2ee2897",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Technical Round 1",
+    "interviewType": "Technical",
+    "date": "2026-11-07T00:00:00.000Z",
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.talentflow.ai/tf-room",
+    "instructions": "Please be ready 5 minutes early with your camera and IDE active.",
+    "confirmationStatus": "Cancelled",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 0,
+      "problemSolving": 0,
+      "communication": 0,
+      "practicalSkills": 0,
+      "overallScore": 0,
+      "strengths": "",
+      "areasForImprovement": "",
+      "comments": "",
+      "recommendation": "Pending"
+    },
+    "status": "Cancelled",
+    "rescheduleHistory": [
+      {
+        "requestedAt": "2026-11-05T19:25:34.556Z",
+        "requestedBy": "recruiter",
+        "reason": "Interview cancelled by hiring team.",
+        "status": "Declined",
+        "recruiterResponse": "Interview cancelled by hiring team.",
+        "respondedAt": "2026-11-05T19:25:34.556Z",
+        "_id": "6aecd82e07259f1ac2ee290b"
+      }
+    ],
+    "createdAt": "2026-11-05T19:24:04.958Z",
+    "updatedAt": "2026-11-05T19:25:34.559Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aecd88b07259f1ac2ee2a7f",
+    "application": "6aec91858c1da51935d46434",
+    "job": "6aec8d5f8c1da51935d45d38",
+    "candidate": "6aea0a6ecc28aa2d61981fde",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "round": "Initial Screening Call",
+    "interviewType": "Screening",
+    "date": "2026-11-06T00:00:00.000Z",
+    "startTime": "10:00 AM",
+    "endTime": "10:30 AM",
+    "timezone": "Asia/Kolkata",
+    "interviewer": {
+      "name": "Anwar",
+      "email": "anwarkhan100326@gmail.com",
+      "user": "6aeb8794e69150ca4df3a5bb"
+    },
+    "meetingLink": "https://meet.talentflow.ai/screening-room",
+    "instructions": "15-30 minute exploratory discussion on role background and mutual expectations.",
+    "confirmationStatus": "Completed",
+    "rescheduleReason": "",
+    "evaluation": {
+      "technicalKnowledge": 4,
+      "problemSolving": 4,
+      "communication": 4,
+      "practicalSkills": 4,
+      "overallScore": 80,
+      "strengths": "ok",
+      "areasForImprovement": "ok",
+      "comments": "ok",
+      "recommendation": "Pending",
+      "evaluatedBy": "6aeb8794e69150ca4df3a5bb",
+      "evaluatedAt": "2026-11-05T19:34:19.623Z"
+    },
+    "status": "Completed",
+    "rescheduleHistory": [],
+    "createdAt": "2026-11-05T19:27:07.973Z",
+    "updatedAt": "2026-11-05T19:34:19.626Z",
+    "__v": 0
+  }
+]

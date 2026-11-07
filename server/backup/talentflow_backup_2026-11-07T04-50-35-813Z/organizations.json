@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "6aeb7b4c13c800143cf7defb",
+    "name": "TechFlow Innovations",
+    "owner": "6aea0047521e443062c4a0f5",
+    "members": [
+      {
+        "user": "6aea0047521e443062c4a0f5",
+        "role": "owner",
+        "_id": "6aeb7b4c13c800143cf7defc",
+        "joinedAt": "2026-11-04T18:37:00.636Z"
+      },
+      {
+        "user": "6aea0a6ecc28aa2d61981fde",
+        "role": "member",
+        "joinedAt": "2026-11-04T21:02:44.457Z",
+        "_id": "6aeb9d744c77601cf55274cc"
+      }
+    ],
+    "industry": "Technology",
+    "size": "51-200",
+    "website": "https://techflow.example.com",
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "isVerified": true,
+    "createdAt": "2026-11-04T18:37:00.646Z",
+    "updatedAt": "2026-11-04T21:02:44.459Z",
+    "slug": "techflow-innovations-5461",
+    "__v": 1
+  },
+  {
+    "_id": "6aeb8794e69150ca4df3a5bd",
+    "name": "Microsoft",
+    "owner": "6aeb8794e69150ca4df3a5bb",
+    "members": [
+      {
+        "user": "6aeb8794e69150ca4df3a5bb",
+        "role": "owner",
+        "_id": "6aeb8794e69150ca4df3a5be",
+        "joinedAt": "2026-11-04T19:29:24.857Z"
+      }
+    ],
+    "industry": "Technology",
+    "size": "",
+    "website": "",
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "isVerified": true,
+    "createdAt": "2026-11-04T19:29:24.858Z",
+    "updatedAt": "2026-11-04T19:29:24.858Z",
+    "slug": "microsoft-4322",
+    "__v": 0
+  },
+  {
+    "_id": "6aeb9b320bdce5cd27674786",
+    "name": "Apex Global Systems",
+    "slug": "apex-global-systems-1057",
+    "owner": "6aeb9b310bdce5cd27674784",
+    "members": [
+      {
+        "user": "6aeb9b310bdce5cd27674784",
+        "role": "owner",
+        "_id": "6aeb9b320bdce5cd27674787",
+        "joinedAt": "2026-11-04T20:53:06.521Z"
+      }
+    ],
+    "industry": "Finance & Banking",
+    "size": "500+",
+    "website": "https://apexsystems.io",
+    "location": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "isVerified": true,
+    "createdAt": "2026-11-04T20:53:06.525Z",
+    "updatedAt": "2026-11-04T20:53:06.525Z",
+    "__v": 0
+  }
+]

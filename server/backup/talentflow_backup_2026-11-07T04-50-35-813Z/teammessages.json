@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "6aed4425c0b83c0ca1f0add7",
+    "team": "6aed4425c0b83c0ca1f0ada8",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "senderName": "Anwar Khan",
+    "senderAvatar": "/uploads/profiles/avatar-anwarkhan.jpg",
+    "content": "Sprint 1 kickoff: Socket streaming architecture deployed to staging cluster! 🚀",
+    "attachments": [],
+    "createdAt": "2026-11-06T03:06:13.192Z",
+    "updatedAt": "2026-11-06T03:06:13.192Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed4466c0b83c0ca1f0ae8c",
+    "team": "6aed4465c0b83c0ca1f0ae62",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "senderName": "Anwar Khan",
+    "senderAvatar": "/uploads/profiles/avatar-anwarkhan.jpg",
+    "content": "Sprint 1 kickoff: Socket streaming architecture deployed to staging cluster! 🚀",
+    "attachments": [],
+    "createdAt": "2026-11-06T03:07:18.091Z",
+    "updatedAt": "2026-11-06T03:07:18.091Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed44909674e78841e960eb",
+    "team": "6aed44909674e78841e960c1",
+    "sender": "6aea0a6ecc28aa2d61981fde",
+    "senderName": "Anwar Khan",
+    "senderAvatar": "/uploads/profiles/avatar-anwarkhan.jpg",
+    "content": "Sprint 1 kickoff: Socket streaming architecture deployed to staging cluster! 🚀",
+    "attachments": [],
+    "createdAt": "2026-11-06T03:08:00.586Z",
+    "updatedAt": "2026-11-06T03:08:00.586Z",
+    "__v": 0
+  }
+]

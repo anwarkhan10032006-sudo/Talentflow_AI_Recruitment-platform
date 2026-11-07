@@ -1,0 +1,1045 @@
+[
+  {
+    "_id": "6aea0047521e443062c4a0f5",
+    "fullName": "Sarah Jenkins",
+    "email": "recruiter@talentflow.ai",
+    "password": "$2a$12$oEpPLc9YH12.SPB/S/WzkOwlOoHFB8eN2If8Pre5uwvIu3hMZyZ0u",
+    "roles": [
+      "recruiter"
+    ],
+    "activeRole": "recruiter",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "recruiterProfile": {
+      "organization": "6aeb7b4c13c800143cf7defb",
+      "designation": "Lead Technical Talent Partner",
+      "bio": "",
+      "phone": "+91 98765 43210",
+      "companyName": "TechFlow Innovations",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "department": "Global Engineering Recruitment",
+      "linkedin": "https://linkedin.com/in/sarahjenkins",
+      "timezone": "Asia/Kolkata (IST)"
+    },
+    "candidateProfile": {
+      "headline": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "",
+      "resumeUrl": "",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "education": {
+        "institution": "",
+        "degree": "",
+        "branch": "",
+        "cgpa": 0,
+        "backlogs": 0,
+        "passingYear": 2026
+      },
+      "categorizedSkills": [],
+      "profilePhoto": "",
+      "socialLinks": {
+        "additionalLinks": [],
+        "github": "",
+        "leetcode": "",
+        "linkedin": "",
+        "portfolio": ""
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-03T15:39:51.472Z"
+    },
+    "createdAt": "2026-11-03T15:39:51.483Z",
+    "updatedAt": "2026-11-04T20:09:56.401Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aea0543ec6a4f9a616c8ab5",
+    "fullName": "Persist Test Candidate",
+    "email": "candidate_persist_1793721667342@talentflow.ai",
+    "password": "$2a$12$tkIsnRcRwA3t9p2RgMFsW.2lXI9pTty8kE7jqijHilYXOwHxxgWEu",
+    "roles": [
+      "candidate"
+    ],
+    "activeRole": "candidate",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "headline": "",
+      "bio": "",
+      "skills": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "Candidate: Persist Test Candidate\nSkills: React, Node.js, Express, MongoDB\nExperience: 3 years building web apps\nEducation: B.Tech Computer Science",
+      "resumeUrl": "/uploads/resume-6aea0543ec6a4f9a616c8ab5-1793721668489.txt",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "education": {
+        "institution": "National Institute of Technology / University",
+        "degree": "Bachelor of Technology (B.Tech)",
+        "branch": "Computer Science and Engineering",
+        "cgpa": 8.4,
+        "backlogs": 0,
+        "passingYear": 2024
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "bio": "",
+      "phone": "",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-03T16:01:07.472Z"
+    },
+    "createdAt": "2026-11-03T16:01:07.491Z",
+    "updatedAt": "2026-11-03T16:01:08.533Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aea065cc91de55115af44eb",
+    "fullName": "Persist Test Candidate",
+    "email": "candidate_persist_1793721948927@talentflow.ai",
+    "password": "$2a$12$9kGc0gU/Tus4zt52fpXjw.vd7K3KfslhaloWAafPSBWJLQ28f9lk2",
+    "roles": [
+      "candidate"
+    ],
+    "activeRole": "candidate",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "headline": "",
+      "bio": "",
+      "skills": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "Candidate: Persist Test Candidate\nSkills: React, Node.js, Express, MongoDB\nExperience: 3 years building web apps\nEducation: B.Tech Computer Science",
+      "resumeUrl": "/uploads/resume-6aea065cc91de55115af44eb-1793721949781.txt",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "education": {
+        "institution": "National Institute of Technology / University",
+        "degree": "Bachelor of Technology (B.Tech)",
+        "branch": "Computer Science and Engineering",
+        "cgpa": 8.4,
+        "backlogs": 0,
+        "passingYear": 2024
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "bio": "",
+      "phone": "",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-03T16:05:48.995Z"
+    },
+    "createdAt": "2026-11-03T16:05:49.009Z",
+    "updatedAt": "2026-11-03T16:05:49.830Z",
+    "__v": 1
+  },
+  {
+    "_id": "6aea0a6ecc28aa2d61981fde",
+    "fullName": "Anwar Khan",
+    "email": "anwarkhan1003206@gmail.com",
+    "password": "$2a$12$GrhVAyCNZRiNe.08fEt0EeZ92ArRfQNCNHnjR74kiAQBDMY0G3bhW",
+    "roles": [
+      "candidate"
+    ],
+    "activeRole": "candidate",
+    "avatar": "/uploads/profiles/avatar-anwarkhan.jpg",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "headline": "Senior Full Stack Engineer & Cloud Architect",
+      "bio": "Passionate about building scalable distributed systems, AI integrations, and high-performance web applications.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Docker"
+      ],
+      "experienceYears": 6,
+      "phone": "+91 98765 43210",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [
+          "Full Stack Engineer",
+          "Backend Specialist"
+        ],
+        "preferredLocations": [
+          "Bengaluru",
+          "Remote"
+        ],
+        "expectedSalary": 18
+      },
+      "resumeText": "Alex Chen\nSenior Front-End Developer\nSan Francisco, CA •  (555) 123-4567 •  alex.chen@example.com\ngithub.com/alexchen •  linkedin.com/in/alexchen •  alexchen.dev\nPROFESSIONAL SUMMARY\nResults-driven Front-End Developer with 6+ years of experience building accessible, responsive, and\nhigh-performance web applications. Expertise in the React ecosystem, modern JavaScript, and state\nmanagement. Passionate about translating complex UI/UX designs into pixel-perfect, scalable code\nwhile optimizing core web vitals and ensuring seamless cross-browser compatibility.\nTECHNICAL SKILLS\nLanguages: JavaScript (ES6+), TypeScript, HTML5, CSS3, GraphQL\nFrameworks &\nLibraries:\nReact.js, Next.js, Redux Toolkit, Vue.js, Tailwind CSS, Material UI, SASS\nTools & Testing: Git, Webpack, Vite, Jest, React Testing Library, Cypress, Figma, Docker\nPROFESSIONAL EXPERIENCE\nSenior Front-End Engineer Oct 2021  –   Present\nTechFlow Solutions, San Francisco, CA\nSpearheaded the migration of a legacy monolithic SPA to a Nex",
+      "resumeUrl": "/uploads/resume-6aea0a6ecc28aa2d61981fde-1793887988866.pdf",
+      "openToWork": true,
+      "preferredWorkMode": "Hybrid",
+      "savedJobs": [],
+      "education": {
+        "institution": "Boston University Questrom School of Business",
+        "degree": "Master of Business Administration (MBA), Finance Concentration",
+        "branch": "Finance Concentration",
+        "cgpa": 8.5,
+        "backlogs": 0,
+        "passingYear": 2018
+      },
+      "categorizedSkills": [
+        {
+          "name": "JavaScript",
+          "category": "Programming Languages",
+          "proficiency": "Advanced",
+          "source": "candidate"
+        },
+        {
+          "name": "TypeScript",
+          "category": "Programming Languages",
+          "proficiency": "Advanced",
+          "source": "candidate"
+        },
+        {
+          "name": "React",
+          "category": "Frontend Development",
+          "proficiency": "Advanced",
+          "source": "resume"
+        },
+        {
+          "name": "Node.js",
+          "category": "Backend Development",
+          "proficiency": "Advanced",
+          "source": "resume"
+        },
+        {
+          "name": "MongoDB",
+          "category": "Databases",
+          "proficiency": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Docker",
+          "category": "Cloud & DevOps",
+          "proficiency": "Intermediate",
+          "source": "candidate"
+        }
+      ],
+      "profilePhoto": "/uploads/profiles/avatar-anwarkhan.jpg",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/anwar-khan-fullstack",
+        "github": "https://github.com/anwarkhan-code",
+        "leetcode": "https://leetcode.com/u/Anwarkhan_91/",
+        "portfolio": "https://anwarkhan.dev/",
+        "additionalLinks": [
+          {
+            "platform": "Kaggle",
+            "url": "https://kaggle.com/anwarkhan",
+            "title": "Data Science & Competitions"
+          },
+          {
+            "platform": "HackerRank",
+            "url": "https://hackerrank.com/anwarkhan",
+            "title": "Problem Solving Gold"
+          }
+        ]
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "bio": "",
+      "phone": "",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "department": "Talent Acquisition",
+      "linkedin": "",
+      "timezone": "Asia/Kolkata (IST)"
+    },
+    "employeeProfile": {
+      "organization": "6aeb8794e69150ca4df3a5bd",
+      "jobTitle": "Frontend dev",
+      "department": "Engineering",
+      "companyName": "Microsoft",
+      "bio": "Passionate about building scalable distributed systems, AI integrations, and high-performance web applications.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Docker"
+      ],
+      "experienceYears": 6,
+      "employeeId": "EMP-7826572",
+      "joinedAt": "2026-12-01T00:00:00.000Z",
+      "status": "Inactive",
+      "activationDate": "2026-11-06T16:05:12.846Z",
+      "offboardedAt": "2026-11-06T19:29:25.462Z",
+      "offboardReason": "Employment concluded",
+      "mentor": "",
+      "level": "Senior Engineer",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": true,
+      "completedChecklist": []
+    },
+    "createdAt": "2026-11-03T16:23:10.034Z",
+    "updatedAt": "2026-11-06T19:29:25.465Z",
+    "__v": 82
+  },
+  {
+    "_id": "6aea164ecc28aa2d619820a2",
+    "fullName": "Test User",
+    "email": "testfix@example.com",
+    "password": "$2a$12$kupFGZWM0YvSsfpK.845ROGJYP3DaTO.3Vi4v8eSU1wYXUXbOyv5.",
+    "roles": [
+      "candidate"
+    ],
+    "activeRole": "candidate",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "headline": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "",
+      "resumeUrl": "",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "education": {
+        "institution": "",
+        "degree": "",
+        "branch": "",
+        "cgpa": 0,
+        "backlogs": 0,
+        "passingYear": 2026
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "bio": "",
+      "phone": "",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-03T17:13:50.680Z"
+    },
+    "createdAt": "2026-11-03T17:13:50.682Z",
+    "updatedAt": "2026-11-03T17:13:50.682Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeb16658cbcf37318623f8f",
+    "fullName": "Candidate Two Test",
+    "email": "candidate2_test_deletion@talentflow.ai",
+    "password": "$2a$12$c8Um.XQqYdWpmoc71czksu2l1cwMaNDvjOoTbfKU.Ccu7HgwQvTF.",
+    "roles": [
+      "candidate"
+    ],
+    "activeRole": "candidate",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "headline": "",
+      "bio": "",
+      "skills": [
+        "Internal Audit",
+        "SOX Compliance",
+        "GAAP",
+        "US GAAS",
+        "Risk Assessment",
+        "COSO Framework",
+        "Financial Reporting",
+        "Variance Analysis",
+        "Forensic Accounting",
+        "Internal Controls",
+        "Python",
+        "SQL",
+        "Advanced Excel (VBA)",
+        "Power BI",
+        "Alteryx"
+      ],
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "David Keller, CPA, CIA\nChicago, IL | +1 (312) 555-0193 | david.keller.audit@example.com\nLinkedIn: https://linkedin.com/in/david-keller-audit | Portfolio: https://davidkeller.cpa\nPROFESSIONAL SUMMARY\nSenior Internal Auditor and Risk Specialist with over 6 years of experience leading Sarbanes-Oxley (SOX)\ncompliance audits, financial statement evaluations, enterprise risk assessments, and forensic investigations.\nProven track record of designing data-driven audit testing procedures and presenting audit findings to Executive Committees.\nCERTIFICATIONS & EDUCATION\n Certified Public Accountant (CPA)\n State Board of Accountancy | Active License\n Certified Internal Auditor (CIA)\n Institute of Internal Auditors (IIA)\n Bachelor of Science in Accounting & Finance\n University of Illinois | Graduated May 2021\n Honors: Magna Cum Laude | GPA: 3.85/4.0\nPROFESSIONAL EXPERIENCE\nSenior Internal Auditor  Grant Thornton LLP (2021 - Present)\n Directed financial and operational audits across 12 mid-cap clien",
+      "resumeUrl": "/uploads/resume-6aeb16658cbcf37318623f8f-1793820067767.pdf",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "education": {
+        "institution": "University of Illinois",
+        "degree": "Bachelor of Science in Accounting & Finance",
+        "branch": "Accounting & Finance",
+        "cgpa": 3.85,
+        "backlogs": 0,
+        "passingYear": 2026
+      },
+      "categorizedSkills": [],
+      "profilePhoto": "",
+      "socialLinks": {
+        "additionalLinks": [],
+        "github": "",
+        "leetcode": "",
+        "linkedin": "",
+        "portfolio": ""
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "bio": "",
+      "phone": "",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-04T11:26:29.898Z"
+    },
+    "createdAt": "2026-11-04T11:26:29.915Z",
+    "updatedAt": "2026-11-04T19:21:29.140Z",
+    "__v": 2
+  },
+  {
+    "_id": "6aeb8794e69150ca4df3a5bb",
+    "fullName": "Anwar",
+    "email": "anwarkhan100326@gmail.com",
+    "password": "$2a$12$rnZWv2OXF3QGvQJTl7YVsua5NZbHTiLfbXkz.QjV55yNv3YXJOBCW",
+    "roles": [
+      "recruiter"
+    ],
+    "activeRole": "recruiter",
+    "avatar": "/uploads/profiles/recruiter-6aeb8794e69150ca4df3a5bb-1793825128677.jpg",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "profilePhoto": "",
+      "headline": "",
+      "bio": "",
+      "skills": [],
+      "socialLinks": {
+        "linkedin": "",
+        "github": "",
+        "leetcode": "",
+        "portfolio": "",
+        "additionalLinks": []
+      },
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "",
+      "resumeUrl": "",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "categorizedSkills": [],
+      "education": {
+        "institution": "",
+        "degree": "",
+        "branch": "",
+        "cgpa": 0,
+        "backlogs": 0,
+        "passingYear": 2026
+      }
+    },
+    "recruiterProfile": {
+      "organization": "6aeb8794e69150ca4df3a5bd",
+      "designation": "HR Manager",
+      "bio": "",
+      "phone": "",
+      "companyName": "Microsoft",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "department": "Talent Acquisition",
+      "linkedin": "",
+      "timezone": "Asia/Kolkata (IST)"
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-04T19:29:24.850Z",
+      "activationDate": "2026-11-06T16:41:59.152Z",
+      "offboardReason": "",
+      "status": "Active"
+    },
+    "createdAt": "2026-11-04T19:29:24.866Z",
+    "updatedAt": "2026-11-04T20:45:28.712Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aeb9b310bdce5cd27674784",
+    "fullName": "Marcus Vance",
+    "email": "recruiter.apex@test.io",
+    "password": "$2a$12$I4zgeZu3QirrdH8udFUmme24cwfHngaXTNcxqtujA7rBR2IG29/7i",
+    "roles": [
+      "recruiter"
+    ],
+    "activeRole": "recruiter",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "recruiterProfile": {
+      "organization": "6aeb9b320bdce5cd27674786",
+      "designation": "Head of Talent Acquisition",
+      "department": "Executive Hiring",
+      "bio": "",
+      "phone": "",
+      "linkedin": "",
+      "timezone": "Asia/Kolkata (IST)",
+      "companyName": "Apex Global Systems",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "candidateProfile": {
+      "profilePhoto": "",
+      "headline": "",
+      "bio": "",
+      "skills": [],
+      "socialLinks": {
+        "linkedin": "",
+        "github": "",
+        "leetcode": "",
+        "portfolio": "",
+        "additionalLinks": []
+      },
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "",
+      "resumeUrl": "",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "categorizedSkills": [],
+      "education": {
+        "institution": "",
+        "degree": "",
+        "branch": "",
+        "cgpa": 0,
+        "backlogs": 0,
+        "passingYear": 2026
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-04T20:53:05.692Z"
+    },
+    "createdAt": "2026-11-04T20:53:05.703Z",
+    "updatedAt": "2026-11-04T20:53:06.534Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aec0614177f29f7a76ee47a",
+    "fullName": "Vikram Joshi",
+    "email": "employee.apex@test.io",
+    "password": "$2a$12$WIje1am0uZkfs9DTv0T5B.fGR5wFqo566D8O0nPB.xmL0rEL4qwDW",
+    "roles": [
+      "employee"
+    ],
+    "activeRole": "candidate",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "employeeProfile": {
+      "organization": "6aeb9b320bdce5cd27674786",
+      "jobTitle": "Senior Risk Analyst",
+      "department": "Risk Management",
+      "companyName": "Apex Global Systems",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-05T04:29:08.572Z"
+    },
+    "candidateProfile": {
+      "profilePhoto": "",
+      "headline": "",
+      "bio": "",
+      "skills": [],
+      "socialLinks": {
+        "linkedin": "",
+        "github": "",
+        "leetcode": "",
+        "portfolio": "",
+        "additionalLinks": []
+      },
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "",
+      "resumeUrl": "",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "categorizedSkills": [],
+      "education": {
+        "institution": "",
+        "degree": "",
+        "branch": "",
+        "cgpa": 0,
+        "backlogs": 0,
+        "passingYear": 2026
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "department": "Talent Acquisition",
+      "bio": "",
+      "phone": "",
+      "linkedin": "",
+      "timezone": "Asia/Kolkata (IST)",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "createdAt": "2026-11-05T04:29:08.576Z",
+    "updatedAt": "2026-11-05T04:29:08.576Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aecde9a07259f1ac2ee31be",
+    "fullName": "Rihan",
+    "email": "rihan9148@gmail.com",
+    "password": "$2a$12$kuBPE7M23u7oHTPJAptu0OJ2T0zwFCKdBUZXI2F0FObIxBS3k5FOS",
+    "roles": [
+      "candidate"
+    ],
+    "activeRole": "candidate",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "profilePhoto": "",
+      "headline": "",
+      "bio": "",
+      "skills": [],
+      "socialLinks": {
+        "linkedin": "",
+        "github": "",
+        "leetcode": "",
+        "portfolio": "",
+        "additionalLinks": []
+      },
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "",
+      "resumeUrl": "",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "categorizedSkills": [],
+      "education": {
+        "institution": "",
+        "degree": "",
+        "branch": "",
+        "cgpa": 0,
+        "backlogs": 0,
+        "passingYear": 2026
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "department": "Talent Acquisition",
+      "bio": "",
+      "phone": "",
+      "linkedin": "",
+      "timezone": "Asia/Kolkata (IST)",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "joinedAt": "2026-11-05T19:52:58.065Z"
+    },
+    "createdAt": "2026-11-05T19:52:58.067Z",
+    "updatedAt": "2026-11-05T19:52:58.067Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed47ff9674e78841e960f4",
+    "fullName": "Suhaan",
+    "email": "suhaan91@gmail.com",
+    "password": "$2a$12$TWperHyrnD9qtqbYvKDxJObpPaI..dbJVqAKlY6ls7vC2rKMYE.Xe",
+    "roles": [
+      "employee"
+    ],
+    "activeRole": "employee",
+    "avatar": "",
+    "isVerified": true,
+    "isActive": true,
+    "candidateProfile": {
+      "profilePhoto": "",
+      "headline": "",
+      "bio": "",
+      "skills": [],
+      "socialLinks": {
+        "linkedin": "",
+        "github": "",
+        "leetcode": "",
+        "portfolio": "",
+        "additionalLinks": []
+      },
+      "experienceYears": 0,
+      "phone": "",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "careerInterests": {
+        "preferredRoles": [],
+        "preferredLocations": [],
+        "expectedSalary": 0
+      },
+      "resumeText": "",
+      "resumeUrl": "",
+      "openToWork": true,
+      "preferredWorkMode": "Any",
+      "savedJobs": [],
+      "categorizedSkills": [],
+      "education": {
+        "institution": "",
+        "degree": "",
+        "branch": "",
+        "cgpa": 0,
+        "backlogs": 0,
+        "passingYear": 2026
+      }
+    },
+    "recruiterProfile": {
+      "organization": null,
+      "designation": "Talent Acquisition Partner",
+      "department": "Talent Acquisition",
+      "bio": "",
+      "phone": "",
+      "linkedin": "",
+      "timezone": "Asia/Kolkata (IST)",
+      "companyName": "",
+      "companyWebsite": "",
+      "companySize": "",
+      "industry": "Technology",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India"
+      }
+    },
+    "employeeProfile": {
+      "organization": null,
+      "jobTitle": "Software Engineer",
+      "department": "Engineering",
+      "companyName": "",
+      "bio": "",
+      "skills": [],
+      "experienceYears": 0,
+      "employeeId": "TF-4659",
+      "joinedAt": "2026-11-06T03:22:39.466Z",
+      "status": "Active",
+      "mentor": "",
+      "level": "Mid-Level",
+      "targetLevel": "Senior Engineer",
+      "onboardingCompleted": false,
+      "completedChecklist": [],
+      "activationDate": "2026-11-06T03:22:39.467Z"
+    },
+    "createdAt": "2026-11-06T03:22:39.472Z",
+    "updatedAt": "2026-11-06T03:22:39.472Z",
+    "__v": 0
+  }
+]

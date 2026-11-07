@@ -1,0 +1,65 @@
+[
+  {
+    "_id": "6aed4425c0b83c0ca1f0adb3",
+    "team": "6aed4425c0b83c0ca1f0ada8",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "createdBy": "6aea0a6ecc28aa2d61981fde",
+    "name": "Distributed Telemetry & Event Streaming",
+    "description": "Scalable WebSocket ingestion pipeline with Redis queue",
+    "techStack": [
+      "Node.js",
+      "Socket.IO",
+      "MongoDB",
+      "React"
+    ],
+    "status": "Active",
+    "progress": 0,
+    "repoUrl": "",
+    "aiBrief": "",
+    "createdAt": "2026-11-06T03:06:13.084Z",
+    "updatedAt": "2026-11-06T03:06:13.084Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed4466c0b83c0ca1f0ae6c",
+    "team": "6aed4465c0b83c0ca1f0ae62",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "createdBy": "6aea0a6ecc28aa2d61981fde",
+    "name": "Distributed Telemetry & Event Streaming",
+    "description": "Scalable WebSocket ingestion pipeline with Redis queue",
+    "techStack": [
+      "Node.js",
+      "Socket.IO",
+      "MongoDB",
+      "React"
+    ],
+    "status": "Active",
+    "progress": 0,
+    "repoUrl": "",
+    "aiBrief": "",
+    "createdAt": "2026-11-06T03:07:18.011Z",
+    "updatedAt": "2026-11-06T03:07:18.011Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aed44909674e78841e960cb",
+    "team": "6aed44909674e78841e960c1",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "createdBy": "6aea0a6ecc28aa2d61981fde",
+    "name": "Distributed Telemetry & Event Streaming",
+    "description": "Scalable WebSocket ingestion pipeline with Redis queue",
+    "techStack": [
+      "Node.js",
+      "Socket.IO",
+      "MongoDB",
+      "React"
+    ],
+    "status": "Active",
+    "progress": 0,
+    "repoUrl": "",
+    "aiBrief": "",
+    "createdAt": "2026-11-06T03:08:00.495Z",
+    "updatedAt": "2026-11-06T03:08:00.495Z",
+    "__v": 0
+  }
+]

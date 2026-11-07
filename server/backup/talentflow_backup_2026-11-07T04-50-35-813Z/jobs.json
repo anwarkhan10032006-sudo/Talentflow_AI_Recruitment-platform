@@ -1,0 +1,257 @@
+[
+  {
+    "_id": "6aea0048521e443062c4a0fa",
+    "title": "Senior Full Stack Engineer (React & Node.js)",
+    "company": "TechFlow Innovations",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "recruiter": "6aea0047521e443062c4a0f5",
+    "department": "Core Product Engineering",
+    "description": "We are seeking a seasoned Full Stack Engineer to lead architecture on our real-time talent collaboration platform. You will spearhead front-end UI systems, build scalable Express microservices, and design high-throughput MongoDB data models.",
+    "responsibilities": [
+      "Architect robust full-stack features using React 18 and Node.js microservices",
+      "Optimize database queries and schema definitions across distributed MongoDB clusters",
+      "Collaborate with product designers to implement pixel-perfect, accessible component systems",
+      "Mentor associate developers and conduct rigorous peer code reviews"
+    ],
+    "requiredSkills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST API",
+      "Git"
+    ],
+    "preferredSkills": [
+      "TypeScript",
+      "Docker",
+      "AWS",
+      "Tailwind CSS",
+      "Socket.IO"
+    ],
+    "qualifications": [
+      "B.Tech / B.E in Computer Science, Information Technology or related field",
+      "3+ years production software development experience"
+    ],
+    "eligibleBranches": [
+      "Computer Science",
+      "Information Technology",
+      "Software Engineering",
+      "Electronics & Communication"
+    ],
+    "minCGPA": 7,
+    "maxBacklogs": 0,
+    "minExperience": 0,
+    "maxExperience": 6,
+    "salary": {
+      "min": 14,
+      "max": 22,
+      "currency": "INR",
+      "period": "LPA",
+      "isNegotiable": true
+    },
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "workMode": "Hybrid",
+    "jobType": "Full-time",
+    "openingDate": "2026-10-27T15:39:50.678Z",
+    "closingDate": "2027-01-03T19:20:54.701Z",
+    "expectedJoiningDate": "2026-12-18T15:39:50.678Z",
+    "status": "Active",
+    "applicantsCount": 1,
+    "__v": 0,
+    "createdAt": "2026-11-03T15:39:52.346Z",
+    "updatedAt": "2026-11-05T11:04:37.963Z"
+  },
+  {
+    "_id": "6aea0048521e443062c4a0fc",
+    "title": "Backend Node.js & Cloud Engineer",
+    "company": "Nexus Systems Global",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "recruiter": "6aea0047521e443062c4a0f5",
+    "department": "Cloud Platform & Infrastructure",
+    "description": "Looking for an experienced backend developer to craft resilient RESTful APIs, manage WebSocket streaming pipelines, and build database ingestion layers.",
+    "responsibilities": [
+      "Develop scalable asynchronous backend services in Node.js and Express",
+      "Implement real-time messaging using Socket.IO and Redis pub/sub channels",
+      "Establish automated testing suites and CI/CD deployment automation"
+    ],
+    "requiredSkills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST API",
+      "Git",
+      "Linux"
+    ],
+    "preferredSkills": [
+      "Docker",
+      "AWS",
+      "Python",
+      "Redis",
+      "CI/CD"
+    ],
+    "qualifications": [
+      "B.Tech / M.Tech in Computer Science or Equivalent"
+    ],
+    "eligibleBranches": [
+      "Computer Science",
+      "Information Technology",
+      "Electronics"
+    ],
+    "minCGPA": 7.5,
+    "maxBacklogs": 0,
+    "minExperience": 0,
+    "maxExperience": 5,
+    "salary": {
+      "min": 12,
+      "max": 18,
+      "currency": "INR",
+      "period": "LPA",
+      "isNegotiable": true
+    },
+    "location": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "workMode": "Hybrid",
+    "jobType": "Full-time",
+    "openingDate": "2026-10-24T15:39:50.678Z",
+    "closingDate": "2027-01-03T19:20:54.701Z",
+    "expectedJoiningDate": "2026-12-13T15:39:50.678Z",
+    "status": "Active",
+    "applicantsCount": 1,
+    "__v": 0,
+    "createdAt": "2026-11-03T15:39:52.347Z",
+    "updatedAt": "2026-11-05T11:04:37.975Z"
+  },
+  {
+    "_id": "6aea0048521e443062c4a0fd",
+    "title": "Associate Software Engineer (Campus Graduate)",
+    "company": "NovaTech Solutions",
+    "organization": "6aeb7b4c13c800143cf7defb",
+    "recruiter": "6aea0047521e443062c4a0f5",
+    "department": "Emerging Talent Program",
+    "description": "An outstanding entry-level software engineering opportunity designed for ambitious graduates. You will rotate across full-stack web, algorithmic data processing, and cloud systems while receiving structured mentorship.",
+    "responsibilities": [
+      "Write clean, maintainable code following team standards and linting rules",
+      "Participate in daily agile standups and sprint planning sessions",
+      "Solve engineering tasks across React frontend and Node backend repositories"
+    ],
+    "requiredSkills": [
+      "JavaScript",
+      "Python",
+      "Data Structures",
+      "Algorithms",
+      "SQL",
+      "Git"
+    ],
+    "preferredSkills": [
+      "React",
+      "Node.js",
+      "C++",
+      "HTML",
+      "CSS"
+    ],
+    "qualifications": [
+      "Final year student or recent graduate in B.Tech / B.E / MCA",
+      "Consistent academic record"
+    ],
+    "eligibleBranches": [
+      "Computer Science",
+      "Information Technology",
+      "Electronics & Communication",
+      "Electrical"
+    ],
+    "minCGPA": 6,
+    "maxBacklogs": 2,
+    "minExperience": 0,
+    "maxExperience": 1,
+    "salary": {
+      "min": 6,
+      "max": 9,
+      "currency": "INR",
+      "period": "LPA",
+      "isNegotiable": false
+    },
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "workMode": "Onsite",
+    "jobType": "Full-time",
+    "openingDate": "2026-11-01T15:39:50.678Z",
+    "closingDate": "2027-01-03T19:20:54.701Z",
+    "expectedJoiningDate": "2027-01-02T15:39:50.678Z",
+    "status": "Active",
+    "applicantsCount": 1,
+    "__v": 0,
+    "createdAt": "2026-11-03T15:39:52.347Z",
+    "updatedAt": "2026-11-05T11:04:37.979Z"
+  },
+  {
+    "_id": "6aec8d5f8c1da51935d45d38",
+    "title": "Frontend dev",
+    "company": "Microsoft",
+    "organization": "6aeb8794e69150ca4df3a5bd",
+    "recruiter": "6aeb8794e69150ca4df3a5bb",
+    "department": "Engineering",
+    "description": "We are looking for an innovative and detail-oriented Front-End Developer to build the user-facing side of our web applications. In this role, you will bridge the gap between graphical design and technical implementation, translating UI/UX wireframes into accessible, resilient, and highly interactive browser experiences. The ideal candidate is passionate about performance, responsive design, and collaborating closely with cross-functional teams to deliver software that our users love.",
+    "responsibilities": [
+      "Feature Development: Develop and maintain responsive, mobile-first web applications using modern JavaScript frameworks (e.g., React, Vue.js, Angular).",
+      "UI/UX Implementation: Translate design mockups and prototypes into highly functional, pixel-perfect, and interactive user interfaces.",
+      "API Integration: Collaborate with back-end engineers to seamlessly integrate server-side logic and robust RESTful/GraphQL APIs.",
+      "Performance Optimization: Optimize applications for maximum speed, scalability, cross-browser compatibility, and fast rendering times.",
+      "Code Quality: Write clean, maintainable, and reusable code, components, and front-end libraries.",
+      "Testing & Debugging: Identify, troubleshoot, and fix front-end bugs. Implement and manage automated testing (unit and integration) to ensure application stability.",
+      "Accessibility: Ensure all web interfaces adhere to core web vitals and web accessibility standards (WCAG).",
+      "Team Collaboration: Actively participate in code reviews, sprint planning, and daily stand-ups within an Agile environment."
+    ],
+    "requiredSkills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "preferredSkills": [
+      "TypeScript",
+      "MongoDB",
+      "Docker"
+    ],
+    "qualifications": [],
+    "eligibleBranches": [
+      "Computer Science",
+      "Information Technology"
+    ],
+    "minCGPA": 6.5,
+    "maxBacklogs": 0,
+    "minExperience": 0,
+    "maxExperience": 5,
+    "salary": {
+      "min": 8,
+      "max": 16,
+      "currency": "INR",
+      "period": "LPA",
+      "isNegotiable": false
+    },
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "workMode": "Hybrid",
+    "jobType": "Full-time",
+    "openingDate": "2026-11-05T14:06:23.860Z",
+    "closingDate": "2026-12-05T00:00:00.000Z",
+    "status": "Active",
+    "applicantsCount": 1,
+    "createdAt": "2026-11-05T14:06:23.869Z",
+    "updatedAt": "2026-11-05T14:24:05.047Z",
+    "__v": 0
+  }
+]
