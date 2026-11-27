@@ -35,6 +35,9 @@ yarn-error.log*
 .DS_Store
 Thumbs.db
 
+# Local MongoDB database - never commit runtime data
+server/mongo-data/
+
 # Runtime Database Artifacts (Locks, diagnostic metrics & journals)
 server/mongo-data/diagnostic.data/
 server/mongo-data/journal/
