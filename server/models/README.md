@@ -1,31 +1,31 @@
 # models
 
 ## Purpose
-The `models` directory defines the Mongoose data schemas and relationships that structure Talentflow's data persistence in MongoDB.
+The `models` directory defines all 18 Mongoose schemas governing persistence, validation rules, indexes, and relationships across MongoDB collections.
 
 ## Contents
-- `User.js`: Base account schema storing authentication credentials (bcrypt hashed), primary role, candidate profile, and employee subdocument (org link, designation, status).
-- `Organization.js`: Company entity schema (name, industry, size, locations, recruiters, employees).
-- `Job.js`: Job requisition schema (title, description, skills, experience, compensation, status).
-- `Application.js`: Candidate job application schema tracking pipeline stages (`Applied`, `Shortlisted`, `Screening`, `Interview`, `Offer`, `Accepted`, `Declined`, `Offboarded`), stage history, feedback, notes, and extended offers.
-- `Resume.js`: Parsed candidate resume details (raw text, structured skills, experience, education, AI classifications).
-- `SavedJob.js`: Bookmarked job links saved by candidates.
-- `Interview.js`: Scheduled interview rounds with candidate, interviewer, date/time, and meeting links.
-- `Message.js`: Direct messages exchanged between recruiters and candidates.
-- `Notification.js`: In-app alerts and status change notifications.
-- `DevelopmentGoal.js`: Personal goals, milestones, and progress metrics for employees.
-- `PersonalProject.js`: Self-directed development projects for individual employees.
-- `LearningProgress.js`: Employee learning tracks, completed modules, quiz scores, and assignments.
-- `Team.js`: Organization teams with members, roles, and ownership.
-- `TeamInvitation.js`: Pending and accepted invitations to join organization teams.
-- `TeamProject.js`: Collaborative team projects with milestones and repository links.
-- `ProjectTask.js`: Tasks within team projects with assignment, status, comments, and submission attachments.
-- `TeamMessage.js`: Real-time chat messages within team channels.
-- `EmployeeInvitation.js`: Invitations extended by recruiters to candidates/employees.
+- `User.js`: Multi-role identity storing `roles` (`['candidate', 'recruiter', 'employee', 'admin']`), `activeRole`, bcrypt-hashed `password` (12 salt rounds), `avatar`, nested `candidateProfile`, `recruiterProfile`, and `employeeProfile` (with `status`: `'Active' | 'Onboarding' | 'Inactive'`), plus `comparePassword()`, `toPublicJSON()`, and `calculateProfileCompletion()`.
+- `Organization.js`: Employer company entity (`owner`, `members`, `industry`, `size`, `location`, `website`, `description`).
+- `Job.js`: Job requisitions (`requiredSkills`, `preferredSkills`, `eligibleBranches`, `minCGPA`, `cgpaScale`, `salary`, `workMode`, `jobType`, `status`, `closingDate`).
+- `Application.js`: Applications tracking `status` across `'Applied'`, `'Shortlisted'`, `'Screening'`, `'Interview'`, `'Offer'`, `'Accepted'`, `'Declined'`, `'Rejected'`, `'Withdrawn'`, `'Offboarded'`, `stageHistory`, `resumeSubmitted` immutable snapshot, `criteriaScores`, `recruiterAiFit`, `recruiterNotes`, `interview`, and `offer` (including negotiation counter-terms).
+- `Resume.js`: Resume metadata, binary path (`fileUrl`), version flags (`version`, `isActiveVersion`, `isDeleted`), `extractedData`, `aiAnalysis`, `analysisSource` (`'gemini' | 'fallback' | 'cached'`), and cached `skillGapAnalysis`.
+- `SavedJob.js`: Candidate job bookmarks linked by `user` + `job`.
+- `Interview.js`: Multi-round interview records with round type, schedule details, candidate `rescheduleRequest`, interviewer `feedback` scorecard, and status.
+- `Message.js`: Candidate-recruiter conversation messages (`'text'`, `'document_request'`, `'system'`).
+- `Notification.js`: User notifications for application, interview, offer, AI, and system updates.
+- `DevelopmentGoal.js`: Employee goals with milestones, category, priority, target date, and progress percentage.
+- `PersonalProject.js`: Self-directed employee projects with tech stack, tasks, priority, and repository link.
+- `LearningProgress.js`: Employee course enrollments, completion percentages, logged hours, and `assessmentScore` / `assessmentPassed`.
+- `Team.js`: Organization teams with `leader`, `members`, `department`, `focusArea`, and `organization`.
+- `TeamInvitation.js`: Team membership invitations (`Pending`, `Accepted`, `Declined`, `Cancelled`).
+- `TeamProject.js`: Collaborative team projects linking `team`, `lead`, and `organization`.
+- `ProjectTask.js`: Kanban project tasks (`To Do`, `In Progress`, `Under Review`, `Completed`, `Blocked`), comments, attachments, `submission`, and `review`.
+- `TeamMessage.js`: Real-time chat messages persisted inside team channels.
+- `EmployeeInvitation.js`: Tokenized recruiter-issued invitations to join an `Organization` (`Pending`, `Accepted`, `Expired`, `Revoked`).
 
 ## How It Works
-Models define data validation, default values, and references (`ref: 'User'`, `ref: 'Job'`, etc.). Methods like `userSchema.methods.matchPassword` assist authentication logic, and pre-save hooks handle automatic password hashing.
+Models enforce schema enums, field defaults, compound indexes, and entity references (`ref: 'User'`, `ref: 'Organization'`, etc.). `User.js` provides a pre-save bcrypt hashing hook so plain-text passwords are never stored.
 
 ## Important Notes
-- Candidate-to-employee conversion NEVER creates duplicate `User` records; it activates the `isEmployee` flag and `employeeProfile` on the existing `User`.
-- Indexes are applied on high-query fields like `email`, `organizationId`, and `jobId`.
+- Candidate-to-employee transition updates `'employee'` into `User.roles` and sets `employeeProfile` on the **existing** `User` document—never duplicating user accounts.
+- `Application.js` and `Resume.js` keep submitted application snapshots independent from live profile edits or resume deletion.

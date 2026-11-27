@@ -1,17 +1,18 @@
 # pages
 
 ## Purpose
-The `pages` directory contains top-level routed page views grouped into domain-specific subdirectories according to the user lifecycle: authentication, job candidates, enterprise recruiters, and onboarded employees.
+The `pages` directory organizes all routed React page components across authentication flows, the three stakeholder portals, and the internal UI showcase.
 
 ## Contents
-- `auth/`: Login and registration pages for unified multi-role authentication.
-- `candidate/`: Job search, resume management, application tracking, and profile pages for job seekers.
-- `recruiter/`: Job posting, pipeline management, applicant evaluation, interview scheduling, and hiring reports for recruiters.
-- `employee/`: Career goals, skill radar, AI learning paths, team collaboration, and task workspaces for active employees.
+- `auth/`: Authentication screens (`LoginPage.jsx`, `RegisterPage.jsx`).
+- `candidate/`: Job discovery, application management, saved jobs, resume intelligence, and profile views (6 pages).
+- `recruiter/`: Hiring overview, candidate evaluation, open positions, interviews, analytics reports, organization setup, and recruiter settings (9 pages).
+- `employee/`: Employee overview, career development, learning hub, team workspace, profile, and resume views (6 pages).
+- `DesignSystemShowcase.jsx`: Interactive component and design-token styleguide reachable at `/design-system`.
 
 ## How It Works
-Each subfolder corresponds to a defined functional domain. Pages load data on mount through typed service files in `client/src/services/` and render user interface widgets from `client/src/components/`. Routing rules in `client/src/App.jsx` bind URLs directly to these page components.
+`client/src/App.jsx` maps React Router routes directly to components inside these folders. Portal pages fetch and mutate live data via `client/src/services/` modules and surface notifications via `useToast()`.
 
 ## Important Notes
-- Legacy dashboard placeholders (`CandidateDashboard.jsx`, `RecruiterDashboard.jsx`, `EmployeeDashboard.jsx`) have been purged in favor of the active Overview page implementations.
-- All pages handle loading, error, and empty states cleanly without hardcoded mock data.
+- Legacy dashboard stubs and the public marketing `landing/` page were previously removed so unauthenticated users enter directly at `/login`.
+- `/design-system` remains accessible as a standalone UI reference preview using static showcase sample values.

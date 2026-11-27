@@ -1,15 +1,15 @@
 # config
 
 ## Purpose
-The `config` directory provides centralized configuration modules for backend infrastructure, specifically MongoDB database connectivity and JSON Web Token (JWT) secret management.
+The `config` directory stores infrastructure configuration helpers for MongoDB connectivity and JWT token signing/verification.
 
 ## Contents
-- `db.js`: Mongoose connection manager that connects to MongoDB using the `MONGODB_URI` environment variable with fallback to local instance.
-- `jwt.js`: Centralized token configuration exporting JWT signing secrets and expiration rules (e.g. 7-day token validity).
+- `db.js`: Exports `connectDB()` and `disconnectDB()`, connecting Mongoose to `process.env.MONGODB_URI` (defaulting to `mongodb://127.0.0.1:27017/talentflow`).
+- `jwt.js`: Exports `JWT_SECRET`, `JWT_EXPIRES_IN`, `generateToken(payload)`, and `verifyToken(token)`.
 
 ## How It Works
-`server.js` calls `connectDB()` from `config/db.js` during startup. If the database connection succeeds, a confirmation log is output; on failure, errors are logged and safe retry or exit logic occurs. Controllers import `jwt.js` to sign authentication payloads upon successful user login or registration.
+`app.js` awaits `connectDB()` before calling `server.listen()`. `connectDB()` configures `serverSelectionTimeoutMS: 2500` and terminates startup via `process.exit(1)` if MongoDB cannot be reached. Auth controllers and middleware call `generateToken` and `verifyToken` from `jwt.js`.
 
 ## Important Notes
-- Production environments must set `JWT_SECRET` and `MONGODB_URI` in `server/.env`.
-- Database reconnection attempts automatically handle transient network disconnections.
+- `db.js` imports `mongodb-memory-server` only inside `disconnectDB()` cleanup logic and does **not** fall back to an in-memory MongoDB server when `MONGODB_URI` fails.
+- Configure `JWT_SECRET`, `JWT_EXPIRES_IN` (defaults to `'7d'`), and `MONGODB_URI` in `server/.env`.

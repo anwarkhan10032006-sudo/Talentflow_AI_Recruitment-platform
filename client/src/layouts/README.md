@@ -1,17 +1,49 @@
 # layouts
 
 ## Purpose
-The `layouts` directory houses full-page scaffold wrappers that structure the application viewport for distinct user roles and authentication flows. They assemble sidebars, headers, mobile drawers, and content containers.
+Portal-specific layout shells that wrap page content with the appropriate navigation chrome (sidebar, header, footer). Each layout is used as the parent route element for its portal in `App.jsx`.
 
 ## Contents
-- `AuthLayout.jsx`: Centered layout shell for authentication screens (`LoginPage`, `RegisterPage`) featuring background gradients and brand typography.
-- `CandidateLayout.jsx`: Workspace layout for job seekers with applicant-oriented navigation links, job search shortcuts, and status counters.
-- `RecruiterLayout.jsx`: Management workspace layout for recruiters and hiring managers featuring requisition trackers, pipeline selectors, and talent discovery links.
-- `EmployeeLayout.jsx`: Collaboration workspace layout for active employees featuring career goals, learning tracks, project workspaces, and team tools.
+
+### `AuthLayout.jsx`
+Minimal wrapper for public authentication pages (`/login`, `/register`). Provides a centred card container without any navigation chrome.
+
+### `CandidateLayout.jsx`
+Layout for the Candidate Portal (`/candidate/*`).
+- Renders the sidebar (navigation links: Overview, Find Jobs, Applications, Saved Jobs, Resume & Job Fit, Profile) and the `DashboardHeader`.
+- Displays an `<Outlet />` for the active candidate page.
+- Provides a role-switch shortcut in the sidebar if the user also holds the `employee` role.
+
+### `RecruiterLayout.jsx`
+Layout for the Recruiter Console (`/recruiter/*`).
+- Renders the recruiter sidebar (Overview, Candidates, Open Positions, Interviews, Reports, Organization, Settings) and `DashboardHeader`.
+- Displays an `<Outlet />` for the active recruiter page.
+
+### `EmployeeLayout.jsx`
+Layout for the Employee Hub (`/employee/*`).
+- Renders the employee sidebar (My Overview, My Development, Learning Hub, My Workspace, Profile, Resume) and `DashboardHeader`.
+- Displays an `<Outlet />` for the active employee page.
+- Provides a role-switch shortcut in the sidebar if the user also holds the `candidate` role.
 
 ## How It Works
-Layouts utilize React Router's `<Outlet />` component to render nested child route views inside their predefined grid structures. Each layout validates the authenticated user's credentials and permissions. If an unauthorized user attempts to access a layout (e.g. candidate trying to view recruiter layout), the layout redirects them to their authorized home or login.
+
+In `App.jsx`, each portal route is declared as:
+```jsx
+<Route path="/candidate" element={
+  <ProtectedRoute allowedRoles={['candidate']}>
+    <CandidateLayout />
+  </ProtectedRoute>
+}>
+  <Route index element={<CandidateOverviewPage />} />
+  <Route path="jobs" element={<FindJobsPage />} />
+  ...
+</Route>
+```
+
+React Router's `<Outlet />` inside the layout renders the matched child route.
 
 ## Important Notes
-- `EmployeeLayout` verifies that the current user has `isEmployee: true` and an active organization association before granting access to employee workspace routes.
-- Layouts are responsive and collapse sidebars into mobile drawers on viewports below `1024px`.
+
+- Layouts do not perform data fetching — they are pure structural components.
+- The `Sidebar` component (`components/navigation/Sidebar.jsx`) renders different navigation links depending on the current portal context.
+- Layouts should not be rendered outside their `ProtectedRoute` wrapper.

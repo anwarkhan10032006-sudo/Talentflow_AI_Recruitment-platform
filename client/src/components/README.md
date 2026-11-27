@@ -1,15 +1,16 @@
 # components
 
 ## Purpose
-The `components` directory stores modular, reusable React UI components utilized across all portals and layouts. It enforces visual consistency and DRY design principles.
+The `components` directory houses Talentflow's route-guard component, reusable design-system UI primitives, and navigation showcase components.
 
 ## Contents
-- `navigation/`: Layout-level navigation elements including sidebar drawers, top headers, breadcrumb banners, and footers.
-- `ui/`: Design-system atomic widgets such as buttons, cards, status badges, modal dialogs, data tables, file upload zones, and notification toasts.
+- `ProtectedRoute.jsx`: Authentication and role-authorization route guard reading session state from `AuthContext`.
+- `ui/`: 13 reusable atomic UI primitives (`Badge`, `Button`, `Card`, `EmptyState`, `FileUpload`, `Input`, `Modal`, `ProgressBar`, `Select`, `StatCard`, `Table`, `Tabs`, `Toast`).
+- `navigation/`: Styleguide navigation widgets (`Navbar`, `Sidebar`, `DashboardHeader`, `Footer`) used by `/design-system`.
 
 ## How It Works
-Components are imported directly by page views and layout wrappers. Navigation components read route state from React Router and user status from `AuthContext` to render dynamic action buttons, notifications, and portal-switching menus. UI primitives provide uniform styling, responsive breakpoints, and accessibility attributes.
+`ProtectedRoute.jsx` checks `isAuthenticated`, `loading`, and `allowedRoles` against `userRoles`, redirecting unauthenticated users to `/login` or mismatched roles to their active portal index. Presentational components in `ui/` accept props and callbacks to maintain consistent Talentflow visual tokens across pages.
 
 ## Important Notes
-- Components remain stateless whenever possible, taking input data and action handlers via React props.
-- No dummy fallback data is hardcoded inside components; empty states use the dedicated `EmptyState.jsx` component.
+- Active portal navigation rails, role switchers, and topbars are implemented directly inside `client/src/layouts/` (`CandidateLayout`, `RecruiterLayout`, `EmployeeLayout`), whereas `navigation/` components are rendered by `DesignSystemShowcase.jsx`.
+- `Toast.jsx` also exports `ToastProvider` and `useToast()` for application-wide notification banners.

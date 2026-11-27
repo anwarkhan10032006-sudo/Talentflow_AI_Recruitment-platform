@@ -1,25 +1,25 @@
 # controllers
 
 ## Purpose
-The `controllers` directory encapsulates backend business logic, request validation, database CRUD interactions, and API response formatting across all Talentflow workflows.
+The `controllers` directory implements Talentflow's REST API request handling, validation, database persistence, AI service orchestration, and Socket.IO event dispatching across all 17 controller modules.
 
 ## Contents
-- `authController.js`: Registration, login, session validation (`/me`), password hashing, and role switching.
-- `jobController.js` & `savedJobController.js`: Candidate job search, filter queries, and job bookmarking.
-- `applicationController.js`: Candidate application submission, interview tracking, and offer acceptance/negotiation.
-- `resumeController.js`: Resume uploads, document parsing, AI skill extraction, and ATS scoring.
-- `candidateOverviewController.js`: Aggregated candidate dashboard statistics and timeline updates.
-- `recruiterController.js`, `recruiterJobController.js`, `recruiterCandidateController.js`, `recruiterInterviewController.js`, `recruiterReportController.js`: Recruiter operations including pipeline transitions, applicant notes, interview rounds, offer creation, employee conversion, offboarding, and analytics.
-- `organizationController.js`: Company registration, profile updates, and colleague listings.
-- `employeeOverviewController.js`: Employee portal statistics, goal summaries, and organization affiliations.
-- `employeeDevelopmentController.js`: Personal goals, milestones, skill radar evaluation, and personal projects.
-- `employeeLearningController.js`: Curated learning tracks, interactive quizzes, assignments, and AI tutor assistance.
-- `employeeWorkspaceController.js`: Team creation, colleague invitations, team projects, task boards, comments, and file attachments.
-- `messageController.js`: Direct messaging and interview communication.
+- `authController.js`: Multi-role user registration, login, `POST /api/auth/logout`, session profile lookup (`/me`), profile updates (including sync across `candidateProfile`/`employeeProfile`), and role switching (`/switch-role`).
+- `candidateOverviewController.js`: Candidate Overview dashboard aggregation (`getCandidateOverview`), Candidate Profile CRUD (`getCandidateProfile`, `updateCandidateProfile`), and photo upload/deletion.
+- `jobController.js` & `savedJobController.js`: Job search/filtering with optional match enrichment, single-job lookup, eligibility evaluation, and saved-job bookmark management (`all`, `eligible`, `high_match`, `closing_soon`, `applied`, `closed`).
+- `applicationController.js`: Candidate job application creation with frozen `resumeSubmitted` snapshots, pipeline retrieval, submitted resume preview/download, withdrawal, interview confirmation/rescheduling, and exclusive offer acceptance/decline/negotiation.
+- `resumeController.js`: Resume PDF/DOCX/TXT upload processing via `resumeExtractor` + `geminiResumeService` (with heuristic fallback), active/version queries, preview/download streaming, activation, safe deletion, 7-criteria ATS match, recommendations, and skill-gap roadmaps.
+- `messageController.js`: Application-scoped real-time messaging (`Socket.IO`), unread counts, read markers, and document submission requests.
+- `recruiterController.js`, `recruiterJobController.js`, `recruiterCandidateController.js`, `recruiterInterviewController.js`, `recruiterReportController.js`: Recruiter dashboard KPIs and profile/photo management, job requisition CRUD/status transitions, candidate directory/comparison/bulk stage updates/notes/resume streaming/rejection resources/offer extension/employee conversion & offboarding, multi-round interviews/reschedule review/scorecards, and pipeline analytics + CSV exports.
+- `organizationController.js`: Organization profile CRUD, verified employee directory, token-based employee invitations & revocation, candidate-to-employee conversion, and team management.
+- `employeeOverviewController.js`: Employee profile metadata, 10-point skill radar across 4 evidence tiers, milestones, deliverables, and activity stream.
+- `employeeDevelopmentController.js`: Development goals CRUD, personal projects CRUD, dynamic skill gap matrix, development history, and AI Career Assistant (`gemini-2.5-flash` with deterministic markdown fallback).
+- `employeeLearningController.js`: Curated 7-resource learning catalog (`CURATED_RESOURCES`), enrollment, progress logging, fixed 3-question skill assessment scoring, and AI Learning Tutor.
+- `employeeWorkspaceController.js`: Intra-organization teams, member invitations, team projects, Kanban tasks (status transitions, work submissions, reviews, comments), attachment uploads/downloads, team chat, and AI Project Architect.
 
 ## How It Works
-Route definitions forward incoming HTTP requests to controller functions. Controllers extract validated inputs from `req.body`, `req.params`, and `req.user` (injected by authentication middleware). Controllers interact with Mongoose models and specialized services, returning standard JSON payloads (`{ success: true, data: ... }`).
+Express routes forward authenticated and role-authorized requests to controller handlers, which operate directly on Mongoose models and domain services (`geminiResumeService`, `matchingEngine`, `resumeExtractor`, `urlValidator`) and emit real-time Socket.IO events via `req.app.get('io')`.
 
 ## Important Notes
-- Controllers enforce strict multi-tenant authorization (e.g. employees cannot access teams from external organizations; recruiters cannot access another company's candidates).
-- Controllers return clean HTTP status codes (200 OK, 201 Created, 400 Bad Request, 403 Forbidden, 404 Not Found, 500 Server Error).
+- Controllers enforce ownership and tenant isolation on applications, resumes, recruiter requisitions, and organization workspaces.
+- Submitted resumes stored in `Application.resumeSubmitted` are preserved independently of later resume version changes or deletions.

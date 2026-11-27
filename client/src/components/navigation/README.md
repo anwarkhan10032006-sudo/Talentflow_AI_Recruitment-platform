@@ -1,17 +1,17 @@
 # navigation
 
 ## Purpose
-The `navigation` directory contains top-level structural components responsible for application-wide orientation, route switching, user session display, and workspace navigation.
+The `navigation` directory contains top-level navigation and chrome components built for the Talentflow design system reference showcase.
 
 ## Contents
-- `Navbar.jsx`: Top navigation header displaying the Talentflow brand mark, active section breadcrumbs, role indicators, and profile menu shortcuts.
-- `Sidebar.jsx`: Collapsible primary navigation rail showing workspace routes, active stage counters, unread notification badges, and portal switcher links.
-- `DashboardHeader.jsx`: Compact header bar rendering page titles, contextual subtitle descriptions, quick action triggers, and active user avatars.
-- `Footer.jsx`: Bottom branding and copyright footer with system versioning indicators.
+- `Navbar.jsx`: Sticky top bar with Talentflow brand logo, showcase navigation links (`/design-system`, `/candidate-info`, `/recruiter-info`, `/employee-info`), theme toggle button, and mobile drawer.
+- `Sidebar.jsx`: Role-configurable preview sidebar (`role = 'candidate' | 'recruiter' | 'employee'`) displaying sample portal navigation items and a `/design-system` link.
+- `DashboardHeader.jsx`: Top workspace header bar displaying breadcrumbs, page title, search input callback, theme toggle, notification popover, and profile menu preview.
+- `Footer.jsx`: Bottom branding footer with copyright notice and anchor links (`#privacy`, `#terms`, `#security`).
 
 ## How It Works
-`Sidebar.jsx` and `DashboardHeader.jsx` are embedded in the portal layout wrappers (`CandidateLayout`, `RecruiterLayout`, and `EmployeeLayout`). They receive navigation items tailored to the user's current role and render active states using React Router's `NavLink`. The sidebar also provides a seamless switch toggle between Candidate and Employee workspaces for dual-role users.
+`DesignSystemShowcase.jsx` (`/design-system`) imports all four components (`Navbar`, `Sidebar`, `DashboardHeader`, `Footer`) to demonstrate Talentflow's light/dark navigation chrome interactively. `Navbar` and `DashboardHeader` hook into `ThemeContext` via `useTheme()`.
 
 ## Important Notes
-- Navigation items dynamically hide restricted routes if an employee has been offboarded or lacks an active organization link.
-- Logout actions call `logout()` from `AuthContext`, invalidating JWT state and redirecting to `/login`.
+- The live application portals (`CandidateLayout`, `RecruiterLayout`, and `EmployeeLayout`) render their own portal-specific sidebars, unread message counters, and role-switching dropdowns directly inside `client/src/layouts/` rather than importing `navigation/Sidebar.jsx` or `navigation/DashboardHeader.jsx`.
+- `DashboardHeader.jsx` and `Sidebar.jsx` contain sample showcase labels/entries strictly for visual previewing on `/design-system`.

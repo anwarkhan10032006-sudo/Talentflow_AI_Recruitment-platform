@@ -1,223 +1,675 @@
 # TALENTFLOW
 **Connecting Talent. Creating Opportunities. Building Futures.**
 
-Talentflow is an enterprise-grade, full-stack, AI-powered talent acquisition, career development, and employee collaboration platform. It bridges the entire employment lifecycle—from candidate job discovery and AI-assisted ATS resume screening, to recruiter pipeline management and offer negotiation, through to employee career development, learning tracks, and cross-functional team project workspaces.
+> An enterprise-grade, full-stack, AI-powered talent acquisition, career development, and employee collaboration platform — built with React 18, Node.js, Express, MongoDB, and Google Gemini AI.
 
 ---
 
-## 🌟 Ecosystem Overview
+## Table of Contents
 
-Talentflow connects three core stakeholder portals under a unified architecture and single user identity:
-
-1. **Candidate Portal (`/candidate/*`):**
-   - Intelligent job discovery with multi-parameter filtering (type, department, salary, experience, remote).
-   - Real-time ATS match scoring and skill gap analysis against job requisitions.
-   - Stage-by-stage recruitment tracking (`Applied` → `Shortlisted` → `Screening` → `Interview` → `Offer` → `Accepted`).
-   - AI-powered resume parsing (PDF/DOCX), automatic skill classification, and multi-version document management.
-   - Comprehensive profile management with verified credentials, skills, portfolio links, and completion tracking.
-
-2. **Recruiter Console (`/recruiter/*`):**
-   - Executive recruitment dashboard with live pipeline metrics, interview schedules, and applicant volumes.
-   - Requisition lifecycle management (drafting, publishing, editing, archiving job posts).
-   - Candidate Directory with 7-criteria ATS filters, resume previews, and AI semantic scores.
-   - Deep Applicant Dossier (`CandidateDetailPage.jsx`) with 6-step recruitment pipeline stepper, interview logs, formal offer extension, candidate rejection, and one-click employee conversion or offboarding.
-   - Multi-round interview coordination with video conference links and candidate rescheduling requests.
-   - Real-time recruitment reports and hiring throughput analytics.
-
-3. **Employee Hub & Collaboration Workspace (`/employee/*`):**
-   - **Personal Career Development:** Dynamic Skill Radar with 4-tier evidence categorization, milestone-driven career goals, personal projects, and AI Career Assistant.
-   - **Learning Hub:** Curated technical courses, skill assessments, interactive quizzes, assignments, and integrated AI Learning Assistant.
-   - **Collaborative Project Workspace:** Organization-restricted colleague discovery, team creation, team project management, Kanban task boards, file attachments, and real-time team chat.
-   - **Dual-Role Mobility:** Seamless in-app workspace switching for hired candidates transitioning into active employees.
-
----
-
-## 🛠️ Technology Stack
-
-- **Frontend:** React 18, Vite, JavaScript (ES6+), Tailwind CSS, React Router v6, Lucide React, Recharts, Axios, Socket.IO Client.
-- **Backend:** Node.js, Express.js (Modular REST API architecture).
-- **Real-Time Layer:** Socket.IO (instant team chat, pipeline updates, and in-app notifications).
-- **Database:** MongoDB & Mongoose (with embedded in-memory fallback for zero-configuration development).
-- **Authentication:** JWT (JSON Web Tokens) with Bearer interceptors & bcrypt (12 salt rounds).
-- **AI & Document Processing:** Google Gemini API integration, local heuristic semantic classifiers, `pdf-parse`, `mammoth` (DOCX), and Tesseract OCR.
-- **File Management:** Multer with strict MIME validation, unique hashing, and secure access boundaries.
+1. [Project Title](#1-project-title)
+2. [Project Overview](#2-project-overview)
+3. [Problem Statement](#3-problem-statement)
+4. [Project Objectives](#4-project-objectives)
+5. [Key Features](#5-key-features)
+6. [Platform Ecosystem](#6-platform-ecosystem)
+7. [Candidate Portal](#7-candidate-portal)
+8. [Recruiter Portal](#8-recruiter-portal)
+9. [Employee Portal](#9-employee-portal)
+10. [User Workflows](#10-user-workflows)
+11. [Technology Stack](#11-technology-stack)
+12. [System Architecture](#12-system-architecture)
+13. [Frontend Architecture](#13-frontend-architecture)
+14. [Backend Architecture](#14-backend-architecture)
+15. [Database Architecture](#15-database-architecture)
+16. [AI Integration](#16-ai-integration)
+17. [Real-Time Communication](#17-real-time-communication)
+18. [Project Directory Structure](#18-project-directory-structure)
+19. [Installation](#19-installation)
+20. [Prerequisites](#20-prerequisites)
+21. [Environment Configuration](#21-environment-configuration)
+22. [Database Setup](#22-database-setup)
+23. [Running Locally](#23-running-locally)
+24. [Production Build](#24-production-build)
+25. [Deployment Guide](#25-deployment-guide)
+26. [API Overview](#26-api-overview)
+27. [Authentication and Authorization](#27-authentication-and-authorization)
+28. [Testing](#28-testing)
+29. [Security](#29-security)
+30. [Troubleshooting](#30-troubleshooting)
+31. [Future Scope](#31-future-scope)
+32. [License and Project Information](#32-license-and-project-information)
 
 ---
 
-## 📁 Clean Project Directory Structure
+## 1. Project Title
+
+# TALENTFLOW
+**Connecting Talent. Creating Opportunities. Building Futures.**
+
+Talentflow is an AI-driven, end-to-end recruitment and workforce development ecosystem. It bridges every stage of the employment lifecycle: candidate discovery, AI-assisted resume screening, multi-round interview coordination, formal offer negotiation, employee skill tracking, and collaborative project workspaces.
+
+---
+
+## 2. Project Overview
+
+Talentflow is an enterprise-grade web application built to connect candidates, recruiters, and corporate employees under a **unified single user identity**.
+
+Rather than treating hiring, onboarding, and internal mobility as separate systems, Talentflow integrates them into a seamless platform:
+- **Candidates** discover jobs, analyze resumes with Google Gemini AI, inspect 7-criteria ATS fit scores, track multi-stage applications, and consult AI career guides.
+- **Recruiters** publish requisitions, evaluate candidate dossiers, conduct multi-round interviews with scorecards, negotiate offers, and transition accepted candidates into active corporate employees with a single click.
+- **Employees** monitor skills across 4 verification tiers on a dynamic radar chart, set milestone-driven goals, complete curated technical courses with interactive quizzes, and collaborate in organization-scoped workspaces featuring Kanban boards, task deliverables, and real-time team chat.
+
+---
+
+## 3. Problem Statement
+
+Traditional talent platforms are severely fragmented:
+1. **Isolated Tooling:** Job boards, applicant tracking systems, corporate HR portals, and project management tools operate in separate silos, requiring redundant accounts and manual data re-entry.
+2. **Opaque Resume Screening:** Candidates receive generic rejections with zero insight into why their resume was rejected or how to close their skill gaps.
+3. **Disjointed Onboarding:** When a candidate accepts an offer, their profile data and resume history are typically lost across disparate internal systems.
+4. **Stagnant Career Growth:** Employees lack structured, evidence-backed skill development and direct pathways from individual learning to cross-functional team collaboration.
+
+Talentflow solves these challenges by combining recruitment pipelines and workforce career development into a single continuous lifecycle.
+
+---
+
+## 4. Project Objectives
+
+- **Unified Stakeholder Identity:** Enable a single authenticated user record to hold `candidate`, `recruiter`, and `employee` roles simultaneously with seamless in-app role switching.
+- **Transparent ATS Scoring:** Provide verifiable, 7-criteria weighted ATS evaluation across skills, education, projects, experience, eligibility, certifications, and additional competencies.
+- **Actionable Career Guidance:** Deliver AI-powered resume parsing, skill gap analysis, and verified learning recommendations to empower candidate growth.
+- **Complete Requisition & Dossier Control:** Provide recruiters with candidate dossiers, interview schedules, offer negotiation tools, and one-click employee conversion.
+- **100% Data Continuity:** Guarantee that an accepted candidate's profile, resume history, and application records are fully preserved upon transition to employee status.
+- **Collaborative Project Workspaces:** Provide active employees with organization-isolated workspaces, team formation, Kanban task boards, file attachments, and real-time WebSocket messaging.
+
+---
+
+## 5. Key Features
+
+| Capability | Description |
+|---|---|
+| **Multi-Role Single Identity** | One user account can hold `candidate`, `recruiter`, and `employee` roles with instant in-app switching. |
+| **7-Criteria ATS Engine** | Transparent weighted scoring: Technical Skills (35%), Education (15%), Projects (15%), Eligibility (15%), Experience (10%), Certifications (5%), Additional Skills (5%). |
+| **Dual-Mode AI Architecture** | Google Gemini API (`gemini-2.0-flash`) paired with a deterministic heuristic classifier (`semanticClassifier.js`) for zero-downtime offline execution. |
+| **Immutable Application Snapshots** | Submitted resumes and ATS evaluation scores are frozen in `Application.resumeSubmitted` upon submission, preserving historical integrity. |
+| **8-Stage Recruitment Pipeline** | Visual stepper tracking: `Applied` → `Shortlisted` → `Screening` → `Interview` → `Offer` → `Accepted` / `Declined` / `Rejected` / `Withdrawn` / `Offboarded`. |
+| **Real-Time Collaboration** | Socket.IO-powered bidirectional chat for candidate-recruiter messaging and employee team workspace channels. |
+| **Candidate-to-Employee Conversion** | One-click promotion grants employee access while preserving candidate history; clean offboarding revokes access without data loss. |
+| **Curated Learning Hub** | Role-aware technical courses, authoritative documentation links, interactive skill quizzes, and an AI Learning Tutor. |
+| **Kanban Project Workspace** | Team formation, project task management across 5 workflow columns, deliverable attachments, and peer reviews. |
+
+---
+
+## 6. Platform Ecosystem
+
+Talentflow brings three primary stakeholder portals together under a unified architecture:
 
 ```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                            TALENTFLOW ECOSYSTEM                             │
+├──────────────────────┬───────────────────────────────┬──────────────────────┤
+│   CANDIDATE PORTAL   │       RECRUITER CONSOLE       │    EMPLOYEE HUB      │
+│     (/candidate/*)   │        (/recruiter/*)         │    (/employee/*)     │
+├──────────────────────┼───────────────────────────────┼──────────────────────┤
+│ • Overview Dashboard │ • Executive Overview          │ • My Overview        │
+│ • Find Jobs & Search │ • Open Positions (Jobs CRUD)  │ • My Development     │
+│ • Applications Track │ • Job Management Workspace    │ • Learning Hub       │
+│ • Saved Jobs         │ • Candidates Directory        │ • My Workspace       │
+│ • Resume & Job Fit   │ • Candidate Dossier (5 Tabs)  │ • Profile & Resume   │
+│ • Candidate Profile  │ • Multi-Round Interviews      │ • Dynamic Skill      │
+│ • 7-Criteria ATS     │ • Organization Management     │   Radar Chart        │
+│ • AI Career Advice   │ • Reports & Analytics (CSV)   │ • Kanban & Team Chat │
+└──────────────────────┴───────────────────────────────┴──────────────────────┘
+```
+
+---
+
+## 7. Candidate Portal
+
+**Route Prefix:** `/candidate/*` | **Layout:** `CandidateLayout.jsx`
+
+- **Candidate Overview (`/candidate`):** KPI summary cards (applications, interviews, offers, profile completion), recent application statuses, and recommended jobs.
+- **Find Jobs (`/candidate/jobs`):** Job search with faceted filters (type, work mode, salary, experience, department), automated eligibility checks, and real-time ATS match scores.
+- **Applications (`/candidate/applications`):** Stage-by-stage application tracking with visual stepper, timeline history, interview details, and offer review/negotiation.
+- **Saved Jobs (`/candidate/saved`):** Bookmarking system for prospective opportunities with one-click application conversion.
+- **Resume & Job Fit (`/candidate/resume`):** Drag-and-drop resume upload (PDF/DOCX), AI extraction, 7-criteria ATS scoring against any active job, skill gap roadmaps, and multi-version document management.
+- **Candidate Profile (`/candidate/profile`):** Personal details, headline, bio, categorized skills with proficiency levels, academic history, validated social links (GitHub, LinkedIn, LeetCode, Portfolio), and circular photo upload.
+
+*Documentation:* [`client/src/pages/candidate/README.md`](client/src/pages/candidate/README.md)
+
+---
+
+## 8. Recruiter Portal
+
+**Route Prefix:** `/recruiter/*` | **Layout:** `RecruiterLayout.jsx`
+
+- **Recruiter Overview (`/recruiter`):** Executive KPI dashboard displaying open positions, total applicants, scheduled interviews, extended offers, and throughput metrics.
+- **Open Positions (`/recruiter/jobs`):** Requisition management interface to create, edit, publish, pause, or close job postings with custom eligibility rules.
+- **Job Management (`/recruiter/jobs/:id`):** Single-requisition workspace with applicant funnel and quick stage transitions.
+- **Candidates Directory (`/recruiter/candidates`):** Searchable organization candidate database with ATS score filtering, bulk stage transitions, and side-by-side candidate comparison.
+- **Candidate Dossier (`/recruiter/candidates/:applicationId`):** In-depth 5-tab applicant dossier featuring resume preview/download, 7-criteria breakdown, private recruiter notes, Socket.IO messaging, interview scheduling and scorecards, formal offer extension, rejection with learning resources, candidate-to-employee conversion, and one-click offboarding.
+- **Interviews (`/recruiter/interviews`):** Central interview calendar, round creation with video conference links, reschedule request reviews, and feedback scorecards.
+- **Organization (`/recruiter/organization`):** Company profile management, employee directory, token-based invitations, and department/team management.
+- **Reports & Analytics (`/recruiter/reports`):** Hiring funnel conversion metrics, ATS score distribution bar charts, and CSV report export.
+- **Recruiter Settings (`/recruiter/settings`):** Recruiter profile, credentials, and notification settings.
+
+*Documentation:* [`client/src/pages/recruiter/README.md`](client/src/pages/recruiter/README.md)
+
+---
+
+## 9. Employee Portal
+
+**Route Prefix:** `/employee/*` | **Layout:** `EmployeeLayout.jsx`
+
+- **My Overview (`/employee`):** Corporate profile summary, 10-point dynamic skill radar across 4 verification tiers (`Demonstrated`, `Applied`, `Learning`, `Target`), career milestones, and activity feed.
+- **My Development (`/employee/development`):** Career goals CRUD with granular sub-milestones, personal projects portfolio, dynamic skill matrix, development history log, and Gemini AI Career Assistant.
+- **Learning Hub (`/employee/learning`):** Curated technical course catalog, self-paced progress logging, interactive multiple-choice skill quizzes, and Gemini AI Learning Tutor.
+- **My Workspace (`/employee/workspace`):** Intra-organization team creation, colleague discovery, team invitations, collaborative projects, 5-column Kanban task boards, work deliverable submissions, peer reviews, file attachments, real-time team chat, and Gemini AI Project Architect.
+- **Employee Profile & Resume:** Manages corporate designation, skills inventory, and resume version synchronization.
+
+*Documentation:* [`client/src/pages/employee/README.md`](client/src/pages/employee/README.md)
+
+---
+
+## 10. User Workflows
+
+### Candidate Journey
+```mermaid
+flowchart LR
+    A["Register Account"] --> B["Unified Login"]
+    B --> C["Complete Profile"]
+    C --> D["Upload Resume"]
+    D --> E["AI Parsing & Skill Taxonomies"]
+    E --> F["Browse Jobs with ATS Scores"]
+    F --> G["Apply to Job"]
+    G --> H["Track Pipeline Stages"]
+    H --> I["Interview Round"]
+    I --> J["Receive Formal Offer"]
+    J --> K["Accept Offer"]
+    K --> L["Convert to Employee"]
+```
+
+### Recruiter Journey
+```mermaid
+flowchart LR
+    A["Register Recruiter"] --> B["Auto-Provision Org"]
+    B --> C["Create Job Requisition"]
+    C --> D["Publish Job"]
+    D --> E["Review ATS-Ranked Applicants"]
+    E --> F["Shortlist Candidates"]
+    F --> G["Schedule Interviews"]
+    G --> H["Submit Scorecard"]
+    H --> I["Extend Formal Offer"]
+    I --> J["Candidate Accepts"]
+    J --> K["Activate as Employee"]
+```
+
+### Employee Journey
+```mermaid
+flowchart LR
+    A["Candidate Hired"] --> B["Employee Role Activated"]
+    B --> C["Access Employee Portal"]
+    C --> D["Skill Radar Visualization"]
+    D --> E["Set Career Goals"]
+    E --> F["Complete Learning Courses"]
+    F --> G["Form or Join Team"]
+    G --> H["Create Team Project"]
+    H --> I["Kanban Task Execution"]
+    I --> J["Real-Time Team Chat"]
+```
+
+---
+
+## 11. Technology Stack
+
+### Frontend
+- **React 18.3.1:** Component-based UI framework
+- **Vite 5.4.11:** Development server and production bundler
+- **React Router 6.28.1:** Declarative routing and role-based guards
+- **Tailwind CSS 3.4.17:** Responsive styling with custom design tokens
+- **Axios 1.7.9:** HTTP client with Bearer interceptors and environment baseURL
+- **Socket.IO Client 4.8.1:** Real-time WebSocket communication
+- **Lucide React 0.473.0:** Icon set
+- **Recharts 2.15.0:** Data visualizers (radar chart, bar charts)
+- **Framer Motion 11.18.2:** UI animations and modals
+
+### Backend
+- **Node.js ≥ 18:** JavaScript runtime
+- **Express.js 4.21.2:** REST API framework
+- **Socket.IO 4.8.1:** WebSocket event server
+- **Mongoose 8.9.5:** MongoDB object modeling
+- **bcryptjs 2.4.3:** Password hashing (12 salt rounds)
+- **jsonwebtoken 9.0.2:** Stateless JWT authentication
+- **Multer 1.4.5-lts.1:** File upload handling
+- **pdf-parse 1.1.1 & mammoth 1.8.0:** PDF and DOCX text extraction
+- **tesseract.js 7.0.0:** OCR fallback for scanned resumes
+- **cors 2.8.5 & dotenv 16.4.7:** Cross-origin handling and environment configuration
+
+### Database & AI
+- **MongoDB 6.0+:** Document database (local storage in `server/mongo-data` or MongoDB Atlas)
+- **Google Gemini API:** `gemini-2.0-flash` for resume extraction and chat assistants
+- **Semantic Classifier:** Deterministic regex-based classification fallback (`semanticClassifier.js`)
+
+---
+
+## 12. System Architecture
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                            REACT 18 FRONTEND SPA                            │
+│           Candidate Portal  │  Recruiter Console  │  Employee Hub           │
+│                   Vite Dev Server (Port 5173) / dist/                       │
+└──────────────────────┬───────────────────────────────┬──────────────────────┘
+                       │ Axios HTTP REST               │ WebSocket (Socket.IO)
+                       ▼                               ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          EXPRESS.JS BACKEND (Port 5000)                     │
+│  ┌───────────────────────────────────────────────────────────────────────┐  │
+│  │ Middlewares: Multi-origin CORS, express.json, /uploads static, protect│  │
+│  └───────────────────────────────────────────────────────────────────────┘  │
+│  ┌─────────────────────────┐  ┌────────────────────────┐  ┌──────────────┐  │
+│  │ 12 Route Modules        │  │ 17 REST Controllers    │  │ Sockets Hub  │  │
+│  │ /api/auth, /api/jobs... │  │ Business Logic, Data   │  │ App & Team   │  │
+│  │                         │  │ Validation, Responses  │  │ Rooms        │  │
+│  └─────────────────────────┘  └────────────────────────┘  └──────────────┘  │
+│  ┌───────────────────────────────────────────────────────────────────────┐  │
+│  │ Domain Services: Gemini AI, 7-Criteria Matching Engine, Notifications │  │
+│  └───────────────────────────────────────────────────────────────────────┘  │
+└──────────────────────┬───────────────────────────────┬──────────────────────┘
+                       │ Mongoose ODM                  │ REST / HTTPS
+                       ▼                               ▼
+        ┌─────────────────────────────┐        ┌──────────────────────────────┐
+        │       MONGODB DATABASE      │        │      GOOGLE GEMINI API       │
+        │     18 Collection Schemas   │        │     gemini-2.0-flash Model   │
+        └─────────────────────────────┘        └──────────────────────────────┘
+```
+
+*Detailed Architecture Reference:* [`docs/architecture/README.md`](docs/architecture/README.md)
+
+---
+
+## 13. Frontend Architecture
+
+- **SPA Router:** `client/src/App.jsx` registers public routes (`/login`, `/register`, `/design-system`) and protected portal routes (`/candidate/*`, `/recruiter/*`, `/employee/*`).
+- **Route Guarding:** `ProtectedRoute.jsx` checks the user's `roles` array from `AuthContext`, redirecting unauthenticated or unauthorized users.
+- **Centralized API Client:** `client/src/services/api.js` provides an Axios instance using `import.meta.env.VITE_API_URL || '/api'`, with Bearer interceptors and automatic 401 redirect handling.
+- **UI Primitives:** 13 reusable UI elements in `client/src/components/ui/` (`Badge`, `Button`, `Card`, `Modal`, `Table`, `Tabs`, `Toast`, etc.).
+
+---
+
+## 14. Backend Architecture
+
+- **Entry & Assembly:** `server/server.js` delegates directly to `server/app.js`.
+- **Modular Sockets:** Real-time event handling is isolated in `server/sockets/index.js`, managing application chat and authenticated team channels.
+- **Middleware Chain:** `protect()` verifies the JWT signature and loads the active user; `authorize()`, `requireRecruiter()`, and `requireEmployee()` enforce permissions.
+- **Controller Layer:** 17 controller modules handle HTTP requests, input validation, and database operations.
+
+---
+
+## 15. Database Architecture
+
+Talentflow defines 18 Mongoose models:
+
+| Model | Collection | Primary Responsibility | Key Relationships |
+|---|---|---|---|
+| `User` | `users` | Unified account identity, credentials, and role profiles. | References `Organization`. Embeds `candidateProfile`, `recruiterProfile`, `employeeProfile`. |
+| `Organization` | `organizations` | Corporate employer entity and settings. | Referenced by `User`, `Job`, `Team`, `TeamProject`. |
+| `Job` | `jobs` | Job requisitions, required skills, eligibility rules, and salary. | References `User` (recruiter), `Organization`. |
+| `Application` | `applications` | Candidate job submissions, frozen resume snapshots, and pipeline history. | References `Job`, `User` (candidate), `User` (recruiter). Embeds `offer`, `interview`. |
+| `Resume` | `resumes` | Versioned uploaded resumes with extracted skills and AI analysis. | References `User`. |
+| `SavedJob` | `savedjobs` | Candidate-bookmarked job opportunities. | References `User`, `Job`. Compound unique index on `(user, job)`. |
+| `Interview` | `interviews` | Scheduled multi-round interview records and scorecards. | References `Application`, `Job`, `User` (candidate), `User` (recruiter), `Organization`. |
+| `Message` | `messages` | Application-scoped recruiter-candidate communication. | References `Application`, `User` (sender), `User` (recipient). |
+| `Notification` | `notifications` | In-app user notification records. | References `User` (recipient). |
+| `EmployeeInvitation` | `employeeinvitations` | Recruiter-issued email invitations to join an organization. | References `Organization`. |
+| `Team` | `teams` | Intra-organization collaborative employee teams. | References `Organization`, `User` (leader), `User` (members). |
+| `TeamInvitation` | `teaminvitations` | Team membership invitations. | References `Team`, `Organization`, `User` (inviter), `User` (invitee). |
+| `TeamProject` | `teamprojects` | Collaborative initiatives established under a team. | References `Team`, `Organization`, `User` (createdBy). |
+| `ProjectTask` | `projecttasks` | Kanban tasks, workflow states, file attachments, and peer reviews. | References `TeamProject`, `Team`, `User` (assignee), `User` (createdBy). |
+| `TeamMessage` | `teammessages` | Real-time workspace chat messages. | References `Team`, `TeamProject` (optional), `User` (sender). |
+| `DevelopmentGoal` | `developmentgoals` | Employee career goals and milestone completion tracking. | References `User`, `Organization`. |
+| `PersonalProject` | `personalprojects` | Self-directed personal side-projects. | References `User`, `Organization`. |
+| `LearningProgress` | `learningprogresses` | Course enrollments, logged hours, and assessment results. | References `User`, `Organization`. |
+
+---
+
+## 16. AI Integration
+
+- **Dual-Mode Processing:** When `GEMINI_API_KEY` is present, the server routes extracted text and user prompts to the Gemini REST API (`gemini-2.0-flash`). If absent or offline, `semanticClassifier.js` activates local heuristic parsing.
+- **Resume Information Extraction:** Parses technical skills, education, GPA, years of experience, and certifications.
+- **7-Criteria ATS Matching:** Transparent weighted scoring model evaluating technical skills, education, projects, eligibility, experience, certifications, and additional skills.
+- **Skill Gap Roadmaps:** Maps missing qualifications to verified documentation URLs (MDN, Node.js, Python, Docker, etc.).
+- **Conversational Assistants:** AI Career Assistant, AI Learning Tutor, and AI Project Architect.
+
+---
+
+## 17. Real-Time Communication
+
+Socket.IO binds directly to the HTTP server in `server/app.js`:
+- **Application Chat (`applicationId`):** Direct communication between candidate and recruiter.
+- **Push Notifications (`userId`):** Instant notifications for interview updates and offer decisions.
+- **Team Collaboration (`team_<teamId>`):** Real-time team channels with server-side authorization verifying membership before admission.
+
+---
+
+## 18. Project Directory Structure
+
+```text
 Talentflow_AI_Recruitment-platform/
-├── client/                               # Frontend Single Page Application (React 18 + Vite)
-│   ├── dist/                             # Compiled production bundle (npm run build)
+│
+├── client/                               # React 18 + Vite Frontend SPA
+│   ├── public/                           # Static assets
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── navigation/               # DashboardHeader, Navbar, Sidebar, Footer
-│   │   │   └── ui/                       # Reusable UI primitives (Badge, Button, Card, Modal, Table, etc.)
-│   │   ├── context/                      # Global state providers (AuthContext, ThemeContext)
-│   │   ├── layouts/                      # Layout wrappers (AuthLayout, CandidateLayout, RecruiterLayout, EmployeeLayout)
+│   │   │   ├── navigation/               # DashboardHeader, Sidebar, Navbar, Footer
+│   │   │   ├── ui/                       # 13 Reusable UI primitives
+│   │   │   └── ProtectedRoute.jsx        # Role-based route guard
+│   │   ├── context/
+│   │   │   ├── AuthContext.jsx           # Global authentication and session state
+│   │   │   └── ThemeContext.jsx          # Light/dark theme state
+│   │   ├── layouts/
+│   │   │   ├── AuthLayout.jsx            # Unauthenticated auth wrapper
+│   │   │   ├── CandidateLayout.jsx       # Candidate portal layout shell
+│   │   │   ├── RecruiterLayout.jsx       # Recruiter console layout shell
+│   │   │   └── EmployeeLayout.jsx        # Employee hub layout shell
 │   │   ├── pages/
-│   │   │   ├── auth/                     # LoginPage, RegisterPage
-│   │   │   ├── candidate/                # ApplicationsPage, CandidateOverviewPage, CandidateProfilePage, FindJobsPage, ResumeJobFitPage, SavedJobsPage
-│   │   │   ├── recruiter/                # CandidateDetailPage, CandidatesPage, InterviewsPage, JobManagementPage, OpenPositionsPage, OrganizationPage, RecruiterOverviewPage, RecruiterSettingsPage, ReportsPage
-│   │   │   └── employee/                 # MyOverviewPage, MyDevelopmentPage, LearningHubPage, MyWorkspacePage, EmployeeProfilePage, EmployeeResumePage
-│   │   ├── services/                     # API clients (api.js, candidateService.js, recruiterService.js, employeeService.js)
-│   │   ├── App.jsx                       # Route tree, auth guards & direct /login bootstrap
-│   │   ├── index.css                     # Tailwind design tokens & base styling
-│   │   └── main.jsx                      # React DOM application mount
-│   ├── index.html                        # Single-page HTML document
-│   ├── package.json                      # Client dependencies & build scripts
-│   ├── tailwind.config.js                # Custom Tailwind theme tokens
-│   ├── vite.config.js                    # Vite bundler & reverse proxy configuration
-│   └── README.md                         # Detailed client documentation
+│   │   │   ├── auth/                     # LoginPage.jsx, RegisterPage.jsx
+│   │   │   ├── candidate/                # 6 Candidate portal views
+│   │   │   ├── recruiter/                # 9 Recruiter console views
+│   │   │   ├── employee/                 # 6 Employee hub views
+│   │   │   └── DesignSystemShowcase.jsx  # Design system preview (/design-system)
+│   │   ├── services/
+│   │   │   ├── api.js                    # Base Axios client with environment URL
+│   │   │   ├── candidateService.js       # Candidate API helpers
+│   │   │   ├── recruiterService.js       # Recruiter API helpers
+│   │   │   └── employeeService.js        # Employee API helpers
+│   │   ├── App.jsx                       # Route tree and layout declarations
+│   │   ├── index.css                     # Tailwind CSS tokens
+│   │   └── main.jsx                      # React DOM mount point
+│   ├── .env.example                      # Client environment variable template
+│   ├── index.html                        # SPA HTML template
+│   ├── package.json                      # Client package configuration
+│   ├── vite.config.js                    # Vite bundler and reverse proxy
+│   └── README.md
 │
-├── server/                               # Backend REST API Server (Node.js + Express)
-│   ├── backup/                           # Bit-for-bit JSON database backups
-│   ├── config/                           # Database (db.js) and JWT (jwt.js) configurations
-│   ├── controllers/                      # Business logic controllers (auth, job, application, resume, recruiter, employee, etc.)
-│   ├── middleware/                       # JWT auth, role validation (requireEmployee), and Multer upload guards
-│   ├── models/                           # 18 Mongoose data models (User, Job, Application, Resume, Team, ProjectTask, etc.)
-│   ├── mongo-data/                       # Persistent local MongoDB database storage
-│   ├── routes/                           # Modular Express API routers mounted at /api/*
-│   ├── scripts/                          # Backup utilities, auth test suites, and audit runners
-│   ├── services/                         # Domain calculation services (AI, analytics, document, matching, notifications, resume)
-│   │   ├── ai/                           # Gemini API client & semantic classifier
-│   │   ├── analytics/                    # Platform metrics calculation
-│   │   ├── document/                     # PDF/DOCX text extraction
-│   │   ├── matching/                     # ATS 7-criteria weighted matching engine
-│   │   ├── notifications/                # Real-time event dispatches
-│   │   └── resume/                       # End-to-end resume ingestion pipeline
-│   ├── uploads/                          # Local storage for resumes, avatars, and project attachments
-│   ├── utils/                            # Shared helpers (seedData.js, urlValidator.js)
-│   ├── app.js                            # Express app assembly, middleware, and route registrations
-│   ├── server.js                         # HTTP server, Socket.IO binding & database connection
-│   ├── package.json                      # Server dependencies & operational scripts
-│   └── README.md                         # Detailed backend documentation
+├── server/                               # Node.js + Express Backend REST API
+│   ├── config/
+│   │   ├── db.js                         # MongoDB connection configuration
+│   │   └── jwt.js                        # JWT signing and verification
+│   ├── controllers/                      # 17 REST controllers
+│   ├── middleware/
+│   │   └── auth.js                       # protect, authorize, requireRecruiter, requireEmployee
+│   ├── models/                           # 18 Mongoose data schemas
+│   ├── routes/                           # 12 Express API router modules
+│   ├── services/                         # Domain calculation services (ai, matching, etc.)
+│   ├── sockets/                          # Modular Socket.IO event handlers
+│   │   ├── index.js
+│   │   └── README.md
+│   ├── utils/
+│   │   ├── seedData.js                   # Development database seeder (npm run seed)
+│   │   └── urlValidator.js              # URL sanitization and validation
+│   ├── uploads/                          # Local Multer file storage
+│   ├── scripts/                          # Automated verification suites and DB utilities
+│   ├── backup/                           # JSON snapshots of database collections
+│   ├── app.js                            # Express app, middleware, and route assembly
+│   ├── server.js                         # Application entry point
+│   ├── package.json                      # Server package configuration
+│   └── README.md
 │
-├── DEVELOPMENT_PROGRESS.md               # Continuous audit logs & milestone progress tracker
-├── PROJECT_SPECIFICATION.md              # Original platform technical specifications
-├── package.json                          # Root workspace configuration
+├── docs/                                 # Platform Technical Documentation
+│   ├── architecture/
+│   │   └── README.md                     # Comprehensive architecture specification
+│   ├── deployment/
+│   │   └── README.md                     # Production deployment and infrastructure guide
+│   ├── candidate.md                      # Detailed candidate specification
+│   └── README.md                         # Documentation index
+│
+├── start_all.ps1                         # One-click startup script (PowerShell)
+├── .env.example                          # Server environment variable template
+├── .gitignore                            # Git exclusion rules
+├── package.json                          # Workspace root configuration
+├── DEVELOPMENT_PROGRESS.md               # Milestone tracking log
+├── PROJECT_SPECIFICATION.md             # Original technical requirements
 └── README.md                             # Platform master documentation (this file)
 ```
 
 ---
 
-## 📚 Directory-Level Documentation Guide
+## 19. Installation
 
-Every functional directory across the platform contains a dedicated, standardized `README.md` file adhering to the 4-part structure (**Purpose**, **Contents**, **How It Works**, **Important Notes**):
-
-| Domain | Folder Path | Documentation Link |
-| :--- | :--- | :--- |
-| **Client Root** | `client/` | [client/README.md](file:///client/README.md) |
-| **Client Source** | `client/src/` | [client/src/README.md](file:///client/src/README.md) |
-| **UI Components** | `client/src/components/` | [components/README.md](file:///client/src/components/README.md) |
-| **Navigation** | `client/src/components/navigation/` | [navigation/README.md](file:///client/src/components/navigation/README.md) |
-| **Atomic UI Primitives** | `client/src/components/ui/` | [ui/README.md](file:///client/src/components/ui/README.md) |
-| **Global State Contexts** | `client/src/context/` | [context/README.md](file:///client/src/context/README.md) |
-| **Layout Shells** | `client/src/layouts/` | [layouts/README.md](file:///client/src/layouts/README.md) |
-| **All Page Views** | `client/src/pages/` | [pages/README.md](file:///client/src/pages/README.md) |
-| **Auth Pages** | `client/src/pages/auth/` | [pages/auth/README.md](file:///client/src/pages/auth/README.md) |
-| **Candidate Portal** | `client/src/pages/candidate/` | [pages/candidate/README.md](file:///client/src/pages/candidate/README.md) |
-| **Recruiter Console** | `client/src/pages/recruiter/` | [pages/recruiter/README.md](file:///client/src/pages/recruiter/README.md) |
-| **Employee Portal** | `client/src/pages/employee/` | [pages/employee/README.md](file:///client/src/pages/employee/README.md) |
-| **Client Transport API** | `client/src/services/` | [services/README.md](file:///client/src/services/README.md) |
-| **Server Root** | `server/` | [server/README.md](file:///server/README.md) |
-| **Server Configuration** | `server/config/` | [config/README.md](file:///server/config/README.md) |
-| **Backend Controllers** | `server/controllers/` | [controllers/README.md](file:///server/controllers/README.md) |
-| **Security Middleware** | `server/middleware/` | [middleware/README.md](file:///server/middleware/README.md) |
-| **Database Models** | `server/models/` | [models/README.md](file:///server/models/README.md) |
-| **API Routes** | `server/routes/` | [routes/README.md](file:///server/routes/README.md) |
-| **Domain Services** | `server/services/` | [services/README.md](file:///server/services/README.md) |
-| **AI Integration** | `server/services/ai/` | [services/ai/README.md](file:///server/services/ai/README.md) |
-| **Analytics Engine** | `server/services/analytics/` | [services/analytics/README.md](file:///server/services/analytics/README.md) |
-| **Document Processing** | `server/services/document/` | [services/document/README.md](file:///server/services/document/README.md) |
-| **Matching Engine** | `server/services/matching/` | [services/matching/README.md](file:///server/services/matching/README.md) |
-| **Real-Time Notifications** | `server/services/notifications/` | [services/notifications/README.md](file:///server/services/notifications/README.md) |
-| **Resume Pipeline** | `server/services/resume/` | [services/resume/README.md](file:///server/services/resume/README.md) |
-| **Server Utilities** | `server/utils/` | [utils/README.md](file:///server/utils/README.md) |
-| **Binary Uploads** | `server/uploads/` | [uploads/README.md](file:///server/uploads/README.md) |
-| **Maintenance Scripts** | `server/scripts/` | [scripts/README.md](file:///server/scripts/README.md) |
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js (v18 or newer recommended)
-- MongoDB instance (or local storage folder `server/mongo-data`)
-- npm or yarn
-
-### 1. Installation
-Install dependencies in both client and server packages:
 ```bash
-# Server dependencies
+# 1. Clone the repository
+git clone <repository-url>
+cd Talentflow_AI_Recruitment-platform
+
+# 2. Install backend dependencies
 cd server
 npm install
 
-# Client dependencies
+# 3. Install frontend dependencies
 cd ../client
 npm install
 ```
 
-### 2. Environment Configuration
-Configure `server/.env`:
+---
+
+## 20. Prerequisites
+
+- **Node.js:** v18.0.0 or higher (`node -v`)
+- **npm:** v9.0.0 or higher (`npm -v`)
+- **MongoDB:** Active MongoDB instance (local port 27017 or MongoDB Atlas URI)
+- **Google Gemini API Key:** Optional (local heuristic fallback activates if omitted)
+
+---
+
+## 21. Environment Configuration
+
+Copy the environment templates and configure your settings:
+
+### Backend Configuration (`server/.env`)
+```bash
+cp .env.example server/.env
+```
+Edit `server/.env`:
 ```env
 PORT=5000
-MONGODB_URI=mongodb://127.0.0.1:27017/talentflow
-JWT_SECRET=talentflow_super_secret_jwt_key_2024_secure
 NODE_ENV=development
-GEMINI_API_KEY=your_gemini_api_key_here
+CLIENT_URL=http://localhost:5173
+MONGODB_URI=mongodb://127.0.0.1:27017/talentflow
+JWT_SECRET=talentflow_super_secret_jwt_key_2026_unified_auth
+JWT_EXPIRES_IN=7d
+GEMINI_API_KEY=
 ```
 
-### 3. Running the Application
-Start the backend and frontend development servers:
-
+### Frontend Configuration (`client/.env`)
 ```bash
-# Terminal 1: Start Server (port 5000)
+cp client/.env.example client/.env
+```
+Edit `client/.env`:
+```env
+VITE_API_URL=/api
+VITE_SOCKET_URL=http://localhost:5000
+```
+
+---
+
+## 22. Database Setup
+
+1. **Local MongoDB:** Start your local MongoDB daemon:
+   ```bash
+   mongod --dbpath <path-to-data-directory>
+   ```
+2. **MongoDB Atlas (Production):** Provide your Atlas connection string in `server/.env`:
+   ```env
+   MONGODB_URI=mongodb+srv://<user>:<password>@cluster.mongodb.net/talentflow?retryWrites=true&w=majority
+   ```
+3. **Optional Database Seeding:** Seed initial sample job requisitions:
+   ```bash
+   cd server
+   npm run seed
+   ```
+
+---
+
+## 23. Running Locally
+
+### Option A: One-Click Startup (PowerShell)
+```powershell
+.\start_all.ps1
+```
+
+### Option B: Concurrent Startup (npm)
+```bash
+# From the project root
+npm run dev
+```
+
+### Option C: Two Separate Terminals
+
+**Terminal 1 — Backend (Port 5000):**
+```bash
 cd server
 npm run dev
+```
 
-# Terminal 2: Start Client (port 5173)
+**Terminal 2 — Frontend (Port 5173):**
+```bash
 cd client
 npm run dev
 ```
 
-### 4. Accessing the Application
-- Open your browser at `http://localhost:5173`.
-- The application automatically opens on `/login`.
-- Authenticate with your registered Candidate, Recruiter, or Employee account.
+Open **`http://localhost:5173`** in your browser. The application opens directly to `/login`.
 
-### 5. Running Automated Verifications
-Verify authentication, database integrity, and role permissions:
-```bash
-cd server
-npm test
-```
-*(Executes `server/scripts/test_auth_phase5.js` with 10 comprehensive assertion checks).*
+---
 
-### 6. Building for Production
+## 24. Production Build
+
 Compile the optimized client bundle:
 ```bash
+# From monorepo root
+npm run build
+
+# Or directly in client
 cd client
 npm run build
 ```
+The compiled static assets are generated in `client/dist/`. Preview locally with `npm run preview`.
 
 ---
 
-## 🔐 Multi-Role Unified Authentication & Candidate Transition
+## 25. Deployment Guide
 
-Talentflow eliminates duplicate accounts and credentials by binding roles to a single `User` record:
-- **Unified Identity:** A single email can hold multiple active roles (`roles: ['candidate', 'employee']`).
-- **Recruiter Registration:** Creating a Recruiter account automatically provisions and binds the user to an `Organization`.
-- **Candidate-to-Employee Transition:** When a candidate accepts an employment offer:
-  1. Recruiter reviews the accepted offer in `CandidateDetailPage.jsx`.
-  2. Recruiter clicks "Confirm & Activate as Employee".
-  3. The existing candidate `User` record is updated with `isEmployee: true`, linking them to the hiring organization.
-  4. Candidate profile, resume history, and applications are 100% preserved.
-  5. The user can switch to the Employee Portal immediately via the navigation sidebar toggle.
-- **Clean Offboarding:** If an employee is offboarded, their employee access is deactivated while their historical candidate account remains intact.
+See [`docs/deployment/README.md`](docs/deployment/README.md) for detailed instructions on:
+- Decoupled cloud hosting (Vercel frontend + Render/Railway/AWS backend).
+- MongoDB Atlas configuration.
+- Persistent upload volume setup (`server/uploads/`).
+- Multi-origin CORS and Socket.IO WebSocket configuration.
+- Health checks and load balancer probes (`GET /api/health`).
 
 ---
 
-## 📄 License
-Talentflow Platform © 2026. All rights reserved.
+## 26. API Overview
+
+All API endpoints are prefixed with `/api`. Protected routes require `Authorization: Bearer <token>`.
+
+| Route Group | Base Path | Key Capabilities |
+|---|---|---|
+| **Health** | `GET /api/health` | Service uptime and status checks. |
+| **Auth** | `/api/auth` | Register, login, `/me`, update profile, role switching (`/switch-role`). |
+| **Jobs** | `/api/jobs` | Public listings, search, filters, eligibility checks. |
+| **Applications** | `/api/applications` | Apply, `/my` applications, resume downloads, withdraw, offer responses. |
+| **Saved Jobs** | `/api/saved-jobs` | Bookmark, retrieve, and delete saved jobs. |
+| **Resumes** | `/api/resumes` | Upload, versioning, ATS match, skill gaps, recommendations. |
+| **Messages** | `/api/messages` | Application-level recruiter↔candidate chat. |
+| **Candidate** | `/api/candidate` | Overview statistics, profile details, avatar uploads. |
+| **Recruiter** | `/api/recruiter` | Candidate directory, dossiers, jobs CRUD, interviews, offers, conversion, offboarding, CSV reports. |
+| **Employee Overview** | `/api/employee/overview` | KPI dashboard and dynamic skill radar metrics. |
+| **Employee Development** | `/api/employee/development` | Career goals CRUD, milestones, personal projects, AI Career Assistant. |
+| **Employee Learning** | `/api/employee/learning` | Curated courses, progress tracking, skill quizzes, AI Learning Tutor. |
+| **Employee Workspace** | `/api/employee/workspace` | Teams, colleague discovery, projects, Kanban tasks, attachments, chat, AI Project Architect. |
+
+---
+
+## 27. Authentication and Authorization
+
+### Unified Identity & Role Model
+- Users register initially as a **Candidate** or a **Recruiter**.
+- When an accepted candidate is hired, the recruiter clicks **"Confirm & Activate as Employee"**.
+- The existing user document is updated: `roles` gains `'employee'`, `employeeProfile` is initialized with company metadata, and access to `/employee/*` is immediately activated.
+- Historical candidate profile data, applications, and uploaded resumes remain 100% intact.
+- Multi-role users switch active contexts via `PUT /api/auth/switch-role` without logging out.
+
+### Clean Offboarding
+- If an employee departs, the recruiter clicks **"Offboard"** on the candidate dossier.
+- The user's `employeeProfile.status` becomes `'Inactive'`.
+- Access to `/api/employee/*` is immediately revoked via `requireEmployee` middleware (`HTTP 403`).
+- The historical candidate account remains active for future opportunities.
+
+---
+
+## 28. Testing
+
+### Automated Authentication Test Suite
+```bash
+# From monorepo root
+npm test
+
+# Or from server
+cd server
+npm test
+```
+Executes `server/scripts/test_auth_phase5.js` with 10 comprehensive assertion checks covering registration, login, JWT validation, role switching, and session persistence.
+
+### Verification Scripts
+| Script | Command | Purpose |
+|---|---|---|
+| Recruiter Pipeline | `node server/scripts/verify_recruiter_complete.js` | Audits recruiter endpoints, candidate stages, and dossier updates. |
+| Employee Portal | `node server/scripts/test_part7_employee_portal.js` | Validates employee goals, learning progress, and workspace tasks. |
+| Document Extraction | `node server/scripts/run_document_pipeline_verification.js` | Tests PDF and DOCX extraction pipelines. |
+| Semantic Classifier | `node server/scripts/run_semantic_extraction_verification.js` | Tests skill classification and academic grade extraction accuracy. |
+
+---
+
+## 29. Security
+
+- **Password Hashing:** Passwords hashed with bcrypt (12 salt rounds) via Mongoose pre-save hooks. Passwords are never returned in queries (`select: false`).
+- **Stateless JWT Authorization:** Tokens signed with HMAC SHA-256 passed via `Authorization: Bearer <token>`.
+- **Role & Tenant Enforcement:** Every protected route passes through `protect` and role-specific guards (`authorize`, `requireRecruiter`, `requireEmployee`). Organization resources enforce tenant isolation.
+- **File Upload Safeguards:** Multer validates MIME types (PDF, DOCX, images) with strict 10 MB caps. Files are stored with sanitized, uniquely hashed names.
+- **WebSocket Room Security:** Socket handlers verify team membership against the database before granting admission to `team_<teamId>` rooms.
+- **CORS Protection:** Configured to whitelist authorized client origins (`CLIENT_URL`).
+
+---
+
+## 30. Troubleshooting
+
+| Issue | Cause | Solution |
+|---|---|---|
+| `connect ECONNREFUSED 127.0.0.1:27017` | MongoDB daemon is not running locally. | Start your MongoDB service (`mongod`) or configure `MONGODB_URI` in `server/.env`. |
+| `401 Unauthorized` on API requests | Expired or missing JWT token. | Log out and log back in to refresh your session. Ensure `JWT_SECRET` matches across restarts. |
+| `403 Forbidden` on Employee Portal | User lacks `employee` role or has `'Inactive'` status. | Ensure the candidate has been converted by a recruiter or has an active employee account. |
+| Blank page on `localhost:5173` | Frontend cannot reach backend API proxy. | Ensure the backend server is running on port 5000 before launching the Vite dev server. |
+| Resume upload fails with format error | File format or size rejected by Multer. | Ensure the resume is in `.pdf` or `.docx` format and does not exceed 10 MB. |
+| Gemini API error in console | Missing or invalid `GEMINI_API_KEY`. | Verify the key in `server/.env`. The application automatically falls back to heuristic processing if left blank. |
+
+---
+
+## 31. Future Scope
+
+Planned enhancements for future development cycles:
+- **Email & Calendar Integrations:** Automated calendar invitations via Google Calendar / Outlook and transactional email notifications via SendGrid.
+- **Native Video Conferencing:** Embedded WebRTC video interviewing directly within the application workspace.
+- **Admin Super-Console:** Organization management and platform-wide user auditing for system administrators.
+- **Automated Resume PDF Builder:** Generation and export of formatted PDF resumes from verified profile data.
+- **Predictive Hiring Analytics:** Machine learning models for predicting hiring velocity and long-term retention.
+
+---
+
+## 32. License and Project Information
+
+**TALENTFLOW Platform © 2026. All rights reserved.**
+
+- **Architecture:** Full-Stack AI Recruitment & Workforce Development Platform
+- **Designation:** Academic Capstone & Technical Demonstration Project
+- **Lead Developer & Maintainer:** Talentflow Engineering Team

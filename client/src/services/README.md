@@ -1,17 +1,18 @@
 # services
 
 ## Purpose
-The `services` directory provides the client-side API communication layer. It encapsulates Axios HTTP instances, authorization interceptors, request formatting, and domain-specific endpoint helper functions.
+The `services` directory provides the client-side HTTP communication layer, centralizing Axios configuration, dynamic environment URL resolution, JWT Bearer token injection, 401 session handling, and domain-grouped API calls.
 
 ## Contents
-- `api.js`: Base Axios instance configured with base URL (`http://localhost:5000/api`), timeout settings, and automatic request interceptors attaching JWT Bearer tokens from `localStorage`.
-- `candidateService.js`: API helper methods for candidate job searches, resume uploads, application submissions, and offer acceptance.
-- `recruiterService.js`: API helper methods for job CRUD operations, pipeline stage updates, applicant notes, interview scheduling, and employee conversion/offboarding.
-- `employeeService.js`: API helper methods for employee goals, skill updates, learning paths, quizzes, team management, project tasks, and file transfers.
+- `api.js`: Shared Axios instance configured with `baseURL: import.meta.env.VITE_API_URL || '/api'`, request JWT Bearer interceptor, global 401 session expiration redirect, and core `authService`.
+- `candidateService.js`: API wrapper for Candidate Overview, Profile & Photo, Job Search & Eligibility, Applications, Interview/Offer responses, Messaging, Saved Jobs, Resume Upload/Preview/Download/Versions, ATS Matching, and Skill Gaps.
+- `recruiterService.js`: API wrapper for Recruiter Overview & Profile, Candidate Directory, Pipeline Stage Transitions, Bulk Stage/Compare, Rejection Resources, Resume Streaming, Job Requisitions CRUD, Interview Scheduling & Scorecards, Offer Extension, Employee Conversion/Offboarding, Analytics/CSV Export, and Organization Management.
+- `employeeService.js`: API wrapper for Employee Overview, Development Goals & Personal Projects CRUD, Skill Matrix, AI Career Assistant, Learning Resources, Progress & Assessments, AI Learning Tutor, Teams, Colleagues, Invitations, Team Projects, Tasks/Reviews/Files, Team Chat, and AI Project Architect.
 
 ## How It Works
-Components and pages import methods directly from these service files (e.g. `candidateService.getApplications()` or `recruiterService.updateApplicationStatus()`). The underlying Axios instance in `api.js` automatically injects the `Authorization: Bearer <token>` header on every request. Response errors (such as HTTP 401 Unauthorized) trigger centralized session clearing when appropriate.
+Pages and contexts invoke service helpers (such as `candidateService.getMyApplications()` or `recruiterService.updateApplicationStage()`). In development, Vite reverse-proxies `/api`, `/uploads`, and `/socket.io` requests to `http://localhost:5000`. In production, `VITE_API_URL` allows pointing to external backend APIs.
 
 ## Important Notes
-- No components should use `fetch()` or instantiate independent Axios instances directly; all HTTP operations flow through `api.js`.
-- File uploads format payloads into `FormData` and pass custom `multipart/form-data` headers.
+- All endpoints use the central Axios instance in `api.js`, which guarantees that the active JWT token is passed on every authenticated request.
+- Binary downloads and previews (`downloadResume`, `previewCandidateResume`, `exportReportsCsv`) request `{ responseType: 'blob' }`.
+- Legacy dead-code helpers (`jobsService`, `applicationsService`) previously in `api.js` have been cleanly eliminated.

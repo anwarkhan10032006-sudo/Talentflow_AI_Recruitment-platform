@@ -1,19 +1,19 @@
 # employee
 
 ## Purpose
-The `employee` directory contains the Employee Portal views, focusing on personal career development, continuous learning, and team collaboration for active employees within an organization.
+The `employee` directory contains the 6 views of the Employee Portal, covering personal KPI overviews, career skill development, learning tracks, intra-organization team collaboration, profile editing, and resume synchronization.
 
 ## Contents
-- `MyOverviewPage.jsx`: Employee dashboard displaying current organization credentials, active team memberships, goal progress metrics, and upcoming tasks.
-- `MyDevelopmentPage.jsx`: Personal career development workspace featuring interactive skill radar charts, evidence classification, and milestone-driven career goals.
-- `LearningHubPage.jsx`: Curated learning tracks, interactive quizzes, assignments, and integrated AI Learning Assistant for skill acquisition.
-- `MyWorkspacePage.jsx`: Collaborative team workspace for creating teams, inviting organization colleagues, managing team projects, assigning tasks, sharing files, and real-time team chat.
-- `EmployeeProfilePage.jsx`: Professional profile management with designation, department, skills, and bio.
-- `EmployeeResumePage.jsx`: Resume view and upload interface allowing employees to refresh their CV and trigger skill profile updates.
+- `MyOverviewPage.jsx`: Displays active organization/designation metadata, 10-point skill radar counts by verification tier (`Demonstrated`, `Applied`, `Learning`, `Target`), career milestones, upcoming deliverables, and activity items.
+- `MyDevelopmentPage.jsx`: Interactive goal CRUD with milestone progress, personal projects CRUD, dynamic skill gap matrix, development history, and Gemini AI Career Assistant drawer.
+- `LearningHubPage.jsx`: Curated resource catalog filtering, course enrollment, progress logging, 3-question skill quiz assessments, and Gemini AI Learning Tutor drawer.
+- `MyWorkspacePage.jsx`: Intra-organization team creation, colleague search/invitations, project CRUD, Kanban task workflow (create, transition status, submit work URL, approve/request revisions, comments, file attachments), Socket.IO team chat (`team_<id>`), and Gemini AI Project Architect drawer.
+- `EmployeeProfilePage.jsx`: Manages `employeeProfile` designation, department, experience years, competency/target levels, bio, skills inventory, and links via `authService.updateProfile`.
+- `EmployeeResumePage.jsx`: Manages resume uploads (PDF/DOC/DOCX), Gemini extraction summaries, modal preview, downloads, and version deletion.
 
 ## How It Works
-Employee pages interact with backend endpoints defined under `/api/employee/*` via `employeeService.js`. Access is strictly restricted to authenticated users whose `isEmployee` flag is `true` and who have an active `organizationId`. Socket.IO real-time channels allow immediate task updates and instant team messaging.
+Employee pages fetch data from `/api/employee/*` via `employeeService.js` (and `candidateService` / `authService` for resume and profile operations). Backend endpoints enforce `protect` + `requireEmployee`, scoping Workspace collaboration by organization when present.
 
 ## Important Notes
-- Directly registered employees and converted candidates both receive complete access to profile and resume upload interfaces.
-- Offboarded employees are automatically restricted from accessing employee routes and teams.
+- Access requires `'employee'` in `user.roles` and `employeeProfile.status !== 'Inactive'`; both converted candidates and directly registered employees (even without an organization) can access Employee Overview, Development, Learning, Profile, and Resume.
+- `candidateService.js` supports both `setActiveResume(id)` and `activateResumeVersion(id)` for full compatibility across candidate and employee resume management views.

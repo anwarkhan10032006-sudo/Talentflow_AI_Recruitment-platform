@@ -1,25 +1,42 @@
 # server
 
 ## Purpose
-The `server` directory houses the Node.js/Express REST API backend and Socket.IO real-time server powering the Talentflow platform. It manages authentication, recruitment workflows, AI-assisted candidate evaluation, employee collaboration, and MongoDB database persistence.
+The `server` directory contains the entire Node.js / Express backend for Talentflow. It provides a REST API, real-time Socket.IO messaging, AI-powered document processing, ATS matching, and MongoDB persistence for all three portals.
 
 ## Contents
-- `app.js`: Express application initialization, CORS configuration, JSON body parsing, static upload serving, and route mounting.
-- `server.js`: Server entrypoint that boots the HTTP server, initializes Socket.IO real-time event listeners, and establishes the MongoDB database connection.
-- `config/`: Database and JWT configuration modules.
-- `controllers/`: Request handler controllers orchestrating business logic and database operations.
-- `middleware/`: JWT verification, role-based access control, and file upload middlewares.
-- `models/`: Mongoose schema definitions for all 18 database collections.
-- `routes/`: Express router modules defining API endpoint contracts.
-- `services/`: Specialized domain services (AI extraction, matching engine, document parsing, analytics, notifications).
-- `utils/`: Common utilities including database seed scripts and URL validators.
-- `uploads/`: Local storage directory for user resumes, avatars, and collaborative project attachments.
-- `scripts/`: Operational utilities for database backups, test suites, and schema verifications.
+
+| Path | Description |
+|---|---|
+| `app.js` | Express application assembly: multi-origin CORS, JSON body parser, static `/uploads` serving, 12 `/api/*` route mounts, health check, 404 and global error handlers, and `startServer()`. |
+| `server.js` | Entry point — delegates directly to `./app`. |
+| `config/db.js` | MongoDB connection using Mongoose. Exits with code 1 if MongoDB is unreachable. |
+| `config/jwt.js` | JWT `sign()` and `verify()` helper functions. |
+| `controllers/` | 17 controller modules containing all business logic. |
+| `middleware/auth.js` | `protect()` (JWT + user load), `authorize()` (role check), `requireRecruiter()` and `requireEmployee()` (portal guards). |
+| `models/` | 18 Mongoose schema definitions. |
+| `routes/` | 12 Express router files mounted under `/api/*`. |
+| `services/` | Modular domain services: `ai/`, `analytics/`, `document/`, `matching/`, `notifications/`, `resume/`. |
+| `sockets/` | Modular Socket.IO real-time event handlers, room joining, and team authorization logic. |
+| `utils/seedData.js` | Manual seeding utility for initial job data. Only runs via `npm run seed`. |
+| `utils/urlValidator.js` | URL sanitization and validation helper. |
+| `uploads/` | Multer disk storage: `profiles/` (avatars), `workspace/` (task files), and resume PDFs. |
+| `scripts/` | Standalone test suites, audit scripts, DB backup and cleanup utilities. |
+| `test_documents/` | Sample PDF and DOCX files for document-pipeline verification. |
+| `backup/` | JSON snapshots of all MongoDB collections (created by `backup_database.js`). |
+| `nodemon.json` | Nodemon watch configuration for development auto-restart. |
 
 ## How It Works
-`server.js` initializes the Express application from `app.js`, binds it to an HTTP listener, and connects to MongoDB. Socket.IO attaches to the same HTTP server to facilitate real-time chat, task notifications, and team updates. Incoming HTTP requests pass through authentication and role-guard middlewares before hitting controllers, which query Mongoose models and return standardized JSON responses.
+
+1. `node server.js` loads `./app.js`.
+2. `connectDB()` establishes the Mongoose connection. If MongoDB is unavailable, the process exits immediately.
+3. Socket.IO is bound to the shared HTTP server and initialized via `initSocketHandlers(io)` in `sockets/index.js`.
+4. All REST routes are mounted under `/api/`. Every protected route passes through `protect()` before reaching its controller.
+5. AI services call Google Gemini API when `GEMINI_API_KEY` is set; they fall back to local heuristic processing otherwise.
 
 ## Important Notes
-- Default API port is `5000`.
-- Startup automatic data seeding has been disabled in `app.js` to preserve production and real user data. Seeding is only run explicitly via `npm run seed`.
-- Run tests via `npm test` (`node scripts/test_auth_phase5.js`).
+
+- **MongoDB is required.** Run MongoDB locally (`mongod`) or provide a valid `MONGODB_URI` (e.g. MongoDB Atlas) in `server/.env`.
+- **Seeding is manual.** `npm run seed` runs `utils/seedData.js`. Automatic startup seeding was removed to safeguard live data.
+- **Test suite requires a running server.** `npm test` calls `scripts/test_auth_phase5.js`, which makes HTTP requests to `localhost:5000`.
+- **File size limits:** Resume uploads max 10 MB; profile photos max 10 MB.
+- See the root [`README.md`](../README.md) and [`docs/deployment/README.md`](../docs/deployment/README.md) for full operational guidance.

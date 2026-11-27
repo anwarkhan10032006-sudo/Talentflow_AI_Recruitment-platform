@@ -1,21 +1,32 @@
 # src
 
 ## Purpose
-The `src` directory contains the complete React component hierarchy, routing architecture, state management contexts, styling, and API integration layers for the Talentflow application.
+Root of the React application source tree. Contains all UI logic: component library, global contexts, portal layouts, page-level views, and the API service layer.
 
 ## Contents
-- `App.jsx`: Top-level application component configuring React Router routes, authentication boundaries, and role-based route guards.
-- `main.jsx`: Application bootstrap file mounting the React DOM root wrapped with `BrowserRouter`, `AuthProvider`, and `ThemeProvider`.
-- `index.css`: Global Tailwind CSS imports, base font definitions, and custom scrollbar utility styles.
-- `components/`: Reusable navigation components and atomic UI controls.
-- `context/`: React context providers managing global authentication (`AuthContext`) and theme preferences (`ThemeContext`).
-- `layouts/`: Master scaffold shells for Auth, Candidate, Recruiter, and Employee workspaces.
-- `pages/`: Domain-specific view pages organized by role.
-- `services/`: HTTP client configurations and typed API request modules.
+
+| Path | Description |
+|---|---|
+| `App.jsx` | Defines the complete React Router v6 route tree. The root `/` redirects to `/login`. Portal routes are wrapped in `ProtectedRoute` with their required role. |
+| `main.jsx` | React DOM entry point — mounts `<App />` into `index.html#root`. |
+| `index.css` | Tailwind CSS directives and global custom design tokens. |
+| `components/` | Reusable shared UI: navigation shell components and atomic primitives. |
+| `context/` | `AuthContext.jsx` and `ThemeContext.jsx` — global state providers. |
+| `layouts/` | Portal-specific layout shells (Candidate, Recruiter, Employee, Auth). |
+| `pages/` | Page-level route components grouped by portal (`auth/`, `candidate/`, `recruiter/`, `employee/`). |
+| `services/` | Axios API client and portal-scoped service helpers. |
 
 ## How It Works
-`main.jsx` initializes the React tree. `App.jsx` evaluates the current URL and authenticates the user against `AuthContext`. If unauthenticated, public routes redirect users to `/login`. Upon authentication, users are directed to their corresponding portal (`/candidate/overview`, `/recruiter/overview`, or `/employee/overview`) wrapped in that role's respective layout shell.
+
+The application uses a provider stack at the root:
+```
+ThemeProvider → ToastProvider → AuthProvider → Router → Routes
+```
+
+Protected portal routes use `<ProtectedRoute allowedRoles={['candidate']}>` which reads `user.roles` from `AuthContext`. If the user does not have the required role, they are redirected to `/login`.
 
 ## Important Notes
-- Catch-all routes (`*`) and root paths (`/`) redirect seamlessly to `/login`.
-- Role verification ensures candidates cannot enter recruiter routes, and employees cannot access features without an active organization link.
+
+- There is one layout component per portal; each layout renders the sidebar, header, and an `<Outlet />` for page content.
+- State is managed locally (`useState`/`useEffect`) within each page. Cross-page state flows only through `AuthContext` (user identity) and `ThemeContext` (colour scheme).
+- Real-time Socket.IO connections are opened within individual page components (not globally), attached to relevant rooms, and cleaned up on unmount.
