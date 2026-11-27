@@ -143,7 +143,8 @@ export default function MyWorkspacePage() {
     fetchTeamDetails();
 
     // ── Connect Socket.IO Room for Team Chat
-    const socket = io('http://localhost:5000', { withCredentials: true });
+    const socketUrl = import.meta.env.VITE_SOCKET_URL || (import.meta.env.DEV ? 'http://localhost:5000' : window.location.origin);
+    const socket = io(socketUrl, { withCredentials: true });
     socketRef.current = socket;
 
     socket.emit('join_team', selectedTeam._id);

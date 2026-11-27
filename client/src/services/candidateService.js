@@ -84,6 +84,7 @@ export const candidateService = {
     window.open(fileURL, '_blank');
   },
   activateResumeVersion: (id) => api.put(`/resumes/${id}/activate`),
+  setActiveResume: (id) => api.put(`/resumes/${id}/activate`),
   deleteResume: (id, data = {}) => api.delete(`/resumes/${id}`, { data }),
   getATSJobMatch: (jobId) => api.get(`/resumes/ats-match/${jobId}`),
   getSkillGaps: (refresh = false, jobId = null) => {

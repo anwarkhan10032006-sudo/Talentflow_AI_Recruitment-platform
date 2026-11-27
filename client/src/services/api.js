@@ -1,8 +1,10 @@
 import axios from 'axios';
 
-// Axios instance with base URL pointing to /api (proxied by Vite to localhost:5000)
+// Environment-based API base URL with safe fallback to '/api' for Vite dev proxy
+const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: API_BASE_URL,
   headers: { 'Content-Type': 'application/json' },
   timeout: 30000,
 });
@@ -44,25 +46,6 @@ export const authService = {
   getMe: () => api.get('/auth/me'),
   updateProfile: (data) => api.put('/auth/profile', data),
   switchRole: (role) => api.put('/auth/switch-role', { role }),
-};
-
-// ─── Jobs Service Methods ─────────────────────────────────────────────────────
-
-export const jobsService = {
-  getAll: (params) => api.get('/jobs', { params }),
-  getOne: (id) => api.get(`/jobs/${id}`),
-  create: (data) => api.post('/jobs', data),
-  update: (id, data) => api.put(`/jobs/${id}`, data),
-  delete: (id) => api.delete(`/jobs/${id}`),
-};
-
-// ─── Applications Service Methods ─────────────────────────────────────────────
-
-export const applicationsService = {
-  apply: (data) => api.post('/applications', data),
-  getForJob: (jobId) => api.get(`/applications/job/${jobId}`),
-  getMine: () => api.get('/applications/mine'),
-  update: (id, data) => api.put(`/applications/${id}`, data),
 };
 
 export default api;
